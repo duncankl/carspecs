@@ -1,7 +1,8 @@
 name: Vehicle request
 
 # Runs the deterministic import (EPA + NHTSA, no AI) for a "Request a vehicle" issue,
-# opens a pull request with the result, merges it once validation passes, and redeploys.
+# commits the result to main once validation passes, redeploys and replies on the issue.
+# Only government data comes in this way, so there's no review step.
 
 on:
   issues:
@@ -14,7 +15,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
   issues: write
   actions: write   # to start the deploy workflow
 
@@ -33,7 +33,11 @@ jobs:
       ISSUE: ${{ github.event.issue.number }}
       PYTHONUNBUFFERED: "1"   # stream progress to the log
     steps:
+      # Check out the latest main, not the commit from when the issue was filed:
+      # a queued request must see what earlier requests added.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -58,7 +62,7 @@ jobs:
           jq -r '"STATUS=\(.status)\nSLUG=\(.slug // "")\nNAME=\(.make // "") \(.model // "")"' \
             "$RUNNER_TEMP/req/result.json" >> "$GITHUB_ENV"
 
-      - name: Open and merge pull request
+      - name: Commit to main
         if: env.STATUS == 'ok'
         run: |
           git config user.name "github-actions[bot]"
@@ -68,19 +72,13 @@ jobs:
             echo "NO_CHANGES=1" >> "$GITHUB_ENV"
             exit 0
           fi
-          BRANCH="request/${SLUG}"
-          git switch -c "$BRANCH"
-          git commit -q -m "Import $NAME from EPA and NHTSA"
-          git push -f origin "$BRANCH"
-          {
-            cat "$RUNNER_TEMP/req/comment.md"
-            echo
-            if [ -n "$ISSUE" ]; then echo "Closes #$ISSUE"; fi
-          } > "$RUNNER_TEMP/pr.md"
-          gh pr create --head "$BRANCH" --title "Import $NAME" --body-file "$RUNNER_TEMP/pr.md" \
-            || gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/pr.md"
-          # The import already passed validate + build above; tests guard the code, not the data.
-          gh pr merge "$BRANCH" --squash --delete-branch
+          git commit -q -m "Import $NAME from EPA and NHTSA" -m "${ISSUE:+Requested in #$ISSUE}"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep 5
+          done
+          git fetch -q origin main && git merge-base --is-ancestor HEAD origin/main
+          echo "COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
           gh workflow run deploy.yml --ref main
 
       - name: Reply on the issue
@@ -90,11 +88,16 @@ jobs:
           if [ ! -f "$f" ]; then
             echo "The import failed before it could finish. A maintainer will look at the [run log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)." > "$f"
           elif [ "${NO_CHANGES:-}" = 1 ]; then
-            printf '\n_Everything was already up to date; nothing changed._\n' >> "$f"
+            printf '\n_This model was already up to date; nothing changed._\n' >> "$f"
+          elif [ -n "${COMMIT:-}" ]; then
+            printf '\nChanges: %s/%s/commit/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$COMMIT" >> "$f"
+          elif [ "${STATUS:-}" = ok ]; then
+            echo "The import worked but saving it failed. A maintainer will look at the [run log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)." > "$f"
+            STATUS=error
           fi
           gh issue comment "$ISSUE" --body-file "$f"
           case "${STATUS:-}" in
             needs_info) gh issue edit "$ISSUE" --add-label needs-info ;;
             ok) gh issue edit "$ISSUE" --remove-label needs-info || true
-                if [ "${NO_CHANGES:-}" = 1 ]; then gh issue close "$ISSUE"; fi ;;
+                gh issue close "$ISSUE" ;;
           esac

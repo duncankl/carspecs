@@ -38,9 +38,9 @@ Anyone with a GitHub account can ask for a model: **Request a vehicle** on the s
 1. matches the make and model against EPA's list (and replies with close matches if there's no match),
 2. adds the model, plus any generation years given in the form, to `data/models.yaml`,
 3. runs the same import as `carspecs add`, then validates and builds,
-4. opens a pull request, merges it, redeploys the site, and replies on the issue.
+4. commits the result to `main`, redeploys the site, replies on the issue and closes it.
 
-Only government data comes in this way, so these pull requests merge automatically. To run a request by hand: Actions → Vehicle request → Run workflow, or locally:
+Only government data comes in this way, so there's no review step. Requests run one at a time. To run a request by hand: Actions → Vehicle request → Run workflow, or locally:
 
 ```bash
 carspecs request --make Toyota --model Tacoma --generations "2016-2023 N300"
