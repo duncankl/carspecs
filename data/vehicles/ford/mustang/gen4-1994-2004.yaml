@@ -1,0 +1,2068 @@
+make: Ford
+model: Mustang
+region: US
+generation: {number: 4, code: SN95, years: [1994, 2004]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-10730
+    year: 1994
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10730', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10730', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10730', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10730', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3308', added_by: importer}
+  - id: epa-10731
+    year: 1994
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10731', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10731', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10731', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10731', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3308', added_by: importer}
+  - id: epa-10732
+    year: 1994
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10732', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10732', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10732', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10732', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3308', added_by: importer}
+  - id: epa-10733
+    year: 1994
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10733', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10733', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10733', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10733', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3308', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3308', added_by: importer}
+  - id: epa-11685
+    year: 1995
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11685', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11685', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11685', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11685', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3462', added_by: importer}
+  - id: epa-11686
+    year: 1995
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11686', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11686', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11686', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11686', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3462', added_by: importer}
+  - id: epa-11687
+    year: 1995
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11687', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11687', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11687', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11687', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3462', added_by: importer}
+  - id: epa-11688
+    year: 1995
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11688', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11688', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11688', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11688', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3462', added_by: importer}
+  - id: epa-11689
+    year: 1995
+    label: 5.8L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (GUZZLER)  (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11689', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11689', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((GUZZLER)  (FFS)), source: epa-fueleconomy, ref: '11689', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11689', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3462', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3462', added_by: importer}
+  - id: epa-12594
+    year: 1996
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12594', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12594', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12594', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12594', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12594', added_by: importer}
+  - id: epa-12595
+    year: 1996
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12595', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12595', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12595', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12595', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12595', added_by: importer}
+  - id: epa-12596
+    year: 1996
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12596', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12596', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12596', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12596', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12596', added_by: importer}
+  - id: epa-12597
+    year: 1996
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12597', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12597', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12597', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12597', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12597', added_by: importer}
+  - id: epa-12598
+    year: 1996
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '12598', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12598', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12598', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12598', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12598', added_by: importer}
+  - id: epa-13338
+    year: 1997
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13338', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13338', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13338', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '13338', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13338', added_by: importer}
+  - id: epa-13339
+    year: 1997
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13339', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13339', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13339', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '13339', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13339', added_by: importer}
+  - id: epa-13340
+    year: 1997
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13340', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13340', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13340', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '13340', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13340', added_by: importer}
+  - id: epa-13341
+    year: 1997
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '13341', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13341', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13341', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '13341', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13341', added_by: importer}
+  - id: epa-13342
+    year: 1997
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13342', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13342', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13342', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '13342', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13342', added_by: importer}
+  - id: epa-14083
+    year: 1998
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14083', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14083', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14083', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3849', added_by: importer}
+  - id: epa-14084
+    year: 1998
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14084', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14084', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14084', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3849', added_by: importer}
+  - id: epa-14085
+    year: 1998
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14085', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14085', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14085', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3849', added_by: importer}
+  - id: epa-14086
+    year: 1998
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4V
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '14086', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14086', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4V), source: epa-fueleconomy, ref: '14086', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14086', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3849', added_by: importer}
+  - id: epa-14087
+    year: 1998
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14087', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14087', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14087', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3849', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3849', added_by: importer}
+  - id: epa-14864
+    year: 1999
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 3.8N; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14864', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14864', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (3.8N), source: epa-fueleconomy, ref: '14864', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14864', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3944', added_by: importer}
+  - id: epa-14865
+    year: 1999
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14865', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14865', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14865', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3944', added_by: importer}
+  - id: epa-14866
+    year: 1999
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14866', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14866', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14866', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3944', added_by: importer}
+  - id: epa-14867
+    year: 1999
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14867', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14867', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14867', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3944', added_by: importer}
+  - id: epa-29169
+    year: 1999
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4.6M FFS MPFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '29169', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29169', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4.6M FFS MPFI), source: epa-fueleconomy, ref: '29169', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '29169', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3944', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3944', added_by: importer}
+  - id: epa-15666
+    year: 2000
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 3.8N; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15666', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15666', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (3.8N), source: epa-fueleconomy, ref: '15666', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15666', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4041', added_by: importer}
+  - id: epa-15667
+    year: 2000
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 3.8N
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15667', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15667', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (3.8N), source: epa-fueleconomy, ref: '15667', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15667', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4041', added_by: importer}
+  - id: epa-15668
+    year: 2000
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 4.6N; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15668', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15668', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4.6N), source: epa-fueleconomy, ref: '15668', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15668', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4041', added_by: importer}
+  - id: epa-15669
+    year: 2000
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4.6N
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15669', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15669', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4.6N), source: epa-fueleconomy, ref: '15669', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15669', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4041', added_by: importer}
+  - id: epa-15670
+    year: 2000
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4V
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15670', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15670', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4V), source: epa-fueleconomy, ref: '15670', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15670', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4041', added_by: importer}
+  - id: epa-15671
+    year: 2000
+    label: 5.4L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang; GUZZLER
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15671', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      displacement:
+        - {value: 5.4, raw: 5.4 L, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15671', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '15671', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15671', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4041', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4041', added_by: importer}
+  - id: epa-16508
+    year: 2001
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16508', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16508', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '16508', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16508', added_by: importer}
+  - id: epa-16509
+    year: 2001
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16509', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16509', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '16509', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16509', added_by: importer}
+  - id: epa-16510
+    year: 2001
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16510', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16510', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '16510', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16510', added_by: importer}
+  - id: epa-16511
+    year: 2001
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16511', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16511', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '16511', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16511', added_by: importer}
+  - id: epa-16512
+    year: 2001
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4 valve
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16512', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16512', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4 valve), source: epa-fueleconomy, ref: '16512', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '16512', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16512', added_by: importer}
+  - id: epa-17422
+    year: 2002
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17422', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17422', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '17422', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '17422', added_by: importer}
+  - id: epa-17423
+    year: 2002
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17423', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17423', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '17423', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '17423', added_by: importer}
+  - id: epa-17424
+    year: 2002
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17424', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17424', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '17424', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '17424', added_by: importer}
+  - id: epa-17425
+    year: 2002
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17425', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17425', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17425', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '17425', added_by: importer}
+  - id: epa-18407
+    year: 2003
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 2 VALVE; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18407', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18407', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (2 VALVE), source: epa-fueleconomy, ref: '18407', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '18407', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18407', added_by: importer}
+  - id: epa-18408
+    year: 2003
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 2 VALVE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18408', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18408', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (2 VALVE), source: epa-fueleconomy, ref: '18408', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '18408', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18408', added_by: importer}
+  - id: epa-18409
+    year: 2003
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 2 VALVE; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18409', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18409', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (2 VALVE), source: epa-fueleconomy, ref: '18409', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '18409', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18409', added_by: importer}
+  - id: epa-18410
+    year: 2003
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 4 VALVE; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18410', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18410', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4 VALVE), source: epa-fueleconomy, ref: '18410', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '18410', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18410', added_by: importer}
+  - id: epa-18411
+    year: 2003
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 2 VALVE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18411', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18411', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (2 VALVE), source: epa-fueleconomy, ref: '18411', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '18411', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18411', added_by: importer}
+  - id: epa-18412
+    year: 2003
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4 VALVE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18412', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18412', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4 VALVE), source: epa-fueleconomy, ref: '18412', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '18412', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18412', added_by: importer}
+  - id: epa-18413
+    year: 2003
+    label: 4.6L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang; GUZZLER
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '18413', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18413', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '18413', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18413', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '18413', added_by: importer}
+  - id: epa-19467
+    year: 2004
+    label: 3.8L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19467', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19467', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '19467', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19467', added_by: importer}
+  - id: epa-19468
+    year: 2004
+    label: 3.8L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19468', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      displacement:
+        - {value: 3.8, raw: 3.8 L, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19468', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '19468', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19468', added_by: importer}
+  - id: epa-19469
+    year: 2004
+    label: 3.9L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19469', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      displacement:
+        - {value: 3.9, raw: 3.9 L, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19469', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '19469', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19469', added_by: importer}
+  - id: epa-19470
+    year: 2004
+    label: 3.9L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19470', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      displacement:
+        - {value: 3.9, raw: 3.9 L, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19470', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '19470', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19470', added_by: importer}
+  - id: epa-19471
+    year: 2004
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 2 VALVE; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19471', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19471', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (2 VALVE), source: epa-fueleconomy, ref: '19471', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19471', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19471', added_by: importer}
+  - id: epa-19472
+    year: 2004
+    label: 4.6L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Mustang; 4 VALVE; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19472', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19472', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4 VALVE), source: epa-fueleconomy, ref: '19472', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '19472', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19472', added_by: importer}
+  - id: epa-19473
+    year: 2004
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 2 VALVE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19473', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19473', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (2 VALVE), source: epa-fueleconomy, ref: '19473', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19473', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19473', added_by: importer}
+  - id: epa-19474
+    year: 2004
+    label: 4.6L 8-cyl · Manual 5-spd · RWD
+    epa_notes: Mustang; 4 VALVE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19474', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19474', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (4 VALVE), source: epa-fueleconomy, ref: '19474', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19474', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19474', added_by: importer}
+  - id: epa-19475
+    year: 2004
+    label: 4.6L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19475', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      displacement:
+        - {value: 4.6, raw: 4.6 L, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19475', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '19475', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '19475', added_by: importer}

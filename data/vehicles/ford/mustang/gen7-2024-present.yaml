@@ -1,0 +1,767 @@
+make: Ford
+model: Mustang
+region: US
+generation: {number: 7, code: S650, years: [2024, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-46645
+    year: 2024
+    label: 2.3L 4-cyl turbocharged · Automatic (S10) · RWD
+    epa_notes: Mustang Performance Package; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46645', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46645', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '46645', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '46645', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '46645', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '46645', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46645', added_by: importer}
+  - id: epa-46646
+    year: 2024
+    label: 2.3L 4-cyl turbocharged · Automatic 10-spd · RWD
+    epa_notes: Mustang; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46646', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46646', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '46646', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 10-spd, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic 10-spd, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '46646', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46646', added_by: importer}
+  - id: epa-46648
+    year: 2024
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46648', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46648', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '46648', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '46648', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '46648', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46648', added_by: importer}
+  - id: epa-46767
+    year: 2024
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang Dark Horse
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46767', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46767', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '46767', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '46767', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '46767', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46767', added_by: importer}
+  - id: epa-47559
+    year: 2024
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang; with Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47559', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47559', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (with Stop-Start), source: epa-fueleconomy, ref: '47559', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '47559', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '47559', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '47559', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47559', added_by: importer}
+  - id: epa-46647
+    year: 2024
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46647', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46647', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '46647', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46647', added_by: importer}
+  - id: epa-46649
+    year: 2024
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang Dark Horse
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46649', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46649', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '46649', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46649', added_by: importer}
+  - id: epa-47558
+    year: 2024
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang; with Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47558', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47558', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (with Stop-Start), source: epa-fueleconomy, ref: '47558', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '47558', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47558', added_by: importer}
+  - id: epa-48826
+    year: 2025
+    label: 2.3L 4-cyl turbocharged · Automatic 10-spd · RWD
+    epa_notes: Mustang; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48826', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48826', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48826', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 10-spd, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic 10-spd, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '48826', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48826', added_by: importer}
+  - id: epa-48823
+    year: 2025
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang Dark Horse
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48823', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48823', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48823', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48823', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '48823', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48823', added_by: importer}
+  - id: epa-48825
+    year: 2025
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48825', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48825', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48825', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48825', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '48825', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48825', added_by: importer}
+  - id: epa-48824
+    year: 2025
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang Dark Horse
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48824', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48824', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '48824', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48824', added_by: importer}
+  - id: epa-48827
+    year: 2025
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48827', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48827', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '48827', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48827', added_by: importer}
+  - id: epa-48828
+    year: 2025
+    label: 5.2L 8-cyl supercharged · Automatic (AM-S8) · RWD
+    epa_notes: Mustang GTD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48828', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '48828', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S8), source: epa-fueleconomy, ref: '48828', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (AM-S8), source: epa-fueleconomy, ref: '48828', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '48828', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48828', added_by: importer}
+  - id: epa-51094
+    year: 2026
+    label: 2.3L 4-cyl turbocharged · Automatic (S10) · RWD
+    epa_notes: Mustang Performance Package; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '51094', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '51094', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '51094', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '51094', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '51094', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '51094', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51094', added_by: importer}
+  - id: epa-49794
+    year: 2026
+    label: 2.3L 4-cyl turbocharged · Automatic 10-spd · RWD
+    epa_notes: Mustang; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49794', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49794', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '49794', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 10-spd, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic 10-spd, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '49794', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49794', added_by: importer}
+  - id: epa-49792
+    year: 2026
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49792', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49792', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '49792', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '49792', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '49792', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49792', added_by: importer}
+  - id: epa-49795
+    year: 2026
+    label: 5.0L 8-cyl · Automatic (S10) · RWD
+    epa_notes: Mustang Dark Horse
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49795', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49795', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '49795', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '49795', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '49795', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49795', added_by: importer}
+  - id: epa-49793
+    year: 2026
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49793', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49793', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '49793', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49793', added_by: importer}
+  - id: epa-49796
+    year: 2026
+    label: 5.0L 8-cyl · Manual 6-spd · RWD
+    epa_notes: Mustang Dark Horse
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49796', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49796', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '49796', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49796', added_by: importer}
+  - id: epa-51093
+    year: 2026
+    label: 5.2L 8-cyl supercharged · Automatic (AM-S7) · RWD
+    epa_notes: Mustang Dark Horse SC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '51093', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '51093', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '51093', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '51093', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '51093', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51093', added_by: importer}
+  - id: epa-50279
+    year: 2026
+    label: 5.2L 8-cyl supercharged · Automatic (AM-S8) · RWD
+    epa_notes: Mustang GTD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '50279', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '50279', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S8), source: epa-fueleconomy, ref: '50279', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (AM-S8), source: epa-fueleconomy, ref: '50279', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '50279', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50279', added_by: importer}
+  - id: epa-51117
+    year: 2027
+    label: 5.2L 8-cyl supercharged · Automatic (AM-S8) · RWD
+    epa_notes: Mustang GTD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '51117', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '51117', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S8), source: epa-fueleconomy, ref: '51117', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (AM-S8), source: epa-fueleconomy, ref: '51117', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '51117', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51117', added_by: importer}
