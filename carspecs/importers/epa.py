@@ -47,10 +47,25 @@ def load_rows(refresh: bool = False) -> list[dict]:
     return list(csv.DictReader(io.StringIO(text)))
 
 
-def select(rows: list[dict], make: str, model: str, base_models: list[str] | None = None) -> list[dict]:
+def select(rows: list[dict], make: str, model: str, base_models: list[str] | str | None = None,
+           match: str | None = None, exclude: str | None = None) -> list[dict]:
+    """EPA records for a model. `base_models` are EPA baseModel names (default: the model name).
+    `match` / `exclude` are regexes on EPA's per-record model name (case-insensitive), for
+    baseModels that lump vehicles together (e.g. the M3 inside "M", the 2500 HD inside "Silverado")."""
+    if isinstance(base_models, str):
+        base_models = [base_models]
     names = {m.lower() for m in (base_models or [model])}
+    inc = re.compile(match, re.I) if match else None
+    exc = re.compile(exclude, re.I) if exclude else None
     return [r for r in rows
-            if r["make"].lower() == make.lower() and r["baseModel"].lower() in names]
+            if r["make"].lower() == make.lower() and r["baseModel"].lower() in names
+            and (not inc or inc.search(r["model"])) and (not exc or not exc.search(r["model"]))]
+
+
+def select_for(rows: list[dict], info: dict) -> list[dict]:
+    """select() using a models.yaml entry (from store.model_info)."""
+    return select(rows, info["make"], info["model"], info.get("epa_base_model"),
+                  info.get("epa_match"), info.get("epa_exclude"))
 
 
 def parse_drive(drive: str, eng_dscr: str, two_wd: str | None):

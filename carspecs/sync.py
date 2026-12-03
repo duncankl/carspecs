@@ -35,8 +35,10 @@ def check_name(make: str, model: str, info: dict, rows: list[dict]) -> str | Non
     """None if EPA has records for this entry, else a message with suggestions."""
     names = info.get("epa_base_model") or [model]
     names = names if isinstance(names, list) else [names]
-    if epa.select(rows, make, model, names):
+    if epa.select_for(rows, {**info, "make": make, "model": model}):
         return None
+    if epa.select(rows, make, model, names):
+        return "EPA has this model, but `epa_match` / `epa_exclude` in data/models.yaml leave no records."
     try:
         mk, md = resolve(make, names[0], rows)
     except NeedsInfo as e:

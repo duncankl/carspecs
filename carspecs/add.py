@@ -115,7 +115,7 @@ def add_model(make: str, model: str, refresh: bool = False, skip_nhtsa: bool = F
     ensure_sources()
 
     log("loading EPA data…")
-    rows = epa.select(epa.load_rows(refresh), info["make"], info["model"], info.get("epa_base_model"))
+    rows = epa.select_for(epa.load_rows(refresh), info)
     if not rows:
         raise SystemExit(f"EPA has no records for {make} {model}. Check spelling, or set epa_base_model in models.yaml.")
     log(f"EPA: {len(rows)} records, {min(int(r['year']) for r in rows)}–{max(int(r['year']) for r in rows)}")
