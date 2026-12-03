@@ -42,6 +42,17 @@ def load_rows() -> list[Row]:
     return rows
 
 
+def repo_name() -> str | None:
+    """owner/name of the GitHub repo, for the site's request/report links."""
+    if os.environ.get("GITHUB_REPOSITORY"):
+        return os.environ["GITHUB_REPOSITORY"]
+    import re
+    import subprocess
+    r = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT, capture_output=True, text=True)
+    m = re.search(r"github\.com[:/]([^/]+/[^/.]+?)(?:\.git)?/?$", r.stdout.strip())
+    return m.group(1) if m else None
+
+
 def build(quiet: bool = False) -> dict:
     reg = load_registry()
     sources = _plain(load_sources())
@@ -148,7 +159,7 @@ def build(quiet: bool = False) -> dict:
             for g in reg.groups],
         "units": reg.raw["units"]})
     write("models.json", models)
-    write("meta.json", {"mock": MOCK})
+    write("meta.json", {"mock": MOCK, "repo": repo_name()})
     shutil.copy(db_path, SITE_DATA / "carspecs.sqlite")   # downloadable from the site
     stats = {"rows": len(site_rows), "models": len(claims_by_model),
              "claims": sum(len(cs) for r in rows for cs in r.claims.values())}

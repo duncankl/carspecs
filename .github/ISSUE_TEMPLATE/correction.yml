@@ -1,0 +1,38 @@
+name: Report an error or add a value
+description: Something is wrong or missing for a vehicle.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: row
+    attributes:
+      label: Vehicle
+      description: The row id shown at the top of the vehicle's detail panel, or describe the vehicle.
+      placeholder: toyota-4runner-2015-epa-35123
+    validations:
+      required: true
+  - type: input
+    id: spec
+    attributes:
+      label: Spec
+      placeholder: Torque
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: Correct value
+      description: As written in the source, with units.
+      placeholder: 278 lb-ft @ 4,400 rpm
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to where this value is published (manufacturer spec sheet, magazine test, …). Leave blank if it's your own measurement.
+      placeholder: https://pressroom.toyota.com/...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

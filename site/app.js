@@ -29,6 +29,12 @@ async function load() {
   const [rows, specs, sources, models, meta] = await Promise.all([
     get("data/vehicles.json"), get("data/specs.json"), get("data/sources.json"), get("data/models.json"),
     get("data/meta.json").catch(() => ({}))]);
+  S.repo = meta.repo || null;
+  if (S.repo) {
+    const a = $("#request-link");
+    a.href = issueUrl("request-vehicle.yml", {});
+    a.hidden = false;
+  }
   if (meta.mock) document.body.insertAdjacentHTML("afterbegin",
     `<div class="mock-banner">MOCK DATA: fictional vehicles and made-up numbers, for testing the interface only</div>`);
   S.rows = rows; S.groups = specs.groups; S.tiers = specs.tiers; S.sources = sources; S.models = models;
@@ -362,9 +368,25 @@ function renderTable() {
     }
     b += "</tr>";
   }
-  $("#grid tbody").innerHTML = b || `<tr><td colspan="${cs.length + 1}" class="missing">No vehicles match these filters.</td></tr>`;
+  const ask = S.repo && S.q.trim() ? ` Not in the database? <a href="${esc(issueUrl("request-vehicle.yml", requestFromQuery(S.q)))}" target="_blank" rel="noopener">Request “${esc(S.q.trim())}”</a>.` : "";
+  $("#grid tbody").innerHTML = b || `<tr><td colspan="${cs.length + 1}" class="missing">No vehicles match these filters.${ask}</td></tr>`;
   $("#more-wrap").hidden = rows.length <= S.shown;
   $("#more").textContent = `Show more (${(rows.length - S.shown).toLocaleString()} left)`;
+}
+
+// ---------------------------------------------------------------- GitHub issue links
+function issueUrl(template, fields) {
+  const p = new URLSearchParams({ template, ...fields });
+  return `https://github.com/${S.repo}/issues/new?${p}`;
+}
+// Best guess at make/model from a search box entry like "2015 toyota tacoma".
+function requestFromQuery(q) {
+  const words = q.trim().split(/\s+/).filter((w) => !/^\d{4}$/.test(w));
+  const makes = [...new Set(S.rows.map((r) => r.make))];
+  const mk = makes.find((m) => m.toLowerCase() === (words[0] || "").toLowerCase());
+  const make = mk || (words.length > 1 ? words[0] : "");
+  const model = (mk || words.length > 1 ? words.slice(1) : words).join(" ");
+  return { title: `Request: ${[make, model].filter(Boolean).join(" ")}`, make, model };
 }
 
 // ---------------------------------------------------------------- detail panel
@@ -421,7 +443,9 @@ async function renderDetail() {
   let h = `<button class="close" id="detail-close">✕</button>
     <h2>${esc(r.year)} ${esc(r.make)} ${esc(r.model)}${r.trim ? " " + esc(r.trim) : ""}</h2>
     <div class="sub">${esc(r.variant)}${r.gen ? " · " + esc(genLabel(r)) + (r.gen_years ? `, ${r.gen_years[0]}–${r.gen_years[1] || "present"}` : "") : ""}</div>
-    <div class="rowid" title="Row id (for carspecs set)">${esc(r.id)}</div>${legend()}`;
+    <div class="rowid" title="Row id (for carspecs set)">${esc(r.id)}</div>
+    ${S.repo ? `<div class="report"><a href="${esc(issueUrl("correction.yml", { title: `Correction: ${r.year} ${r.make} ${r.model}${r.trim ? " " + r.trim : ""}`, row: r.id }))}" target="_blank" rel="noopener">Report an error or add a value</a></div>` : ""}
+    ${legend()}`;
   if (modelInfo.related || modelInfo.competitors) {
     h += `<div class="model-links">`;
     if (modelInfo.related && modelInfo.related.length) h += `<div><b>Related:</b> ${modelLinks(modelInfo.related, r.year)}</div>`;

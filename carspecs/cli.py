@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 from collections import Counter
 
@@ -203,6 +204,15 @@ def cmd_check_quotes(a):
     sys.exit(run(None if a.all else a.base, a.summary, a.include_importer))
 
 
+def cmd_request(a):
+    from pathlib import Path
+    from .request import run
+    fields = {"make": a.make, "model": a.model, "generations": a.generations, "two_wheel_drive": a.two_wd}
+    res = run(a.event, fields, Path(a.out), a.repo or os.environ.get("GITHUB_REPOSITORY"))
+    # needs_info is a normal outcome (the workflow replies on the issue); only real errors fail
+    sys.exit(1 if res["status"] == "error" and not a.event else 0)
+
+
 def cmd_serve(a):
     cmd_build(argparse.Namespace(force=False))
     import functools
@@ -269,6 +279,16 @@ def main(argv=None):
     s.add_argument("--include-importer", action="store_true", help="also check importer claims (normally skipped)")
     s.add_argument("--summary", metavar="FILE", help="append the markdown report to FILE (e.g. $GITHUB_STEP_SUMMARY)")
     s.set_defaults(fn=cmd_check_quotes)
+
+    s = sub.add_parser("request", help="handle a vehicle request (from a GitHub issue event, or by hand)")
+    s.add_argument("--event", metavar="FILE", help="GitHub event JSON for an issue using the request form")
+    s.add_argument("--make")
+    s.add_argument("--model")
+    s.add_argument("--generations", help="one per line, e.g. '1996-2002 N180'")
+    s.add_argument("--two-wd", help="'Front-wheel drive (FWD)' or 'Rear-wheel drive (RWD)'")
+    s.add_argument("--repo", help="owner/name, for the site link (default: $GITHUB_REPOSITORY)")
+    s.add_argument("--out", default="request-out", help="folder for result.json and comment.md")
+    s.set_defaults(fn=cmd_request)
 
     s = sub.add_parser("serve")
     s.add_argument("--port", type=int, default=8000)

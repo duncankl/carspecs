@@ -1,0 +1,47 @@
+name: Request a vehicle
+description: Add every US-market year of a model from EPA and NHTSA data. Runs automatically.
+title: "Request: "
+labels: [request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in the make and model and submit. A bot imports every US-market year EPA has
+        (1984 onward), adds it to the database and replies here, usually within a few minutes.
+        Names are matched against EPA's list, so use the US-market name (e.g. **Toyota** / **4Runner**).
+  - type: input
+    id: make
+    attributes:
+      label: Make
+      placeholder: Toyota
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: 4Runner
+    validations:
+      required: true
+  - type: textarea
+    id: generations
+    attributes:
+      label: Generations (optional)
+      description: |
+        Model-year range of each generation, one per line, with the chassis code if you know it.
+        Leave blank if unsure; it can be added later.
+      placeholder: |
+        1996-2002 N180
+        2003-2009 N210
+        2010-2024 N280
+        2025-present N300
+  - type: dropdown
+    id: two_wheel_drive
+    attributes:
+      label: Two-wheel-drive versions are
+      description: EPA often just says "2-Wheel Drive". This tells the importer which wheels that means.
+      options:
+        - Not sure / no 2WD version
+        - Front-wheel drive (FWD)
+        - Rear-wheel drive (RWD)
+      default: 0

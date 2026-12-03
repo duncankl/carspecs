@@ -31,6 +31,23 @@ Re-running `add` is safe: it only replaces values it wrote itself. Anything you 
 
 Before adding a new model, give it generation year ranges in `data/models.yaml`. Without them, everything goes into `unassigned.yaml`.
 
+### Requests from the website
+
+Anyone with a GitHub account can ask for a model: **Request a vehicle** on the site (or *New issue → Request a vehicle* on GitHub). The `Vehicle request` workflow then:
+
+1. matches the make and model against EPA's list (and replies with close matches if there's no match),
+2. adds the model, plus any generation years given in the form, to `data/models.yaml`,
+3. runs the same import as `carspecs add`, then validates and builds,
+4. opens a pull request, merges it, redeploys the site, and replies on the issue.
+
+Only government data comes in this way, so these pull requests merge automatically. To run a request by hand: Actions → Vehicle request → Run workflow, or locally:
+
+```bash
+carspecs request --make Toyota --model Tacoma --generations "2016-2023 N300"
+```
+
+The detail panel's **Report an error or add a value** link opens a correction issue. Those are handled by hand for now.
+
 ## Adding values by hand
 
 ```bash

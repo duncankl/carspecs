@@ -1,0 +1,108 @@
+name: Vehicle request
+
+# Runs the deterministic import (EPA + NHTSA, no AI) for a "Request a vehicle" issue,
+# opens a pull request with the result, merges it once validation passes, and redeploys.
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      make: {description: Make, required: true}
+      model: {description: Model, required: true}
+      generations: {description: "Generations, separated by ';' (e.g. 1996-2002 N180; 2003-2009 N210)", required: false}
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write   # to start the deploy workflow
+
+concurrency:
+  group: data-write   # one data-changing job at a time
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'request'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Week number (EPA download is cached for a week)
+        id: week
+        run: echo "week=$(date +%G-%V)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: importer-cache-${{ steps.week.outputs.week }}
+
+      - name: Import
+        env:
+          IN_MAKE: ${{ inputs.make }}
+          IN_MODEL: ${{ inputs.model }}
+          IN_GENS: ${{ inputs.generations }}
+        run: |
+          if [ -n "$ISSUE" ]; then
+            carspecs request --event "$GITHUB_EVENT_PATH" --out "$RUNNER_TEMP/req"
+          else
+            carspecs request --make "$IN_MAKE" --model "$IN_MODEL" \
+              --generations "$(printf '%s' "$IN_GENS" | tr ';' '\n')" --out "$RUNNER_TEMP/req"
+          fi
+          jq -r '"STATUS=\(.status)\nSLUG=\(.slug // "")\nNAME=\(.make // "") \(.model // "")"' \
+            "$RUNNER_TEMP/req/result.json" >> "$GITHUB_ENV"
+
+      - name: Open and merge pull request
+        if: env.STATUS == 'ok'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "NO_CHANGES=1" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          BRANCH="request/${SLUG}"
+          git switch -c "$BRANCH"
+          git commit -q -m "Import $NAME from EPA and NHTSA"
+          git push -f origin "$BRANCH"
+          {
+            cat "$RUNNER_TEMP/req/comment.md"
+            echo
+            if [ -n "$ISSUE" ]; then echo "Closes #$ISSUE"; fi
+          } > "$RUNNER_TEMP/pr.md"
+          gh pr create --head "$BRANCH" --title "Import $NAME" --body-file "$RUNNER_TEMP/pr.md" \
+            || gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/pr.md"
+          # The import already passed validate + build above; tests guard the code, not the data.
+          gh pr merge "$BRANCH" --squash --delete-branch
+          gh workflow run deploy.yml --ref main
+
+      - name: Reply on the issue
+        if: always() && env.ISSUE != ''
+        run: |
+          f="$RUNNER_TEMP/req/comment.md"
+          if [ ! -f "$f" ]; then
+            echo "The import failed before it could finish. A maintainer will look at the [run log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)." > "$f"
+          elif [ "${NO_CHANGES:-}" = 1 ]; then
+            printf '\n_Everything was already up to date; nothing changed._\n' >> "$f"
+          fi
+          gh issue comment "$ISSUE" --body-file "$f"
+          case "${STATUS:-}" in
+            needs_info) gh issue edit "$ISSUE" --add-label needs-info ;;
+            ok) gh issue edit "$ISSUE" --remove-label needs-info || true
+                if [ "${NO_CHANGES:-}" = 1 ]; then gh issue close "$ISSUE"; fi ;;
+          esac
