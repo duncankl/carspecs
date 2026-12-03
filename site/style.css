@@ -58,6 +58,7 @@ a { color: var(--accent); }
 .facet.open .ftoggle::before { content: "▾ "; }
 .ftoggle:hover { color: var(--accent); }
 .ftoggle .nsel { background: var(--accent); color: #fff; border-radius: 8px; padding: 0 5px; font-size: 10px; font-weight: 400; }
+.more-specs { font-size: 11px; margin: 0 0 6px 2px; }
 .facet-tools { font-size: 11px; margin: -3px 0 8px; color: var(--muted); }
 .facet .opt { display: flex; align-items: center; gap: 5px; padding: 1px 0; cursor: pointer; }
 .facet .opt .n { color: var(--muted); margin-left: auto; font-size: 11px; }

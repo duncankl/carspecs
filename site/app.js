@@ -6,7 +6,7 @@ const S = {
   fields: [], fieldMap: {},
   filters: {},            // key -> {set: [values]} | {min, max} (canonical units)
   q: "", sort: { key: "year", dir: 1 }, cols: null, units: "us", trusted: false,
-  shown: 300, selected: null, compare: [], closedGroups: new Set(), openFacets: null,
+  shown: 300, selected: null, compare: [], groupOpen: {}, openFacets: null, showSparse: new Set(),
   expanded: new Set(), claims: {}, facetQuery: "",
 };
 const DEFAULT_COLS = ["year", "make", "model", "gen", "trim", "variant", "engine_config", "displacement",
@@ -16,6 +16,8 @@ const DEFAULT_COLS = ["year", "make", "model", "gen", "trim", "variant", "engine
 const DEFAULT_OPEN = ["make", "model", "year", "msrp", "powertrain_type", "cylinders", "drive", "transmission_type"];
 // One mark per source tier, used in the table, the detail panel and the legend.
 const TIER_MARK = { official: "M", government: "G", secondary: "P", web: "W", user: "U", derived: "C" };
+// Specs that fewer than this share of the current results have a value for go behind "more specs".
+const SPARSE = 0.25;
 const NONE = "__none__";
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -234,18 +236,30 @@ function render() {
 
 function renderFacets(counts, ranges) {
   const fq = S.facetQuery.toLowerCase();
+  const rows = S.lastRows, n = rows.length || 1;
   let html = "";
   for (const g of S.groups) {
     const fs = g.fields.filter((f) => f.count > 0 && (isSetField(f) || isRangeField(f))
       && (!fq || f.label.toLowerCase().includes(fq)));
-    if (!fs.length) continue;
-    const open = fq || !S.closedGroups.has(g.key);
-    html += `<details class="fgroup" data-group="${g.key}" ${open ? "open" : ""}><summary>${esc(g.label)}</summary>`;
+    const shown = [], hidden = [];
     for (const f of fs) {
-      const body = isSetField(f) ? setFacet(f, counts[f.key]) : rangeFacet(f, ranges[f.key]);
-      if (body) html += facetBox(f, body, fq || S.openFacets.has(f.key));
+      const sparse = rows.reduce((k, r) => k + (f.get(r) != null ? 1 : 0), 0) / n < SPARSE;
+      const keep = !sparse || fq || S.showSparse.has(g.key) || S.openFacets.has(f.key) || S.filters[f.key];
+      (keep ? shown : hidden).push(f);
     }
-    html += "</details>";
+    let body = "";
+    for (const f of shown) {
+      const b = isSetField(f) ? setFacet(f, counts[f.key]) : rangeFacet(f, ranges[f.key]);
+      if (b) body += facetBox(f, b, fq || S.openFacets.has(f.key));
+    }
+    const sparseShown = S.showSparse.has(g.key) && !fq;
+    if (hidden.length) body += `<button class="link more-specs" data-sparse="${g.key}">+ ${hidden.length} more spec${hidden.length > 1 ? "s" : ""} (little data)</button>`;
+    else if (sparseShown) body += `<button class="link more-specs" data-sparse="${g.key}">Fewer specs</button>`;
+    if (!body) continue;
+    // A group is open if the user opened it, or else if any of its boxes is open or filtering.
+    const auto = shown.some((f) => S.openFacets.has(f.key) || S.filters[f.key]);
+    const open = fq || (g.key in S.groupOpen ? S.groupOpen[g.key] : auto);
+    html += `<details class="fgroup" data-group="${g.key}" ${open ? "open" : ""}><summary>${esc(g.label)}</summary>${body}</details>`;
   }
   $("#facet-list").innerHTML = html || `<div class="hint">No specs match.</div>`;
 }
@@ -492,7 +506,7 @@ function writeHash() {
   try {
     if (location.hash.slice(1) !== h) history.replaceState(null, "", h ? "#" + h : location.pathname);
   } catch { /* sandboxed viewers may refuse */ }
-  try { localStorage.setItem("carspecs.prefs", JSON.stringify({ units: S.units, cols: S.cols, openFacets: [...S.openFacets], closedGroups: [...S.closedGroups] })); } catch { /* storage unavailable */ }
+  try { localStorage.setItem("carspecs.prefs", JSON.stringify({ units: S.units, cols: S.cols, openFacets: [...S.openFacets], groupOpen: S.groupOpen })); } catch { /* storage unavailable */ }
 }
 
 function readHash() {
@@ -501,7 +515,7 @@ function readHash() {
   if (prefs.units) S.units = prefs.units;
   if (prefs.cols) S.cols = prefs.cols;
   S.openFacets = new Set(prefs.openFacets || DEFAULT_OPEN);
-  S.closedGroups = new Set(prefs.closedGroups || []);
+  S.groupOpen = prefs.groupOpen || {};
   const p = new URLSearchParams(location.hash.slice(1));
   if (p.get("q")) S.q = p.get("q");
   try { if (p.get("f")) S.filters = JSON.parse(p.get("f")); } catch { /* ignore bad links */ }
@@ -520,8 +534,10 @@ function bind() {
   $("#units").addEventListener("click", (e) => { if (e.target.dataset.units) { S.units = e.target.dataset.units; render(); } });
   $("#trusted").addEventListener("change", (e) => { S.trusted = e.target.checked; render(); });
   $("#clear-filters").addEventListener("click", () => { S.filters = {}; S.q = ""; render(); });
-  $("#collapse-all").addEventListener("click", () => { S.openFacets.clear(); render(); });
-  $("#reset-boxes").addEventListener("click", () => { S.openFacets = new Set(DEFAULT_OPEN); S.closedGroups.clear(); render(); });
+  $("#collapse-all").addEventListener("click", () => { S.openFacets.clear(); S.groupOpen = {}; render(); });
+  $("#reset-boxes").addEventListener("click", () => {
+    S.openFacets = new Set(DEFAULT_OPEN); S.groupOpen = {}; S.showSparse.clear(); render();
+  });
   $("#more").addEventListener("click", () => { S.shown += 500; renderTable(); });
 
   const facets = $(".facets");
@@ -553,10 +569,18 @@ function bind() {
     const x = e.target.closest("[data-expand]");
     if (x) { S.expanded.add(x.dataset.expand); render(); }
   });
-  facets.addEventListener("toggle", (e) => {
-    const g = e.target.dataset && e.target.dataset.group;
-    if (g && !S.facetQuery) { e.target.open ? S.closedGroups.delete(g) : S.closedGroups.add(g); writeHash(); }
-  }, true);
+  facets.addEventListener("click", (e) => {
+    const sm = e.target.closest(".fgroup > summary");
+    if (sm && !S.facetQuery) {
+      e.preventDefault();
+      const d = sm.parentElement;
+      S.groupOpen[d.dataset.group] = !d.open;
+      render();
+      return;
+    }
+    const sp = e.target.closest("[data-sparse]");
+    if (sp) { const g = sp.dataset.sparse; S.showSparse.has(g) ? S.showSparse.delete(g) : S.showSparse.add(g); render(); }
+  });
 
   $("#grid thead").addEventListener("click", (e) => {
     const th = e.target.closest("th[data-sort]");
