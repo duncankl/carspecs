@@ -1,0 +1,967 @@
+make: Nissan
+model: 350Z
+region: US
+generation: {number: 5, code: Z33, years: [2003, 2009]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-18332
+    year: 2003
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '18332', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18332', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '18332', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '18332', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '18332', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '4927', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4927', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4927', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4927', added_by: importer}
+  - id: epa-18331
+    year: 2003
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '18331', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18331', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '18331', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '4927', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4927', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4927', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4927', added_by: importer}
+  - id: epa-19379
+    year: 2004
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '19379', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19379', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '19379', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '19379', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '19379', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2004, source: nhtsa-ncap, ref: '1232', added_by: importer}
+  - id: epa-19381
+    year: 2004
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z Roadster; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '19381', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19381', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '19381', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '19381', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '19381', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2004, source: nhtsa-ncap, ref: '1232', added_by: importer}
+  - id: epa-19378
+    year: 2004
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '19378', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19378', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '19378', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2004, source: nhtsa-ncap, ref: '1232', added_by: importer}
+  - id: epa-19380
+    year: 2004
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z Roadster
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '19380', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19380', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '19380', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1232', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2004, source: nhtsa-ncap, ref: '1232', added_by: importer}
+  - id: epa-20502
+    year: 2005
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '20502', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20502', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '20502', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '20502', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '20502', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2005, source: nhtsa-ncap, ref: '1637', added_by: importer}
+  - id: epa-20504
+    year: 2005
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z Roadster; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '20504', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20504', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '20504', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '20504', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '20504', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2005, source: nhtsa-ncap, ref: '1637', added_by: importer}
+  - id: epa-20500
+    year: 2005
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '20500', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20500', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '20500', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2005, source: nhtsa-ncap, ref: '1637', added_by: importer}
+  - id: epa-20501
+    year: 2005
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z; DVVT
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '20501', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20501', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (DVVT), source: epa-fueleconomy, ref: '20501', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '20501', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2005, source: nhtsa-ncap, ref: '1637', added_by: importer}
+  - id: epa-20503
+    year: 2005
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z Roadster
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '20503', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20503', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '20503', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1637', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2005, source: nhtsa-ncap, ref: '1637', added_by: importer}
+  - id: epa-21654
+    year: 2006
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '21654', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21654', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '21654', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '21654', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '21654', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2006, source: nhtsa-ncap, ref: '1827', added_by: importer}
+  - id: epa-21656
+    year: 2006
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z Roadster; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '21656', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21656', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '21656', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '21656', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '21656', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2006, source: nhtsa-ncap, ref: '1827', added_by: importer}
+  - id: epa-21653
+    year: 2006
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '21653', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21653', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '21653', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2006, source: nhtsa-ncap, ref: '1827', added_by: importer}
+  - id: epa-21655
+    year: 2006
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z Roadster
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '21655', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21655', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '21655', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1827', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2006, source: nhtsa-ncap, ref: '1827', added_by: importer}
+  - id: epa-23918
+    year: 2007
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '23918', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23918', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '23918', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '23918', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '23918', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2148', added_by: importer}
+  - id: epa-23920
+    year: 2007
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z Roadster; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '23920', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23920', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '23920', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '23920', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '23920', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2148', added_by: importer}
+  - id: epa-23917
+    year: 2007
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '23917', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23917', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '23917', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2148', added_by: importer}
+  - id: epa-23919
+    year: 2007
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z Roadster
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '23919', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23919', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '23919', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2148', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2148', added_by: importer}
+  - id: epa-24762
+    year: 2008
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '24762', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24762', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '24762', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '24762', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '24762', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2680', added_by: importer}
+  - id: epa-24764
+    year: 2008
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z Roadster; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '24764', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24764', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '24764', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '24764', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '24764', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2680', added_by: importer}
+  - id: epa-24761
+    year: 2008
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '24761', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24761', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '24761', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2680', added_by: importer}
+  - id: epa-24763
+    year: 2008
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z Roadster
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '24763', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24763', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '24763', added_by: importer}
+      esc:
+        - {value: Optional, raw: NHTSAElectronicStabilityControl=Optional, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2680', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2680', added_by: importer}
+  - id: epa-25795
+    year: 2009
+    label: 3.5L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 350z Roadster; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '25795', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25795', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '25795', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '25795', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '25795', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '25795', added_by: importer}
+  - id: epa-25794
+    year: 2009
+    label: 3.5L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 350z Roadster
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '25794', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25794', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '25794', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '25794', added_by: importer}
