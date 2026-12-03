@@ -1,0 +1,792 @@
+make: Mazda
+model: CX-5
+region: US
+generation: {number: 1, code: KE, years: [2013, 2016]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-32211
+    year: 2013
+    label: 2.0L 4-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: CX-5 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32211', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32211', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '32211', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '32211', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '32211', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32211', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7375', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7375', added_by: importer}
+  - id: epa-32224
+    year: 2013
+    label: 2.0L 4-cyl · Automatic (S6) · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32224', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32224', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '32224', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '32224', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '32224', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32224', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7376', added_by: importer}
+  - id: epa-32225
+    year: 2013
+    label: 2.0L 4-cyl · Manual 6-spd · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32225', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32225', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '32225', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32225', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7376', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7376', added_by: importer}
+  - id: epa-33405
+    year: 2014
+    label: 2.0L 4-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: CX-5 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33405', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33405', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33405', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33405', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33405', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33405', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8009', added_by: importer}
+  - id: epa-33403
+    year: 2014
+    label: 2.0L 4-cyl · Automatic (S6) · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33403', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33403', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33403', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33403', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33403', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33403', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8008', added_by: importer}
+  - id: epa-33402
+    year: 2014
+    label: 2.0L 4-cyl · Manual 6-spd · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33402', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33402', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33402', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33402', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8008', added_by: importer}
+  - id: epa-33404
+    year: 2014
+    label: 2.5L 4-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: CX-5 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33404', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33404', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33404', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33404', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33404', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33404', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8009', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8009', added_by: importer}
+  - id: epa-33401
+    year: 2014
+    label: 2.5L 4-cyl · Automatic (S6) · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33401', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33401', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33401', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33401', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33401', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33401', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8008', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8008', added_by: importer}
+  - id: epa-34657
+    year: 2015
+    label: 2.0L 4-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: CX-5 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34657', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34657', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34657', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '34657', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '34657', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34657', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9008', added_by: importer}
+  - id: epa-34652
+    year: 2015
+    label: 2.0L 4-cyl · Automatic (S6) · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34652', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34652', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34652', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '34652', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '34652', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34652', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9007', added_by: importer}
+  - id: epa-34653
+    year: 2015
+    label: 2.0L 4-cyl · Manual 6-spd · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34653', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34653', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34653', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34653', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9007', added_by: importer}
+  - id: epa-34658
+    year: 2015
+    label: 2.5L 4-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: CX-5 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34658', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34658', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34658', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '34658', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '34658', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34658', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9008', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9008', added_by: importer}
+  - id: epa-34654
+    year: 2015
+    label: 2.5L 4-cyl · Automatic (S6) · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34654', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34654', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34654', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '34654', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '34654', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34654', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9007', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9007', added_by: importer}
+  - id: epa-35988
+    year: 2016
+    label: 2.0L 4-cyl · Manual 6-spd · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35988', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35988', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '35988', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35988', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10003', added_by: importer}
+  - id: epa-35993
+    year: 2016
+    label: 2.5L 4-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: CX-5 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35993', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35993', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '35993', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35993', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35993', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35993', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10004', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10004', added_by: importer}
+  - id: epa-35989
+    year: 2016
+    label: 2.5L 4-cyl · Automatic (S6) · FWD
+    epa_notes: CX-5 2WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35989', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35989', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '35989', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35989', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35989', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35989', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10003', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10003', added_by: importer}
