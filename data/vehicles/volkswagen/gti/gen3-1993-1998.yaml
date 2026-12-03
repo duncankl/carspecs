@@ -1,0 +1,469 @@
+make: Volkswagen
+model: GTI
+region: US
+generation: {number: 3, code: Mk3, years: [1993, 1998]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-10007
+    year: 1993
+    label: 2.0L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Golf III / GTI; (FFS); 2MODE CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10007', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10007', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10007', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '10007', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '10007', added_by: importer}
+  - id: epa-29003
+    year: 1993
+    label: 2.0L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Golf III / GTI; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29003', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29003', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '29003', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '29003', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '29003', added_by: importer}
+  - id: epa-10008
+    year: 1993
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Golf III / GTI; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10008', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10008', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10008', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '10008', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '10008', added_by: importer}
+  - id: epa-11929
+    year: 1995
+    label: 2.8L 6-cyl · Manual 5-spd · FWD
+    epa_notes: GTI VR6; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11929', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      displacement:
+        - {value: 2.8, raw: 2.8 L, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11929', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11929', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '11929', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '11929', added_by: importer}
+  - id: epa-12791
+    year: 1996
+    label: 1.9L 4-cyl turbocharged · Manual 5-spd · FWD
+    epa_notes: Golf/GTI; (DSL,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '12791', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      displacement:
+        - {value: 1.9, raw: 1.9 L, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '12791', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      drive:
+        - {value: FWD, raw: 'Front-Wheel Drive ((DSL,TRBO))', source: epa-fueleconomy, ref: '12791', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      mpg_city:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      mpg_combined:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '12791', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12791', added_by: importer}
+  - id: epa-12792
+    year: 1996
+    label: 2.0L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Golf/GTI; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12792', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12792', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12792', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12792', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12792', added_by: importer}
+  - id: epa-12793
+    year: 1996
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Golf/GTI; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12793', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12793', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12793', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '12793', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12793', added_by: importer}
+  - id: epa-12794
+    year: 1996
+    label: 2.8L 6-cyl · Manual 5-spd · FWD
+    epa_notes: GTI VR6; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12794', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      displacement:
+        - {value: 2.8, raw: 2.8 L, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12794', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12794', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12794', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12794', added_by: importer}
+  - id: epa-13527
+    year: 1997
+    label: 1.9L 4-cyl turbocharged · Manual 5-spd · FWD
+    epa_notes: Golf/GTI; (DSL,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '13527', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      displacement:
+        - {value: 1.9, raw: 1.9 L, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '13527', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      drive:
+        - {value: FWD, raw: 'Front-Wheel Drive ((DSL,TRBO))', source: epa-fueleconomy, ref: '13527', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      mpg_city:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '13527', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13527', added_by: importer}
+  - id: epa-13528
+    year: 1997
+    label: 2.0L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Golf/GTI; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13528', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13528', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13528', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13528', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13528', added_by: importer}
+  - id: epa-13529
+    year: 1997
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Golf/GTI; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13529', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13529', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13529', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '13529', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13529', added_by: importer}
+  - id: epa-13530
+    year: 1997
+    label: 2.8L 6-cyl · Manual 5-spd · FWD
+    epa_notes: GTI VR6; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13530', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      displacement:
+        - {value: 2.8, raw: 2.8 L, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13530', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13530', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '13530', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13530', added_by: importer}
+  - id: epa-14266
+    year: 1998
+    label: 2.0L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Golf/GTI; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14266', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14266', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14266', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '14266', added_by: importer}
+  - id: epa-14267
+    year: 1998
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Golf/GTI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14267', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14267', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14267', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '14267', added_by: importer}
+  - id: epa-14268
+    year: 1998
+    label: 2.8L 6-cyl · Manual 5-spd · FWD
+    epa_notes: GTI VR6
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14268', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      displacement:
+        - {value: 2.8, raw: 2.8 L, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14268', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '14268', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '14268', added_by: importer}
