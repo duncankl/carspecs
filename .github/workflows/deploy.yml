@@ -18,14 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      # This repo uses SHA-256 object IDs, which actions/checkout can't fetch. Plain git can.
-      - name: Check out
-        env:
-          TOKEN: ${{ github.token }}
-        run: |
-          git clone --no-tags "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
-          git fetch --no-tags origin "+${GITHUB_REF}:refs/remotes/ci/head"
-          git checkout --detach "$GITHUB_SHA"
+      - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
