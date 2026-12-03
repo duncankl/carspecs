@@ -6,12 +6,16 @@ const S = {
   fields: [], fieldMap: {},
   filters: {},            // key -> {set: [values]} | {min, max} (canonical units)
   q: "", sort: { key: "year", dir: 1 }, cols: null, units: "us", trusted: false,
-  shown: 300, selected: null, compare: [], openGroups: new Set(["identity", "engine", "driveline"]),
+  shown: 300, selected: null, compare: [], closedGroups: new Set(), openFacets: null,
   expanded: new Set(), claims: {}, facetQuery: "",
 };
 const DEFAULT_COLS = ["year", "make", "model", "gen", "trim", "variant", "engine_config", "displacement",
   "power", "torque", "drive", "transmission_type", "gears", "mpg_combined", "curb_weight",
   "headlight_source", "nhtsa_overall"];
+// Filter boxes open by default; the rest start collapsed.
+const DEFAULT_OPEN = ["make", "model", "year", "msrp", "powertrain_type", "cylinders", "drive", "transmission_type"];
+// One mark per source tier, used in the table, the detail panel and the legend.
+const TIER_MARK = { official: "M", government: "G", secondary: "P", web: "W", user: "U", derived: "C" };
 const NONE = "__none__";
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -235,12 +239,23 @@ function renderFacets(counts, ranges) {
     const fs = g.fields.filter((f) => f.count > 0 && (isSetField(f) || isRangeField(f))
       && (!fq || f.label.toLowerCase().includes(fq)));
     if (!fs.length) continue;
-    const open = fq || S.openGroups.has(g.key) || fs.some((f) => S.filters[f.key]);
+    const open = fq || !S.closedGroups.has(g.key);
     html += `<details class="fgroup" data-group="${g.key}" ${open ? "open" : ""}><summary>${esc(g.label)}</summary>`;
-    for (const f of fs) html += isSetField(f) ? setFacet(f, counts[f.key]) : rangeFacet(f, ranges[f.key]);
+    for (const f of fs) {
+      const body = isSetField(f) ? setFacet(f, counts[f.key]) : rangeFacet(f, ranges[f.key]);
+      if (body) html += facetBox(f, body, fq || S.openFacets.has(f.key));
+    }
     html += "</details>";
   }
   $("#facet-list").innerHTML = html || `<div class="hint">No specs match.</div>`;
+}
+
+function facetBox(f, body, open) {
+  const flt = S.filters[f.key];
+  const n = flt ? (flt.set ? flt.set.length : 1) : 0;
+  return `<div class="facet ${open ? "open" : ""}" data-key="${f.key}">
+    <h4><button class="ftoggle" data-toggle="${f.key}" aria-expanded="${open}">${esc(f.label)}${n ? ` <span class="nsel">${n}</span>` : ""}</button>${flt ? ` <button class="link clear" data-clear="${f.key}">clear</button>` : ""}</h4>
+    ${open ? body : ""}</div>`;
 }
 
 function setFacet(f, m) {
@@ -255,7 +270,7 @@ function setFacet(f, m) {
   vals = known.concat(vals.includes(NONE) ? [NONE] : []);
   if (vals.length <= 1 && !flt && !vals.includes(NONE)) return ""; // nothing to choose between
   const limit = S.expanded.has(f.key) ? Infinity : 8;
-  let h = `<div class="facet" data-key="${f.key}"><h4>${esc(f.label)}${flt ? ` <button class="link clear" data-clear="${f.key}">clear</button>` : ""}</h4>`;
+  let h = "";
   vals.forEach((v, i) => {
     if (i >= limit && !sel.has(v)) return;
     const n = m.get(v) || 0;
@@ -263,7 +278,7 @@ function setFacet(f, m) {
     h += `<label class="opt ${n ? "" : "zero"} ${v === NONE ? "unknown" : ""}"><input type="checkbox" data-set="${f.key}" value="${esc(v)}" ${sel.has(v) ? "checked" : ""}>${esc(label)}<span class="n">${n}</span></label>`;
   });
   if (vals.length > limit) h += `<button class="link more" data-expand="${f.key}">Show all ${vals.length}</button>`;
-  return h + "</div>";
+  return h;
 }
 
 function rangeFacet(f, rng) {
@@ -279,10 +294,9 @@ function rangeFacet(f, rng) {
     ph = [a, b].map((x) => (typeof x === "number" ? +x.toFixed(d ? d.decimals : 2) : x));
   }
   const u = f.type === "ratio" ? ":1" : unitLabel(f);
-  return `<div class="facet" data-key="${f.key}"><h4>${esc(f.label)}${S.filters[f.key] ? ` <button class="link clear" data-clear="${f.key}">clear</button>` : ""}</h4>
-    <div class="range"><input type="number" step="any" data-range="${f.key}" data-end="lo" placeholder="${ph[0]}" value="${lo != null ? toDisplay(f, lo) : ""}">
+  return `<div class="range"><input type="number" step="any" data-range="${f.key}" data-end="lo" placeholder="${ph[0]}" value="${lo != null ? toDisplay(f, lo) : ""}">
     – <input type="number" step="any" data-range="${f.key}" data-end="hi" placeholder="${ph[1]}" value="${hi != null ? toDisplay(f, hi) : ""}">
-    <span class="u">${esc(u)}</span></div></div>`;
+    <span class="u">${esc(u)}</span></div>`;
 }
 
 function filterText(f, flt) {
@@ -326,7 +340,7 @@ function renderTable() {
       if (f.spec) {
         const tier = tierKeys[r.t[f.key]];
         if (!S.trusted && ["secondary", "web", "user"].includes(tier))
-          marks += `<span class="tier-mark t-${tier}" title="${esc(S.tiers[r.t[f.key]].label)} source">${{ secondary: "P", web: "W", user: "U" }[tier]}</span>`;
+          marks += tierMark(tier, "sup");
         if (r.x && r.x.includes(f.key)) marks += `<span class="disagree" title="Sources disagree; see details">±</span>`;
         if (r.a && r.a.includes(f.key)) marks += ` <span class="ai" title="Added by AI research">AI</span>`;
       }
@@ -353,6 +367,35 @@ function sourceLink(c) {
   return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>` : esc(title);
 }
 
+function tierMark(tier, cls = "") {
+  const t = S.tiers.find((x) => x.key === tier) || { label: tier };
+  return `<span class="tier-mark t-${tier} ${cls}" title="${esc(t.label)} source">${TIER_MARK[tier] || "?"}</span>`;
+}
+
+function legend() {
+  return `<div class="legend">${S.tiers.map((t) => `<span>${tierMark(t.key)} ${esc(t.label)}</span>`).join("")}
+    <span><span class="disagree">±</span> Sources disagree</span><span><span class="ai">AI</span> Added by AI</span>
+    <div class="legend-note">The table marks only press, web and user values (P, W, U).</div></div>`;
+}
+
+// "Toyota Tacoma" -> the closest-year row of that model, or null if it isn't in the data.
+function relatedRow(name, year) {
+  const n = name.toLowerCase();
+  let best = null;
+  for (const r of S.rows) {
+    if (`${r.make} ${r.model}`.toLowerCase() !== n) continue;
+    if (!best || Math.abs(r.year - year) < Math.abs(best.year - year)) best = r;
+  }
+  return best;
+}
+function modelLinks(names, year) {
+  return names.map((m) => {
+    const r = relatedRow(m, year);
+    return r ? `<a href="#" data-goto="${esc(r.id)}" title="${esc(r.year)} ${esc(r.make)} ${esc(r.model)}">${esc(m)}</a>`
+      : `<span class="not-in-db" title="Not in the database yet">${esc(m)}</span>`;
+  }).join(", ");
+}
+
 async function renderDetail() {
   const r = S.rows.find((x) => x.id === S.selected);
   const el = $("#detail");
@@ -360,16 +403,15 @@ async function renderDetail() {
   el.hidden = false;
   const claims = await claimsFor(r);
   if (S.selected !== r.id) return;
-  const tierLabel = Object.fromEntries(S.tiers.map((t) => [t.key, t.label]));
   const modelInfo = ((S.models[r.make] || {})[r.model]) || {};
   let h = `<button class="close" id="detail-close">✕</button>
     <h2>${esc(r.year)} ${esc(r.make)} ${esc(r.model)}${r.trim ? " " + esc(r.trim) : ""}</h2>
     <div class="sub">${esc(r.variant)}${r.gen ? " · " + esc(genLabel(r)) + (r.gen_years ? `, ${r.gen_years[0]}–${r.gen_years[1] || "present"}` : "") : ""}</div>
-    <div class="rowid" title="Row id (for carspecs set)">${esc(r.id)}</div>`;
+    <div class="rowid" title="Row id (for carspecs set)">${esc(r.id)}</div>${legend()}`;
   if (modelInfo.related || modelInfo.competitors) {
     h += `<div class="model-links">`;
-    if (modelInfo.related) h += `<div><b>Related:</b> ${modelInfo.related.map((m) => esc(m)).join(", ")}</div>`;
-    if (modelInfo.competitors) h += `<div><b>Competitors:</b> ${modelInfo.competitors.map((m) => esc(m)).join(", ")}</div>`;
+    if (modelInfo.related && modelInfo.related.length) h += `<div><b>Related:</b> ${modelLinks(modelInfo.related, r.year)}</div>`;
+    if (modelInfo.competitors && modelInfo.competitors.length) h += `<div><b>Competitors:</b> ${modelLinks(modelInfo.competitors, r.year)}</div>`;
     h += `</div>`;
   }
   for (const g of S.groups) {
@@ -383,14 +425,15 @@ async function renderDetail() {
     for (const f of have) {
       const cl = claims[f.key];
       const usedVal = specValue(r, f.key);
-      h += `<dt title="${esc(f.spec.description || "")}">${esc(f.label)}</dt><dd>`;
+      const dis = r.x && r.x.includes(f.key) ? ` <span class="disagree" title="Sources disagree">±</span>` : "";
+      h += `<dt title="${esc(f.spec.description || "")}">${esc(f.label)}${dis}</dt><dd>`;
       for (const c of cl) {
         const isUsed = S.trusted ? JSON.stringify(c.value) === JSON.stringify(usedVal) && c === cl.find((d) => JSON.stringify(d.value) === JSON.stringify(usedVal)) : c.primary;
         const val = c.value_max != null ? [c.value, c.value_max] : c.value;
         const tip = [c.raw && `As written: ${c.raw}`, c.note, c.level && `Stored at ${c.level} level`, c.added_by && `Added by ${c.added_by}`].filter(Boolean).join("\n");
         h += `<div class="claim ${isUsed ? "" : "alt"} ${c.superseded ? "superseded" : ""}" title="${esc(tip)}">
           <span class="val">${esc(fmt(f, val, true))}</span>
-          <span class="badge t-${c.tier}">${esc(tierLabel[c.tier] || c.tier)}</span>${c.added_by === "ai" ? `<span class="ai">AI</span>` : ""}
+          ${tierMark(c.tier)}${c.added_by === "ai" ? `<span class="ai" title="Added by AI">AI</span>` : ""}
           <span class="src">${sourceLink(c)}</span></div>`;
       }
       h += `</dd>`;
@@ -399,6 +442,7 @@ async function renderDetail() {
     if (missing.length) h += `<div class="unknown">Unknown: ${missing.map((f) => esc(f.label)).join(", ")}</div>`;
   }
   el.innerHTML = h;
+  el.scrollTop = 0;
   $("#detail-close").onclick = () => { S.selected = null; render(); };
 }
 
@@ -448,7 +492,7 @@ function writeHash() {
   try {
     if (location.hash.slice(1) !== h) history.replaceState(null, "", h ? "#" + h : location.pathname);
   } catch { /* sandboxed viewers may refuse */ }
-  try { localStorage.setItem("carspecs.prefs", JSON.stringify({ units: S.units, cols: S.cols })); } catch { /* storage unavailable */ }
+  try { localStorage.setItem("carspecs.prefs", JSON.stringify({ units: S.units, cols: S.cols, openFacets: [...S.openFacets], closedGroups: [...S.closedGroups] })); } catch { /* storage unavailable */ }
 }
 
 function readHash() {
@@ -456,6 +500,8 @@ function readHash() {
   try { prefs = JSON.parse(localStorage.getItem("carspecs.prefs") || "{}"); } catch { /* storage unavailable */ }
   if (prefs.units) S.units = prefs.units;
   if (prefs.cols) S.cols = prefs.cols;
+  S.openFacets = new Set(prefs.openFacets || DEFAULT_OPEN);
+  S.closedGroups = new Set(prefs.closedGroups || []);
   const p = new URLSearchParams(location.hash.slice(1));
   if (p.get("q")) S.q = p.get("q");
   try { if (p.get("f")) S.filters = JSON.parse(p.get("f")); } catch { /* ignore bad links */ }
@@ -474,6 +520,8 @@ function bind() {
   $("#units").addEventListener("click", (e) => { if (e.target.dataset.units) { S.units = e.target.dataset.units; render(); } });
   $("#trusted").addEventListener("change", (e) => { S.trusted = e.target.checked; render(); });
   $("#clear-filters").addEventListener("click", () => { S.filters = {}; S.q = ""; render(); });
+  $("#collapse-all").addEventListener("click", () => { S.openFacets.clear(); render(); });
+  $("#reset-boxes").addEventListener("click", () => { S.openFacets = new Set(DEFAULT_OPEN); S.closedGroups.clear(); render(); });
   $("#more").addEventListener("click", () => { S.shown += 500; renderTable(); });
 
   const facets = $(".facets");
@@ -498,12 +546,16 @@ function bind() {
   document.addEventListener("click", (e) => {
     const c = e.target.closest("[data-clear]");
     if (c) { delete S.filters[c.dataset.clear]; render(); return; }
+    const t = e.target.closest("[data-toggle]");
+    if (t) { const k = t.dataset.toggle; S.openFacets.has(k) ? S.openFacets.delete(k) : S.openFacets.add(k); render(); return; }
+    const go = e.target.closest("[data-goto]");
+    if (go) { e.preventDefault(); S.selected = go.dataset.goto; render(); return; }
     const x = e.target.closest("[data-expand]");
     if (x) { S.expanded.add(x.dataset.expand); render(); }
   });
   facets.addEventListener("toggle", (e) => {
     const g = e.target.dataset && e.target.dataset.group;
-    if (g) e.target.open ? S.openGroups.add(g) : S.openGroups.delete(g);
+    if (g && !S.facetQuery) { e.target.open ? S.closedGroups.delete(g) : S.closedGroups.add(g); writeHash(); }
   }, true);
 
   $("#grid thead").addEventListener("click", (e) => {

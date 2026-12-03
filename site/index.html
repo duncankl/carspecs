@@ -26,6 +26,7 @@
       <button id="clear-filters" class="link">Clear all</button>
     </div>
     <input id="facet-search" type="search" placeholder="Find a spec…" autocomplete="off">
+    <div class="facet-tools"><button id="collapse-all" class="link">Collapse all</button> · <button id="reset-boxes" class="link">Default view</button></div>
     <div id="active-filters"></div>
     <div id="facet-list"></div>
   </aside>
@@ -33,13 +34,6 @@
   <main class="results">
     <div class="results-head">
       <span id="count"></span>
-      <span class="legend">
-        <span class="tier-mark t-secondary">P</span> press
-        <span class="tier-mark t-web">W</span> web
-        <span class="tier-mark t-user">U</span> user
-        <span class="disagree">±</span> sources disagree
-        <span class="ai">AI</span> added by AI
-      </span>
     </div>
     <div class="table-wrap">
       <table id="grid"><thead></thead><tbody></tbody></table>
