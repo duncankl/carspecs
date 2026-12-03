@@ -20,8 +20,11 @@ const NUMERIC = new Set(["number", "integer", "ratio"]);
 // ---------------------------------------------------------------- loading
 async function load() {
   const get = (p) => fetch(p).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
-  const [rows, specs, sources, models] = await Promise.all([
-    get("data/vehicles.json"), get("data/specs.json"), get("data/sources.json"), get("data/models.json")]);
+  const [rows, specs, sources, models, meta] = await Promise.all([
+    get("data/vehicles.json"), get("data/specs.json"), get("data/sources.json"), get("data/models.json"),
+    get("data/meta.json").catch(() => ({}))]);
+  if (meta.mock) document.body.insertAdjacentHTML("afterbegin",
+    `<div class="mock-banner">MOCK DATA: fictional vehicles and made-up numbers, for testing the interface only</div>`);
   S.rows = rows; S.groups = specs.groups; S.tiers = specs.tiers; S.sources = sources; S.models = models;
   for (const [dim, units] of Object.entries(specs.units))
     for (const [k, u] of Object.entries(units)) S.unitInfo[k] = { ...u, dim };
@@ -442,12 +445,15 @@ function writeHash() {
   if (S.trusted) p.set("t", "1");
   if (S.selected) p.set("r", S.selected);
   const h = p.toString();
-  if (location.hash.slice(1) !== h) history.replaceState(null, "", h ? "#" + h : location.pathname);
-  localStorage.setItem("carspecs.prefs", JSON.stringify({ units: S.units, cols: S.cols }));
+  try {
+    if (location.hash.slice(1) !== h) history.replaceState(null, "", h ? "#" + h : location.pathname);
+  } catch { /* sandboxed viewers may refuse */ }
+  try { localStorage.setItem("carspecs.prefs", JSON.stringify({ units: S.units, cols: S.cols })); } catch { /* storage unavailable */ }
 }
 
 function readHash() {
-  const prefs = JSON.parse(localStorage.getItem("carspecs.prefs") || "{}");
+  let prefs = {};
+  try { prefs = JSON.parse(localStorage.getItem("carspecs.prefs") || "{}"); } catch { /* storage unavailable */ }
   if (prefs.units) S.units = prefs.units;
   if (prefs.cols) S.cols = prefs.cols;
   const p = new URLSearchParams(location.hash.slice(1));

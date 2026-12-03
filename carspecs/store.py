@@ -1,6 +1,7 @@
 """Reading and writing the YAML data files, keeping comments and order intact."""
 from __future__ import annotations
 
+import os
 import re
 from pathlib import Path
 
@@ -9,7 +10,8 @@ from ruamel.yaml.comments import CommentedMap, CommentedSeq
 
 from .registry import ROOT
 
-DATA = ROOT / "data"
+# CARSPECS_DATA lets tools (e.g. the mock data generator) build from another folder
+DATA = Path(os.environ.get("CARSPECS_DATA") or ROOT / "data")
 VEHICLES = DATA / "vehicles"
 SOURCES_FILE = DATA / "sources.yaml"
 MODELS_FILE = DATA / "models.yaml"

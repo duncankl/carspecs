@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 import json
+import os
 import sqlite3
+from pathlib import Path
 from collections import defaultdict
 
 from .model import (Row, _plain, claim_tier, flatten, is_trusted, resolve,
@@ -10,8 +12,9 @@ from .model import (Row, _plain, claim_tier, flatten, is_trusted, resolve,
 from .registry import ROOT, Registry, load_registry
 from .store import load, load_models, load_sources, slug, vehicle_files
 
-DIST = ROOT / "dist"
-SITE_DATA = ROOT / "site" / "data"
+DIST = Path(os.environ.get("CARSPECS_DIST") or ROOT / "dist")
+SITE_DATA = Path(os.environ.get("CARSPECS_SITE_DATA") or ROOT / "site" / "data")
+MOCK = os.environ.get("CARSPECS_MOCK") == "1"
 
 
 def canonicalize(row: Row, reg: Registry) -> None:
@@ -144,11 +147,12 @@ def build(quiet: bool = False) -> dict:
             for g in reg.groups],
         "units": reg.raw["units"]})
     write("models.json", models)
+    write("meta.json", {"mock": MOCK})
     stats = {"rows": len(site_rows), "models": len(claims_by_model),
              "claims": sum(len(cs) for r in rows for cs in r.claims.values())}
     if not quiet:
         print(f"built {stats['rows']} rows, {stats['models']} models, {stats['claims']} claims")
-        print(f"  {db_path.relative_to(ROOT)}\n  {SITE_DATA.relative_to(ROOT)}/")
+        print(f"  {db_path}\n  {SITE_DATA}/")
     return stats
 
 
