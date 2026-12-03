@@ -1,0 +1,742 @@
+make: Subaru
+model: Outback
+region: US
+generation: {number: 6, years: [2020, 2025]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-41570
+    year: 2020
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '41570', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '41570', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '41570', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '41570', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '41570', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14808', added_by: importer}
+  - id: epa-41569
+    year: 2020
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '41569', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41569', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '41569', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '41569', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '41569', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14808', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14808', added_by: importer}
+  - id: epa-42859
+    year: 2021
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42859', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '42859', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42859', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '42859', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42859', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15629', added_by: importer}
+  - id: epa-42858
+    year: 2021
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42858', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42858', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42858', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '42858', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42858', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15629', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15629', added_by: importer}
+  - id: epa-43866
+    year: 2022
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43866', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43866', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43866', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '43866', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43866', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16674', added_by: importer}
+  - id: epa-43867
+    year: 2022
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback Wilderness AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43867', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43867', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43867', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '43867', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43867', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16674', added_by: importer}
+  - id: epa-43865
+    year: 2022
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43865', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43865', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43865', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '43865', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43865', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16674', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16674', added_by: importer}
+  - id: epa-45409
+    year: 2023
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45409', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '45409', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45409', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '45409', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45409', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18426', added_by: importer}
+  - id: epa-45410
+    year: 2023
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback Wilderness AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45410', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '45410', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45410', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '45410', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45410', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18426', added_by: importer}
+  - id: epa-45408
+    year: 2023
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45408', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45408', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45408', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '45408', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45408', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '18426', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18426', added_by: importer}
+  - id: epa-46542
+    year: 2024
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46542', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46542', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46542', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '46542', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46542', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19381', added_by: importer}
+  - id: epa-46543
+    year: 2024
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback Wilderness AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46543', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46543', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46543', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '46543', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46543', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19381', added_by: importer}
+  - id: epa-46541
+    year: 2024
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46541', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46541', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46541', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '46541', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46541', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19381', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19381', added_by: importer}
+  - id: epa-47802
+    year: 2025
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47802', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47802', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47802', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '47802', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47802', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20026', added_by: importer}
+  - id: epa-47803
+    year: 2025
+    label: 2.4L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: Outback Wilderness AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47803', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47803', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47803', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '47803', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47803', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20026', added_by: importer}
+  - id: epa-47801
+    year: 2025
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Outback AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47801', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47801', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47801', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '47801', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47801', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20026', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20026', added_by: importer}
