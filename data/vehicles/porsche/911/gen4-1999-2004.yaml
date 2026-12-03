@@ -1,0 +1,845 @@
+make: Porsche
+model: '911'
+region: US
+generation: {number: 4, code: '996', years: [1999, 2004]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-14826
+    year: 1999
+    label: 3.4L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: 911 Carrera; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '14826', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14826', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14826', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '14826', added_by: importer}
+  - id: epa-29167
+    year: 1999
+    label: 3.4L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: 911 Carrera; FFS
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '29167', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29167', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFS), source: epa-fueleconomy, ref: '29167', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '29167', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '29167', added_by: importer}
+  - id: epa-14827
+    year: 1999
+    label: 3.4L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Carrera
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '14827', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14827', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14827', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '14827', added_by: importer}
+  - id: epa-29168
+    year: 1999
+    label: 3.4L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Carrera; FFS
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '29168', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29168', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFS), source: epa-fueleconomy, ref: '29168', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '29168', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '29168', added_by: importer}
+  - id: epa-15636
+    year: 2000
+    label: 3.4L 6-cyl · Automatic 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15636', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15636', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15636', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '15636', added_by: importer}
+  - id: epa-15635
+    year: 2000
+    label: 3.4L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: 911 Carrera; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15635', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15635', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15635', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '15635', added_by: importer}
+  - id: epa-15638
+    year: 2000
+    label: 3.4L 6-cyl · Manual 6-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15638', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15638', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15638', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '15638', added_by: importer}
+  - id: epa-15637
+    year: 2000
+    label: 3.4L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Carrera
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15637', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15637', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15637', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '15637', added_by: importer}
+  - id: epa-16485
+    year: 2001
+    label: 3.4L 6-cyl · Automatic (S5) · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera 2/4; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16485', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16485', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '16485', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '16485', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '16485', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '16485', added_by: importer}
+  - id: epa-16484
+    year: 2001
+    label: 3.4L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 911 Carrera 2/4; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16484', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16484', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '16484', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '16484', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '16484', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '16484', added_by: importer}
+  - id: epa-16483
+    year: 2001
+    label: 3.4L 6-cyl · Manual 6-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera 2/4
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16483', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16483', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '16483', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '16483', added_by: importer}
+  - id: epa-16482
+    year: 2001
+    label: 3.4L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Carrera 2/4
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16482', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      displacement:
+        - {value: 3.4, raw: 3.4 L, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16482', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '16482', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '16482', added_by: importer}
+  - id: epa-16487
+    year: 2001
+    label: 3.6L 6-cyl · Automatic (S5) · 4WD/AWD (type unspecified)
+    epa_notes: 911 Turbo; GUZZLER; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16487', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16487', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '16487', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '16487', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '16487', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16487', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '16487', added_by: importer}
+  - id: epa-16486
+    year: 2001
+    label: 3.6L 6-cyl · Manual 6-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Turbo; GUZZLER
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16486', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16486', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '16486', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16486', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '16486', added_by: importer}
+  - id: epa-17405
+    year: 2002
+    label: 3.6L 6-cyl turbocharged · Automatic (S5) · 4WD/AWD (type unspecified)
+    epa_notes: 911 Turbo; GUZZLER; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17405', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '17405', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '17405', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '17405', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '17405', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17405', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17405', added_by: importer}
+  - id: epa-17404
+    year: 2002
+    label: 3.6L 6-cyl turbocharged · Manual 6-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Turbo; GUZZLER
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17404', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '17404', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '17404', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17404', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17404', added_by: importer}
+  - id: epa-17372
+    year: 2002
+    label: 3.6L 6-cyl turbocharged · Manual 6-spd · RWD
+    epa_notes: 911 GT2; GUZZLER
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17372', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '17372', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (GUZZLER), source: epa-fueleconomy, ref: '17372', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17372', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '17372', added_by: importer}
+  - id: epa-17397
+    year: 2002
+    label: 3.6L 6-cyl · Automatic (S5) · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera 4 Cabriolet; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17397', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17397', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '17397', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '17397', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17397', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17397', added_by: importer}
+  - id: epa-17399
+    year: 2002
+    label: 3.6L 6-cyl · Automatic (S5) · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera 4S; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17399', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17399', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '17399', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '17399', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17399', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17399', added_by: importer}
+  - id: epa-17395
+    year: 2002
+    label: 3.6L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 911 Carrera; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17395', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17395', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '17395', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '17395', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17395', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17395', added_by: importer}
+  - id: epa-17401
+    year: 2002
+    label: 3.6L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 911 Carrera Cabriolet; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17401', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17401', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '17401', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '17401', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17401', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17401', added_by: importer}
+  - id: epa-17403
+    year: 2002
+    label: 3.6L 6-cyl · Automatic (S5) · RWD
+    epa_notes: 911 Targa; 2MODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17403', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17403', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S5), source: epa-fueleconomy, ref: '17403', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic (S5), source: epa-fueleconomy, ref: '17403', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17403', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17403', added_by: importer}
+  - id: epa-17396
+    year: 2002
+    label: 3.6L 6-cyl · Manual 6-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera 4 Cabriolet
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17396', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17396', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '17396', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17396', added_by: importer}
+  - id: epa-17398
+    year: 2002
+    label: 3.6L 6-cyl · Manual 6-spd · 4WD/AWD (type unspecified)
+    epa_notes: 911 Carrera 4S
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17398', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17398', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '17398', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17398', added_by: importer}
+  - id: epa-17394
+    year: 2002
+    label: 3.6L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Carrera
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17394', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17394', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17394', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17394', added_by: importer}
+  - id: epa-17400
+    year: 2002
+    label: 3.6L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Carrera Cabriolet
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17400', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17400', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17400', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17400', added_by: importer}
+  - id: epa-17402
+    year: 2002
+    label: 3.6L 6-cyl · Manual 6-spd · RWD
+    epa_notes: 911 Targa
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '17402', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17402', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17402', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '17402', added_by: importer}

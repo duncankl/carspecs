@@ -1,0 +1,285 @@
+make: Porsche
+model: '911'
+region: US
+generation: {number: 1, code: G-series, years: [1984, 1988]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-26590
+    year: 1984
+    label: 3.2L 6-cyl · Manual 5-spd
+    epa_notes: 911 SC; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26590', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      displacement:
+        - {value: 3.2, raw: 3.2 L, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26590', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '26590', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '26590', added_by: importer}
+  - id: epa-27708
+    year: 1984
+    label: 3.2L 6-cyl · Manual 5-spd · California
+    epa_notes: 911 SC; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27708', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      displacement:
+        - {value: 3.2, raw: 3.2 L, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27708', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '27708', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '27708', added_by: importer}
+  - id: epa-1736
+    year: 1986
+    label: 3.2L 6-cyl · Manual 5-spd · RWD
+    epa_notes: 911; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1736', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      displacement:
+        - {value: 3.2, raw: 3.2 L, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1736', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1736', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '1736', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '1736', added_by: importer}
+  - id: epa-1737
+    year: 1986
+    label: 3.3L 6-cyl turbocharged · Manual 4-spd · RWD
+    epa_notes: 911; (GUZZLER)  (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '1737', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      displacement:
+        - {value: 3.3, raw: 3.3 L, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '1737', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((GUZZLER)  (FFS,TRBO))', source: epa-fueleconomy, ref: '1737', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '1737', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '1737', added_by: importer}
+  - id: epa-2941
+    year: 1987
+    label: 3.2L 6-cyl · Manual 5-spd · RWD
+    epa_notes: 911; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '2941', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      displacement:
+        - {value: 3.2, raw: 3.2 L, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2941', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2941', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '2941', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '2941', added_by: importer}
+  - id: epa-2942
+    year: 1987
+    label: 3.3L 6-cyl turbocharged · Manual 4-spd · RWD
+    epa_notes: 911; (GUZZLER)  (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '2942', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      displacement:
+        - {value: 3.3, raw: 3.3 L, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '2942', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((GUZZLER)  (FFS,TRBO))', source: epa-fueleconomy, ref: '2942', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '2942', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '2942', added_by: importer}
+  - id: epa-4167
+    year: 1988
+    label: 3.2L 6-cyl · Manual 5-spd · RWD
+    epa_notes: 911 Carrera; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4167', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      displacement:
+        - {value: 3.2, raw: 3.2 L, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '4167', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '4167', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '4167', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '4167', added_by: importer}
+  - id: epa-4180
+    year: 1988
+    label: 3.2L 6-cyl · Manual 5-spd · RWD
+    epa_notes: 911 Carrera; (GUZZLER)  (FFS); EMS
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4180', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      displacement:
+        - {value: 3.2, raw: 3.2 L, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '4180', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((GUZZLER)  (FFS)), source: epa-fueleconomy, ref: '4180', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '4180', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '4180', added_by: importer}
+  - id: epa-4168
+    year: 1988
+    label: 3.3L 6-cyl turbocharged · Manual 4-spd · RWD
+    epa_notes: 911 Turbo; (GUZZLER)  (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4168', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      displacement:
+        - {value: 3.3, raw: 3.3 L, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '4168', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((GUZZLER)  (FFS,TRBO))', source: epa-fueleconomy, ref: '4168', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '4168', added_by: importer}
+      epa_size_class:
+        - {value: Minicompact Cars, raw: Minicompact Cars, source: epa-fueleconomy, ref: '4168', added_by: importer}
