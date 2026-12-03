@@ -1,0 +1,928 @@
+make: Jeep
+model: Wrangler
+region: US
+generation: {number: 2, code: TJ, years: [1997, 2006]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-29390
+    year: 1997
+    label: 2.5L 4-cyl · Automatic (L3) · 4WD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29390', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29390', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (L3), source: epa-fueleconomy, ref: '29390', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic (L3), source: epa-fueleconomy, ref: '29390', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '29390', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1997, source: nhtsa-ncap, ref: '3728', added_by: importer}
+  - id: epa-29389
+    year: 1997
+    label: 2.5L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29389', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29389', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '29389', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1997, source: nhtsa-ncap, ref: '3728', added_by: importer}
+  - id: epa-29392
+    year: 1997
+    label: 4.0L 6-cyl · Automatic (L3) · 4WD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29392', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29392', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (L3), source: epa-fueleconomy, ref: '29392', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic (L3), source: epa-fueleconomy, ref: '29392', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '29392', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1997, source: nhtsa-ncap, ref: '3728', added_by: importer}
+  - id: epa-29391
+    year: 1997
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29391', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29391', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '29391', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3728', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1997, source: nhtsa-ncap, ref: '3728', added_by: importer}
+  - id: epa-14747
+    year: 1998
+    label: 2.5L 4-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14747', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14747', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14747', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14747', added_by: importer}
+  - id: epa-14748
+    year: 1998
+    label: 2.5L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14748', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14748', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14748', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14748', added_by: importer}
+  - id: epa-14749
+    year: 1998
+    label: 4.0L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14749', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14749', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '14749', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14749', added_by: importer}
+  - id: epa-14750
+    year: 1998
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14750', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14750', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14750', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14750', added_by: importer}
+  - id: epa-15544
+    year: 1999
+    label: 2.5L 4-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15544', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15544', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '15544', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3984', added_by: importer}
+  - id: epa-15545
+    year: 1999
+    label: 2.5L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15545', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15545', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '15545', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3984', added_by: importer}
+  - id: epa-15546
+    year: 1999
+    label: 4.0L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15546', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15546', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '15546', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3984', added_by: importer}
+  - id: epa-15547
+    year: 1999
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15547', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15547', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '15547', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3984', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3984', added_by: importer}
+  - id: epa-16357
+    year: 2000
+    label: 2.5L 4-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16357', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16357', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '16357', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4118', added_by: importer}
+  - id: epa-16358
+    year: 2000
+    label: 2.5L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16358', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16358', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '16358', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4118', added_by: importer}
+  - id: epa-16359
+    year: 2000
+    label: 4.0L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16359', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16359', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '16359', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4118', added_by: importer}
+  - id: epa-16360
+    year: 2000
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16360', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16360', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '16360', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4118', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4118', added_by: importer}
+  - id: epa-17247
+    year: 2001
+    label: 2.5L 4-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17247', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17247', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '17247', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2001, source: nhtsa-ncap, ref: '4344', added_by: importer}
+  - id: epa-17248
+    year: 2001
+    label: 2.5L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17248', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17248', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '17248', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2001, source: nhtsa-ncap, ref: '4344', added_by: importer}
+  - id: epa-17249
+    year: 2001
+    label: 4.0L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17249', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17249', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '17249', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2001, source: nhtsa-ncap, ref: '4344', added_by: importer}
+  - id: epa-17250
+    year: 2001
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17250', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17250', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '17250', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4344', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2001, source: nhtsa-ncap, ref: '4344', added_by: importer}
+  - id: epa-18201
+    year: 2002
+    label: 2.5L 4-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18201', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18201', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '18201', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2002, source: nhtsa-ncap, ref: '4490', added_by: importer}
+  - id: epa-18202
+    year: 2002
+    label: 2.5L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18202', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18202', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '18202', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2002, source: nhtsa-ncap, ref: '4490', added_by: importer}
+  - id: epa-18203
+    year: 2002
+    label: 4.0L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18203', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18203', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '18203', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2002, source: nhtsa-ncap, ref: '4490', added_by: importer}
+  - id: epa-18204
+    year: 2002
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wrangler 4WD; SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18204', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18204', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '18204', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4490', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2002, source: nhtsa-ncap, ref: '4490', added_by: importer}
