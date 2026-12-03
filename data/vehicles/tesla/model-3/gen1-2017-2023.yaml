@@ -1,0 +1,1148 @@
+make: Tesla
+model: Model 3
+region: US
+generation: {number: 1, years: [2017, 2023]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-39769
+    year: 2017
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Long Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '39769', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '39769', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '39769', added_by: importer}
+      mpg_city:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      mpg_highway:
+        - {value: 120, raw: 120 MPGe, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      mpg_combined:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39769', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11834', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '11834', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '11834', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11834', added_by: importer}
+  - id: epa-40385
+    year: 2018
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range  AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '40385', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '40385', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '40385', added_by: importer}
+      mpg_city:
+        - {value: 120, raw: 120 MPGe, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40385', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12816', added_by: importer}
+  - id: epa-40386
+    year: 2018
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range  AWD Performance
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '40386', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '40386', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '40386', added_by: importer}
+      mpg_city:
+        - {value: 120, raw: 120 MPGe, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40386', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '12816', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12816', added_by: importer}
+  - id: epa-39836
+    year: 2018
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Long Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '39836', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '39836', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '39836', added_by: importer}
+      mpg_city:
+        - {value: 136, raw: 136 MPGe, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      mpg_highway:
+        - {value: 123, raw: 123 MPGe, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      mpg_combined:
+        - {value: 130, raw: 130 MPGe, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39836', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12778', added_by: importer}
+  - id: epa-41056
+    year: 2018
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Mid Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41056', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41056', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41056', added_by: importer}
+      mpg_city:
+        - {value: 128, raw: 128 MPGe, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      mpg_highway:
+        - {value: 117, raw: 117 MPGe, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      mpg_combined:
+        - {value: 123, raw: 123 MPGe, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      range:
+        - {value: 418.42944, raw: 260 mi, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41056', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '12778', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12778', added_by: importer}
+  - id: epa-41190
+    year: 2019
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41190', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41190', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41190', added_by: importer}
+      mpg_city:
+        - {value: 120, raw: 120 MPGe, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41190', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '14093', added_by: importer}
+  - id: epa-41191
+    year: 2019
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range AWD Performance
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41191', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41191', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41191', added_by: importer}
+      mpg_city:
+        - {value: 120, raw: 120 MPGe, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41191', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14093', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '14093', added_by: importer}
+  - id: epa-41188
+    year: 2019
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Mid Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41188', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41188', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41188', added_by: importer}
+      mpg_city:
+        - {value: 128, raw: 128 MPGe, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      mpg_highway:
+        - {value: 117, raw: 117 MPGe, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      mpg_combined:
+        - {value: 123, raw: 123 MPGe, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      range:
+        - {value: 424.86681600000003, raw: 264 mi, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41188', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '14094', added_by: importer}
+  - id: epa-41189
+    year: 2019
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Long Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41189', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41189', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41189', added_by: importer}
+      mpg_city:
+        - {value: 136, raw: 136 MPGe, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      mpg_highway:
+        - {value: 123, raw: 123 MPGe, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      mpg_combined:
+        - {value: 130, raw: 130 MPGe, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      range:
+        - {value: 498.89664000000005, raw: 310 mi, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41189', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '14094', added_by: importer}
+  - id: epa-41415
+    year: 2019
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Standard Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41415', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41415', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41415', added_by: importer}
+      mpg_city:
+        - {value: 138, raw: 138 MPGe, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      mpg_highway:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      mpg_combined:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      range:
+        - {value: 354.05568000000005, raw: 220 mi, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41415', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '14094', added_by: importer}
+  - id: epa-41416
+    year: 2019
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Standard Range Plus
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '41416', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '41416', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '41416', added_by: importer}
+      mpg_city:
+        - {value: 140, raw: 140 MPGe, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      mpg_highway:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      mpg_combined:
+        - {value: 133, raw: 133 MPGe, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      range:
+        - {value: 386.24256, raw: 240 mi, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41416', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14094', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '14094', added_by: importer}
+  - id: epa-42275
+    year: 2020
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42275', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42275', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42275', added_by: importer}
+      mpg_city:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      mpg_highway:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      mpg_combined:
+        - {value: 121, raw: 121 MPGe, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      range:
+        - {value: 518.2087680000001, raw: 322 mi, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42275', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15104', added_by: importer}
+  - id: epa-42279
+    year: 2020
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range Performance AWD (18in)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42279', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42279', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42279', added_by: importer}
+      mpg_city:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      mpg_highway:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      mpg_combined:
+        - {value: 121, raw: 121 MPGe, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      range:
+        - {value: 518.2087680000001, raw: 322 mi, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42279', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15104', added_by: importer}
+  - id: epa-42280
+    year: 2020
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range Performance AWD (19in)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42280', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42280', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42280', added_by: importer}
+      mpg_city:
+        - {value: 119, raw: 119 MPGe, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      range:
+        - {value: 489.24057600000003, raw: 304 mi, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42280', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15104', added_by: importer}
+  - id: epa-42281
+    year: 2020
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range Performance AWD (20in)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42281', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42281', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42281', added_by: importer}
+      mpg_city:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      mpg_highway:
+        - {value: 107, raw: 107 MPGe, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      mpg_combined:
+        - {value: 113, raw: 113 MPGe, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      range:
+        - {value: 481.19385600000004, raw: 299 mi, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42281', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15104', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15104', added_by: importer}
+  - id: epa-42274
+    year: 2020
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Long Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42274', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42274', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42274', added_by: importer}
+      mpg_city:
+        - {value: 136, raw: 136 MPGe, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      mpg_highway:
+        - {value: 123, raw: 123 MPGe, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      mpg_combined:
+        - {value: 130, raw: 130 MPGe, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      range:
+        - {value: 531.08352, raw: 330 mi, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42274', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15105', added_by: importer}
+  - id: epa-42276
+    year: 2020
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Mid Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42276', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42276', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42276', added_by: importer}
+      mpg_city:
+        - {value: 128, raw: 128 MPGe, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      mpg_highway:
+        - {value: 117, raw: 117 MPGe, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      mpg_combined:
+        - {value: 123, raw: 123 MPGe, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      range:
+        - {value: 424.86681600000003, raw: 264 mi, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42276', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15105', added_by: importer}
+  - id: epa-42277
+    year: 2020
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Standard Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42277', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42277', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42277', added_by: importer}
+      mpg_city:
+        - {value: 138, raw: 138 MPGe, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      mpg_highway:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      mpg_combined:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      range:
+        - {value: 354.05568000000005, raw: 220 mi, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42277', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15105', added_by: importer}
+  - id: epa-42278
+    year: 2020
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Standard Range Plus
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '42278', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '42278', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '42278', added_by: importer}
+      mpg_city:
+        - {value: 148, raw: 148 MPGe, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      mpg_highway:
+        - {value: 132, raw: 132 MPGe, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      mpg_combined:
+        - {value: 141, raw: 141 MPGe, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      range:
+        - {value: 402.336, raw: 250 mi, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42278', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15105', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '15105', added_by: importer}
+  - id: epa-43401
+    year: 2021
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '43401', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '43401', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '43401', added_by: importer}
+      mpg_city:
+        - {value: 141, raw: 141 MPGe, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      mpg_highway:
+        - {value: 127, raw: 127 MPGe, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      mpg_combined:
+        - {value: 134, raw: 134 MPGe, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      range:
+        - {value: 568.098432, raw: 353 mi, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '43401', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43401', added_by: importer}
+  - id: epa-43402
+    year: 2021
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Performance AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '43402', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '43402', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '43402', added_by: importer}
+      mpg_city:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      mpg_highway:
+        - {value: 107, raw: 107 MPGe, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      mpg_combined:
+        - {value: 113, raw: 113 MPGe, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      range:
+        - {value: 506.94336000000004, raw: 315 mi, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '43402', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43402', added_by: importer}
+  - id: epa-43821
+    year: 2021
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 Standard Range Plus RWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '43821', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '43821', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '43821', added_by: importer}
+      mpg_city:
+        - {value: 150, raw: 150 MPGe, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      mpg_highway:
+        - {value: 133, raw: 133 MPGe, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      mpg_combined:
+        - {value: 142, raw: 142 MPGe, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      range:
+        - {value: 423.257472, raw: 263 mi, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '43821', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43821', added_by: importer}
+  - id: epa-45011
+    year: 2022
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '45011', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '45011', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '45011', added_by: importer}
+      mpg_city:
+        - {value: 134, raw: 134 MPGe, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      mpg_highway:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      mpg_combined:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      range:
+        - {value: 576.145152, raw: 358 mi, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45011', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16534', added_by: importer}
+  - id: epa-45012
+    year: 2022
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Performance AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '45012', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '45012', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '45012', added_by: importer}
+      mpg_city:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      mpg_highway:
+        - {value: 107, raw: 107 MPGe, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      mpg_combined:
+        - {value: 113, raw: 113 MPGe, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      range:
+        - {value: 506.94336000000004, raw: 315 mi, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45012', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16534', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16534', added_by: importer}
+  - id: epa-45013
+    year: 2022
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 RWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '45013', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '45013', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '45013', added_by: importer}
+      mpg_city:
+        - {value: 138, raw: 138 MPGe, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      mpg_highway:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      mpg_combined:
+        - {value: 132, raw: 132 MPGe, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      range:
+        - {value: 437.74156800000003, raw: 272 mi, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45013', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16533', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16533', added_by: importer}
+  - id: epa-46204
+    year: 2023
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Long Range AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '46204', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '46204', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '46204', added_by: importer}
+      mpg_city:
+        - {value: 134, raw: 134 MPGe, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      mpg_highway:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      mpg_combined:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      range:
+        - {value: 576.145152, raw: 358 mi, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46204', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19945', added_by: importer}
+  - id: epa-46205
+    year: 2023
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Model 3 Performance AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '46205', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '46205', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '46205', added_by: importer}
+      mpg_city:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      mpg_highway:
+        - {value: 107, raw: 107 MPGe, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      mpg_combined:
+        - {value: 113, raw: 113 MPGe, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      range:
+        - {value: 506.94336000000004, raw: 315 mi, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46205', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19945', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19945', added_by: importer}
+  - id: epa-46206
+    year: 2023
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Model 3 RWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '46206', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '46206', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '46206', added_by: importer}
+      mpg_city:
+        - {value: 138, raw: 138 MPGe, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      mpg_highway:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      mpg_combined:
+        - {value: 132, raw: 132 MPGe, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      range:
+        - {value: 437.74156800000003, raw: 272 mi, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46206', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19944', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19944', added_by: importer}
