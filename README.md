@@ -31,6 +31,15 @@ Re-running `add` is safe: it only replaces values it wrote itself. Anything you 
 
 Before adding a new model, give it generation year ranges in `data/models.yaml`. Without them, everything goes into `unassigned.yaml`.
 
+### Adding many models at once
+
+List them in `data/models.yaml` (generations optional) and push to `main`. The **Sync models** workflow imports every listed model that has no data yet, commits each one as it finishes, and redeploys. Models whose names EPA doesn't know are skipped, and the run summary suggests the right spelling (or add `epa_base_model:` to the entry). Locally:
+
+```bash
+carspecs sync              # import listed models with no data yet
+carspecs sync --all        # re-import everything (refresh from EPA/NHTSA)
+```
+
 ### Requests from the website
 
 Anyone with a GitHub account can ask for a model: **Request a vehicle** on the site (or *New issue → Request a vehicle* on GitHub). The `Vehicle request` workflow then:

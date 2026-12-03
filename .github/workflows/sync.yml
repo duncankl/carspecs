@@ -1,0 +1,62 @@
+name: Sync models
+
+# Imports every model in data/models.yaml that has no data yet (EPA + NHTSA, no AI).
+# Runs when models.yaml changes on main, or by hand (with "re-import all" to refresh everything).
+
+on:
+  push:
+    branches: [main]
+    paths: [data/models.yaml]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Re-import models that already have data too (refresh from EPA/NHTSA)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write   # to start the deploy workflow
+
+concurrency:
+  group: data-write   # one data-changing job at a time
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main, in case this run waited behind another
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Import
+        env:
+          ALL: ${{ inputs.all && '--all' || '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Commits after each model, so a long run keeps what it finished if it stops early.
+          carspecs sync $ALL --commit --no-build --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Push and deploy
+        if: always()
+        run: |
+          if [ "$(git rev-list --count origin/main..HEAD)" = 0 ]; then echo "nothing new"; exit 0; fi
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep 5
+          done
+          gh workflow run deploy.yml --ref main

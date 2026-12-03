@@ -213,6 +213,22 @@ def cmd_request(a):
     sys.exit(1 if res["status"] == "error" and not a.event else 0)
 
 
+def cmd_sync(a):
+    from .sync import commit, report, sync
+    after = (lambda make, model: commit(f"Import {make} {model} from EPA and NHTSA")) if a.commit else None
+    res = sync(include_existing=a.all, after_each=after)
+    text = report(res)
+    print("\n" + text)
+    if a.summary:
+        with open(a.summary, "a", encoding="utf-8") as f:
+            f.write(text)
+    if not a.no_build and res["imported"]:
+        errs = _validate_report()
+        if not errs:
+            from .build import build
+            build()
+
+
 def cmd_serve(a):
     cmd_build(argparse.Namespace(force=False))
     import functools
@@ -289,6 +305,13 @@ def main(argv=None):
     s.add_argument("--repo", help="owner/name, for the site link (default: $GITHUB_REPOSITORY)")
     s.add_argument("--out", default="request-out", help="folder for result.json and comment.md")
     s.set_defaults(fn=cmd_request)
+
+    s = sub.add_parser("sync", help="import every model in data/models.yaml that has no data yet")
+    s.add_argument("--all", action="store_true", help="re-import models that already have data too")
+    s.add_argument("--commit", action="store_true", help="git commit data/ after each model")
+    s.add_argument("--summary", metavar="FILE", help="append a markdown report to FILE")
+    s.add_argument("--no-build", action="store_true")
+    s.set_defaults(fn=cmd_sync)
 
     s = sub.add_parser("serve")
     s.add_argument("--port", type=int, default=8000)
