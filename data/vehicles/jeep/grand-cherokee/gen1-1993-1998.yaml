@@ -1,0 +1,958 @@
+make: Jeep
+model: Grand Cherokee
+region: US
+generation: {number: 1, code: ZJ, years: [1993, 1998]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-10549
+    year: 1993
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10549', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10549', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10549', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '10549', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3241', added_by: importer}
+  - id: epa-10550
+    year: 1993
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10550', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10550', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10550', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '10550', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3241', added_by: importer}
+  - id: epa-29061
+    year: 1993
+    label: 4.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29061', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29061', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '29061', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29061', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '29061', added_by: importer}
+  - id: epa-10551
+    year: 1993
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10551', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10551', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10551', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '10551', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3241', added_by: importer}
+  - id: epa-10552
+    year: 1993
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10552', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10552', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10552', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '10552', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3241', added_by: importer}
+  - id: epa-10553
+    year: 1993
+    label: 5.2L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10553', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10553', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10553', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '10553', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3241', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3241', added_by: importer}
+  - id: epa-11510
+    year: 1994
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11510', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11510', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11510', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '11510', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3268', added_by: importer}
+  - id: epa-11456
+    year: 1994
+    label: 4.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11456', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11456', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11456', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '11456', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '11456', added_by: importer}
+  - id: epa-11511
+    year: 1994
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11511', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11511', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11511', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '11511', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3268', added_by: importer}
+  - id: epa-11512
+    year: 1994
+    label: 5.2L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11512', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11512', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11512', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '11512', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3268', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3268', added_by: importer}
+  - id: epa-12460
+    year: 1995
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12460', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12460', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12460', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '12460', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3512', added_by: importer}
+  - id: epa-12413
+    year: 1995
+    label: 4.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12413', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12413', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12413', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12413', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '12413', added_by: importer}
+  - id: epa-12461
+    year: 1995
+    label: 4.0L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS); SIL
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12461', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12461', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12461', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '12461', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3512', added_by: importer}
+  - id: epa-12462
+    year: 1995
+    label: 5.2L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12462', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12462', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12462', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '12462', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3512', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3512', added_by: importer}
+  - id: epa-13205
+    year: 1996
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13205', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13205', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13205', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13205', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3584', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3584', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3584', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3584', added_by: importer}
+  - id: epa-13149
+    year: 1996
+    label: 4.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13149', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13149', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13149', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13149', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13149', added_by: importer}
+  - id: epa-13206
+    year: 1996
+    label: 5.2L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13206', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13206', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13206', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13206', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3584', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3584', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3584', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3584', added_by: importer}
+  - id: epa-13931
+    year: 1997
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13931', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13931', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13931', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13931', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3729', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3729', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3729', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1997, source: nhtsa-ncap, ref: '3729', added_by: importer}
+  - id: epa-13870
+    year: 1997
+    label: 4.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13870', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13870', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13870', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13870', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13870', added_by: importer}
+  - id: epa-13932
+    year: 1997
+    label: 5.2L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13932', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13932', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13932', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13932', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3729', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3729', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3729', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1997, source: nhtsa-ncap, ref: '3729', added_by: importer}
+  - id: epa-13871
+    year: 1997
+    label: 5.2L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13871', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13871', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13871', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13871', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13871', added_by: importer}
+  - id: epa-14744
+    year: 1998
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14744', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14744', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14744', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3845', added_by: importer}
+  - id: epa-14667
+    year: 1998
+    label: 4.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14667', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14667', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14667', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 2WD, raw: Special Purpose Vehicle 2WD, source: epa-fueleconomy, ref: '14667', added_by: importer}
+  - id: epa-14745
+    year: 1998
+    label: 5.2L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14745', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14745', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14745', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3845', added_by: importer}
+  - id: epa-14668
+    year: 1998
+    label: 5.2L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Grand Cherokee 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14668', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14668', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '14668', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 2WD, raw: Special Purpose Vehicle 2WD, source: epa-fueleconomy, ref: '14668', added_by: importer}
+  - id: epa-14746
+    year: 1998
+    label: 5.9L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '14746', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      displacement:
+        - {value: 5.9, raw: 5.9 L, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14746', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '14746', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3845', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1998, source: nhtsa-ncap, ref: '3845', added_by: importer}

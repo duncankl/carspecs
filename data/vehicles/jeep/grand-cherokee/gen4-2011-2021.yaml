@@ -1,0 +1,3094 @@
+make: Jeep
+model: Grand Cherokee
+region: US
+generation: {number: 4, code: WK2, years: [2011, 2021]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-30210
+    year: 2011
+    label: 3.6L 6-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '30210', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30210', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '30210', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '30210', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '512', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '512', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '512', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '512', added_by: importer}
+  - id: epa-34763
+    year: 2011
+    label: 3.6L 6-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34763', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34763', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34763', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '512', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '512', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '512', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '512', added_by: importer}
+  - id: epa-30186
+    year: 2011
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: Grand Cherokee 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '30186', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30186', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '30186', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30186', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '101', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '101', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '101', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '101', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '101', added_by: importer}
+  - id: epa-34760
+    year: 2011
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34760', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34760', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34760', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '101', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '101', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '101', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '101', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '101', added_by: importer}
+  - id: epa-30209
+    year: 2011
+    label: 5.7L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30209', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30209', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '30209', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '512', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '512', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '512', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '512', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '512', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '512', added_by: importer}
+  - id: epa-30185
+    year: 2011
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30185', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30185', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30185', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '101', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '101', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '101', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '101', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '101', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '101', added_by: importer}
+  - id: epa-31520
+    year: 2012
+    label: 3.6L 6-cyl · Automatic 5-spd · AWD
+    epa_notes: Grand Cherokee 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31520', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31520', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31520', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31520', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6591', added_by: importer}
+  - id: epa-31491
+    year: 2012
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: Grand Cherokee 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31491', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31491', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31491', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31491', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6323', added_by: importer}
+  - id: epa-31521
+    year: 2012
+    label: 5.7L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31521', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31521', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31521', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6591', added_by: importer}
+  - id: epa-31917
+    year: 2012
+    label: 5.7L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31917', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31917', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31917', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6323', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6323', added_by: importer}
+  - id: epa-31522
+    year: 2012
+    label: 6.4L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee SRT8 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '31522', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31522', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31522', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6591', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6591', added_by: importer}
+  - id: epa-32653
+    year: 2013
+    label: 3.6L 6-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32653', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32653', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32653', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32653', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7234', added_by: importer}
+  - id: epa-32647
+    year: 2013
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: Grand Cherokee 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32647', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32647', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32647', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32647', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7233', added_by: importer}
+  - id: epa-32757
+    year: 2013
+    label: 5.7L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '32757', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32757', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32757', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7234', added_by: importer}
+  - id: epa-32754
+    year: 2013
+    label: 5.7L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '32754', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32754', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32754', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7233', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7233', added_by: importer}
+  - id: epa-32758
+    year: 2013
+    label: 6.4L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee SRT8
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '32758', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32758', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32758', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7234', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7234', added_by: importer}
+  - id: epa-34569
+    year: 2014
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '34569', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '34569', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '34569', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34569', added_by: importer}
+  - id: epa-34568
+    year: 2014
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '34568', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '34568', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '34568', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34568', added_by: importer}
+  - id: epa-33498
+    year: 2014
+    label: 3.6L 6-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33498', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33498', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33498', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33498', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33498', added_by: importer}
+  - id: epa-33496
+    year: 2014
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33496', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33496', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33496', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33496', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33496', added_by: importer}
+  - id: epa-33499
+    year: 2014
+    label: 5.7L 8-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '33499', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33499', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33499', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33499', added_by: importer}
+  - id: epa-33497
+    year: 2014
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '33497', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33497', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33497', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33497', added_by: importer}
+  - id: epa-33463
+    year: 2014
+    label: 6.4L 8-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee SRT8
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '33463', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33463', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33463', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33463', added_by: importer}
+  - id: epa-35759
+    year: 2015
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '35759', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '35759', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35759', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9209', added_by: importer}
+  - id: epa-35756
+    year: 2015
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '35756', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '35756', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35756', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9208', added_by: importer}
+  - id: epa-35408
+    year: 2015
+    label: 3.6L 6-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '35408', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35408', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '35408', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35408', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9209', added_by: importer}
+  - id: epa-35404
+    year: 2015
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '35404', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35404', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '35404', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35404', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9208', added_by: importer}
+  - id: epa-35410
+    year: 2015
+    label: 5.7L 8-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '35410', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35410', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35410', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9209', added_by: importer}
+  - id: epa-35405
+    year: 2015
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '35405', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35405', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35405', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9208', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9208', added_by: importer}
+  - id: epa-35409
+    year: 2015
+    label: 6.4L 8-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee SRT8 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '35409', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35409', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35409', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9209', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9209', added_by: importer}
+  - id: epa-37213
+    year: 2016
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '37213', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37213', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37213', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10913', added_by: importer}
+  - id: epa-37208
+    year: 2016
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '37208', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37208', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37208', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10914', added_by: importer}
+  - id: epa-37214
+    year: 2016
+    label: 3.6L 6-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37214', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37214', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '37214', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10913', added_by: importer}
+  - id: epa-37209
+    year: 2016
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37209', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37209', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '37209', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10914', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10914', added_by: importer}
+  - id: epa-37215
+    year: 2016
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '37215', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37215', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37215', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10913', added_by: importer}
+  - id: epa-37212
+    year: 2016
+    label: 6.4L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee SRT8 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '37212', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37212', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37212', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10913', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10913', added_by: importer}
+  - id: epa-37863
+    year: 2017
+    label: 3.6L 6-cyl · Automatic 8-spd · 4WD (type unspecified)
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37863', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37863', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '37863', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11349', added_by: importer}
+  - id: epa-37857
+    year: 2017
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37857', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37857', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '37857', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11350', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11350', added_by: importer}
+  - id: epa-37861
+    year: 2017
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '37861', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37861', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37861', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11349', added_by: importer}
+  - id: epa-37862
+    year: 2017
+    label: 6.4L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee SRT 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '37862', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37862', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37862', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11349', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11349', added_by: importer}
+  - id: epa-40043
+    year: 2018
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '40043', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40043', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40043', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12448', added_by: importer}
+  - id: epa-40042
+    year: 2018
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '40042', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40042', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40042', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12449', added_by: importer}
+  - id: epa-39103
+    year: 2018
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39103', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39103', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '39103', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12448', added_by: importer}
+  - id: epa-39101
+    year: 2018
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39101', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39101', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '39101', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12449', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12449', added_by: importer}
+  - id: epa-39319
+    year: 2018
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '39319', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39319', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39319', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12448', added_by: importer}
+  - id: epa-39523
+    year: 2018
+    label: 6.2L 8-cyl supercharged · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee TrackHawk 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39523', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      displacement:
+        - {value: 6.2, raw: 6.2 L, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '39523', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39523', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12448', added_by: importer}
+  - id: epa-39188
+    year: 2018
+    label: 6.4L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee SRT 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39188', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39188', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39188', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12448', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12448', added_by: importer}
+  - id: epa-41435
+    year: 2019
+    label: 3.0L 6-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=Diesel, fuelType=Diesel', source: epa-fueleconomy, ref: '41435', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '41435', added_by: importer}
+      fuel_type:
+        - {value: Diesel, raw: Diesel, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41435', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13572', added_by: importer}
+  - id: epa-40673
+    year: 2019
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40673', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40673', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '40673', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13572', added_by: importer}
+  - id: epa-40670
+    year: 2019
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40670', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40670', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '40670', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13573', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13573', added_by: importer}
+  - id: epa-40674
+    year: 2019
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '40674', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40674', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40674', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13572', added_by: importer}
+  - id: epa-40921
+    year: 2019
+    label: 6.2L 8-cyl supercharged · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee Trackhawk 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '40921', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      displacement:
+        - {value: 6.2, raw: 6.2 L, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '40921', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40921', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13572', added_by: importer}
+  - id: epa-40829
+    year: 2019
+    label: 6.4L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee SRT 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '40829', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40829', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40829', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13572', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13572', added_by: importer}
+  - id: epa-41780
+    year: 2020
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '41780', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41780', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '41780', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14275', added_by: importer}
+  - id: epa-41772
+    year: 2020
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '41772', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41772', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '41772', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14245', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14245', added_by: importer}
+  - id: epa-41781
+    year: 2020
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '41781', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41781', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41781', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14275', added_by: importer}
+  - id: epa-41973
+    year: 2020
+    label: 6.2L 8-cyl supercharged · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee Trackhawk 4WD; Hellcat engine
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41973', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      displacement:
+        - {value: 6.2, raw: 6.2 L, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '41973', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (Hellcat engine), source: epa-fueleconomy, ref: '41973', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41973', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14275', added_by: importer}
+  - id: epa-41972
+    year: 2020
+    label: 6.4L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee SRT 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41972', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41972', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41972', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14275', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14275', added_by: importer}
+  - id: epa-43167
+    year: 2021
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43167', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43167', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43167', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15501', added_by: importer}
+  - id: epa-43762
+    year: 2021
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee L 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43762', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43762', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43762', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15501', added_by: importer}
+  - id: epa-43165
+    year: 2021
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43165', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43165', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43165', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15472', added_by: importer}
+  - id: epa-43761
+    year: 2021
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: Grand Cherokee L 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43761', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43761', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43761', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15472', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15472', added_by: importer}
+  - id: epa-43168
+    year: 2021
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '43168', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43168', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43168', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15501', added_by: importer}
+  - id: epa-43968
+    year: 2021
+    label: 5.7L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee L 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '43968', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43968', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43968', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15501', added_by: importer}
+  - id: epa-43661
+    year: 2021
+    label: 6.2L 8-cyl supercharged · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee Trackhawk 4WD; Hellcat engine
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43661', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      displacement:
+        - {value: 6.2, raw: 6.2 L, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      aspiration:
+        - {value: Supercharged, raw: 'tCharger=-, sCharger=S', source: epa-fueleconomy, ref: '43661', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (Hellcat engine), source: epa-fueleconomy, ref: '43661', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43661', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15501', added_by: importer}
+  - id: epa-43400
+    year: 2021
+    label: 6.4L 8-cyl · Automatic 8-spd · AWD
+    epa_notes: Grand Cherokee SRT 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43400', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43400', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43400', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15501', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15501', added_by: importer}
