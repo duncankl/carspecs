@@ -6,6 +6,7 @@ are replaced; anything added by a user or the AI step is left alone.
 from __future__ import annotations
 
 import datetime as dt
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ruamel.yaml.comments import CommentedMap, CommentedSeq
@@ -122,13 +123,24 @@ def add_model(make: str, model: str, refresh: bool = False, skip_nhtsa: bool = F
 
     nhtsa_by_year = {}
     if not skip_nhtsa:
-        log("loading NHTSA ratings…")
+        years = sorted({v["year"] for v in variants})
+        log(f"loading NHTSA ratings for {len(years)} model years…")
         nmodel = info.get("nhtsa_model") or info["model"]
-        for y in sorted({v["year"] for v in variants}):
+
+        def one(y):
             try:
-                nhtsa_by_year[y] = nhtsa.ratings_for_year(info["make"], nmodel, y, refresh)
+                return y, nhtsa.ratings_for_year(info["make"], nmodel, y, refresh), None
             except Exception as e:  # noqa: BLE001
-                log(f"  NHTSA {y}: failed ({e}); skipped")
+                return y, None, e
+
+        # A few years at a time: each year is several API calls, and doing them one by one is slow.
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for y, entries, err in pool.map(one, years):
+                if err is not None:
+                    log(f"  NHTSA {y}: failed ({err}); skipped")
+                    continue
+                nhtsa_by_year[y] = entries
+                log(f"  NHTSA {y}: {sum(1 for e in entries if e['claims'])} rated vehicle(s)")
 
     # Load existing files for this model and index variants by id
     model_dir = VEHICLES / slug(info["make"]) / slug(info["model"])

@@ -37,7 +37,7 @@ def get_json(url: str, max_age_days: float = 30, refresh: bool = False):
         return json.loads(p.read_text())
     for attempt in range(4):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=60)
+            r = requests.get(url, headers=HEADERS, timeout=30)
             r.raise_for_status()
             data = r.json()
             p.write_text(json.dumps(data))

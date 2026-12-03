@@ -7,6 +7,7 @@ EPA does not list trims, so trims are added later by hand or by the AI step.
 from __future__ import annotations
 
 import csv
+import functools
 import io
 import re
 import zipfile
@@ -37,6 +38,7 @@ POWERTRAIN = {"EV": "Electric", "Hybrid": "Hybrid", "Plug-in Hybrid": "Plug-in h
               "FCV": "Fuel cell", "eFCV": "Fuel cell"}
 
 
+@functools.lru_cache(maxsize=2)
 def load_rows(refresh: bool = False) -> list[dict]:
     z = fetch_file(URL, cached_path("epa/vehicles.csv.zip"), refresh=refresh)
     with zipfile.ZipFile(z) as zf:

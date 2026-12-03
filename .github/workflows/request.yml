@@ -31,6 +31,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       ISSUE: ${{ github.event.issue.number }}
+      PYTHONUNBUFFERED: "1"   # stream progress to the log
     steps:
       - uses: actions/checkout@v4
 
@@ -41,15 +42,6 @@ jobs:
 
       - name: Install
         run: pip install -e .
-
-      - name: Week number (EPA download is cached for a week)
-        id: week
-        run: echo "week=$(date +%G-%V)" >> "$GITHUB_OUTPUT"
-
-      - uses: actions/cache@v4
-        with:
-          path: .cache
-          key: importer-cache-${{ steps.week.outputs.week }}
 
       - name: Import
         env:
