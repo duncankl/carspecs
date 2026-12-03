@@ -1,0 +1,944 @@
+make: Subaru
+model: WRX
+region: US
+generation: {number: 4, code: VA, years: [2015, 2021]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-34711
+    year: 2015
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '34711', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '34711', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34711', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '34711', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34711', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9785', added_by: importer}
+  - id: epa-34668
+    year: 2015
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '34668', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '34668', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '34668', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34668', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9785', added_by: importer}
+  - id: epa-34669
+    year: 2015
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '34669', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '34669', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34669', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9785', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9785', added_by: importer}
+  - id: epa-36129
+    year: 2016
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '36129', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '36129', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36129', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '36129', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36129', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10857', added_by: importer}
+  - id: epa-36091
+    year: 2016
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '36091', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '36091', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36091', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36091', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10857', added_by: importer}
+  - id: epa-36092
+    year: 2016
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '36092', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '36092', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36092', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10857', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10857', added_by: importer}
+  - id: epa-37304
+    year: 2017
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '37304', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37304', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '37304', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '37304', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37304', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11197', added_by: importer}
+  - id: epa-37303
+    year: 2017
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '37303', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37303', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '37303', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37303', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11197', added_by: importer}
+  - id: epa-37305
+    year: 2017
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '37305', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37305', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37305', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11197', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11197', added_by: importer}
+  - id: epa-38575
+    year: 2018
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '38575', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '38575', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '38575', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '38575', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38575', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12401', added_by: importer}
+  - id: epa-38574
+    year: 2018
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '38574', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '38574', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '38574', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38574', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12401', added_by: importer}
+  - id: epa-38641
+    year: 2018
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '38641', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '38641', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38641', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12401', added_by: importer}
+  - id: epa-39792
+    year: 2018
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX STI Type RA
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39792', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '39792', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39792', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12401', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12401', added_by: importer}
+  - id: epa-40104
+    year: 2019
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '40104', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40104', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40104', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '40104', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40104', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13403', added_by: importer}
+  - id: epa-40103
+    year: 2019
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '40103', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40103', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40103', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40103', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13403', added_by: importer}
+  - id: epa-40105
+    year: 2019
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '40105', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40105', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40105', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13403', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13403', added_by: importer}
+  - id: epa-41555
+    year: 2020
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41555', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '41555', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '41555', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '41555', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41555', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14813', added_by: importer}
+  - id: epa-41554
+    year: 2020
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41554', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '41554', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '41554', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41554', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14813', added_by: importer}
+  - id: epa-41556
+    year: 2020
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41556', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '41556', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41556', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14813', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14813', added_by: importer}
+  - id: epa-43629
+    year: 2021
+    label: 2.0L 4-cyl turbocharged · Automatic (AV-S8) · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43629', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43629', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43629', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '43629', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43629', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15634', added_by: importer}
+  - id: epa-43628
+    year: 2021
+    label: 2.0L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43628', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43628', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43628', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43628', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15634', added_by: importer}
+  - id: epa-43630
+    year: 2021
+    label: 2.5L 4-cyl turbocharged · Manual 6-spd · AWD
+    epa_notes: WRX
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43630', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43630', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43630', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      nhtsa_rollover:
+        - {value: 5, raw: RolloverRating=5, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15634', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15634', added_by: importer}
