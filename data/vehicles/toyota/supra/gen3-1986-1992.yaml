@@ -1,0 +1,814 @@
+make: Toyota
+model: Supra
+region: US
+generation: {number: 3, code: A70, years: [1986, 1992]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-1929
+    year: 1986
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '1929', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1929', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1929', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '1929', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1929', added_by: importer}
+  - id: epa-1930
+    year: 1986
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '1930', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1930', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1930', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '1930', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1930', added_by: importer}
+  - id: epa-3147
+    year: 1987
+    label: 3.0L 6-cyl turbocharged · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS,TRBO); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '3147', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '3147', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '3147', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '3147', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '3147', added_by: importer}
+  - id: epa-3148
+    year: 1987
+    label: 3.0L 6-cyl turbocharged · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '3148', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '3148', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '3148', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '3148', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '3148', added_by: importer}
+  - id: epa-3146
+    year: 1987
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '3146', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '3146', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '3146', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '3146', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '3146', added_by: importer}
+  - id: epa-3149
+    year: 1987
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '3149', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '3149', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '3149', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '3149', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '3149', added_by: importer}
+  - id: epa-4348
+    year: 1988
+    label: 3.0L 6-cyl turbocharged · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS,TRBO); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4348', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '4348', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '4348', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '4348', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '4348', added_by: importer}
+  - id: epa-4350
+    year: 1988
+    label: 3.0L 6-cyl turbocharged · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4350', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '4350', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '4350', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '4350', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '4350', added_by: importer}
+  - id: epa-4347
+    year: 1988
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4347', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '4347', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '4347', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '4347', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '4347', added_by: importer}
+  - id: epa-4349
+    year: 1988
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '4349', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '4349', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '4349', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '4349', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '4349', added_by: importer}
+  - id: epa-5488
+    year: 1989
+    label: 3.0L 6-cyl turbocharged · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS,TRBO); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '5488', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '5488', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '5488', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '5488', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '5488', added_by: importer}
+  - id: epa-5490
+    year: 1989
+    label: 3.0L 6-cyl turbocharged · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '5490', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '5490', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '5490', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '5490', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '5490', added_by: importer}
+  - id: epa-5489
+    year: 1989
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '5489', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '5489', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '5489', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '5489', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '5489', added_by: importer}
+  - id: epa-5491
+    year: 1989
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '5491', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '5491', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '5491', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '5491', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '5491', added_by: importer}
+  - id: epa-6624
+    year: 1990
+    label: 3.0L 6-cyl turbocharged · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS,TRBO); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '6624', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '6624', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '6624', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '6624', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '6624', added_by: importer}
+  - id: epa-6627
+    year: 1990
+    label: 3.0L 6-cyl turbocharged · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '6627', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '6627', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '6627', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '6627', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '6627', added_by: importer}
+  - id: epa-6625
+    year: 1990
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '6625', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '6625', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '6625', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '6625', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '6625', added_by: importer}
+  - id: epa-6626
+    year: 1990
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '6626', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '6626', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '6626', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '6626', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '6626', added_by: importer}
+  - id: epa-7729
+    year: 1991
+    label: 3.0L 6-cyl turbocharged · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS,TRBO); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '7729', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '7729', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '7729', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '7729', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '7729', added_by: importer}
+  - id: epa-7731
+    year: 1991
+    label: 3.0L 6-cyl turbocharged · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '7731', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '7731', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '7731', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '7731', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '7731', added_by: importer}
+  - id: epa-7728
+    year: 1991
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '7728', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '7728', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '7728', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '7728', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '7728', added_by: importer}
+  - id: epa-7730
+    year: 1991
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '7730', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '7730', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '7730', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '7730', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '7730', added_by: importer}
+  - id: epa-8817
+    year: 1992
+    label: 3.0L 6-cyl turbocharged · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS,TRBO); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '8817', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '8817', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '8817', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '8817', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '8817', added_by: importer}
+  - id: epa-8819
+    year: 1992
+    label: 3.0L 6-cyl turbocharged · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS,TRBO)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '8819', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '8819', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      drive:
+        - {value: RWD, raw: 'Rear-Wheel Drive ((FFS,TRBO))', source: epa-fueleconomy, ref: '8819', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '8819', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '8819', added_by: importer}
+  - id: epa-8818
+    year: 1992
+    label: 3.0L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Supra; (FFS); 2MODE 2LKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '8818', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '8818', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '8818', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '8818', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '8818', added_by: importer}
+  - id: epa-8820
+    year: 1992
+    label: 3.0L 6-cyl · Manual 5-spd · RWD
+    epa_notes: Supra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '8820', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '8820', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '8820', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '8820', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '8820', added_by: importer}
