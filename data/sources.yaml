@@ -1,0 +1,15 @@
+epa-fueleconomy:
+  title: EPA/DOE fuel economy data (fueleconomy.gov)
+  publisher: US EPA and US Department of Energy
+  url: https://www.fueleconomy.gov/feg/download.shtml
+  ref_url: https://www.fueleconomy.gov/feg/noframes/{ref}.shtml
+  tier: government
+  notes: MPG uses EPA's current (2008+) test method; EPA re-rated older years, so they differ from window stickers of the time.
+  accessed: '2026-12-03'
+nhtsa-ncap:
+  title: NHTSA 5-Star Safety Ratings
+  publisher: US National Highway Traffic Safety Administration
+  url: https://www.nhtsa.gov/ratings
+  ref_url: https://api.nhtsa.gov/SafetyRatings/VehicleId/{ref}
+  tier: government
+  accessed: '2026-12-03'

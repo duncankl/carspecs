@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Specs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Car Specs</div>
+  <input id="search" type="search" placeholder="Search make, model, trim, year…" autocomplete="off">
+  <div class="top-controls">
+    <div class="seg" id="units" role="group" aria-label="Units">
+      <button data-units="us">US</button><button data-units="metric">Metric</button>
+    </div>
+    <label class="check" title="Only use values from manufacturers and government agencies"><input type="checkbox" id="trusted"> Official/government only</label>
+    <button id="columns-btn">Columns…</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="facets">
+    <div class="facets-head">
+      <span>Filter</span>
+      <button id="clear-filters" class="link">Clear all</button>
+    </div>
+    <input id="facet-search" type="search" placeholder="Find a spec…" autocomplete="off">
+    <div id="active-filters"></div>
+    <div id="facet-list"></div>
+  </aside>
+
+  <main class="results">
+    <div class="results-head">
+      <span id="count"></span>
+      <span class="legend">
+        <span class="tier-mark t-secondary">P</span> press
+        <span class="tier-mark t-web">W</span> web
+        <span class="tier-mark t-user">U</span> user
+        <span class="disagree">±</span> sources disagree
+        <span class="ai">AI</span> added by AI
+      </span>
+    </div>
+    <div class="table-wrap">
+      <table id="grid"><thead></thead><tbody></tbody></table>
+    </div>
+    <div id="more-wrap"><button id="more">Show more</button></div>
+  </main>
+
+  <aside id="detail" class="detail" hidden></aside>
+</div>
+
+<div id="compare-bar" hidden>
+  <span id="compare-count"></span>
+  <button id="compare-open">Compare</button>
+  <button id="compare-clear" class="link">Clear</button>
+</div>
+
+<dialog id="columns-dialog">
+  <form method="dialog">
+    <div class="dialog-head"><strong>Columns</strong>
+      <span><button type="button" id="columns-reset" class="link">Reset</button> <button>Done</button></span>
+    </div>
+    <div id="columns-list"></div>
+  </form>
+</dialog>
+
+<dialog id="compare-dialog">
+  <form method="dialog">
+    <div class="dialog-head"><strong>Compare</strong>
+      <span><label class="check"><input type="checkbox" id="compare-diff"> Only differences</label> <button>Close</button></span>
+    </div>
+    <div id="compare-body"></div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
