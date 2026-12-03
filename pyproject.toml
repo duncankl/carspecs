@@ -6,7 +6,8 @@ requires-python = ">=3.10"
 dependencies = ["pyyaml>=6", "ruamel.yaml>=0.18", "requests>=2.28"]
 
 [project.optional-dependencies]
-dev = ["pytest>=7"]
+check = ["pypdf>=4"]
+dev = ["pytest>=7", "pypdf>=4"]
 
 [project.scripts]
 carspecs = "carspecs.cli:main"

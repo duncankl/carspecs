@@ -198,6 +198,11 @@ def cmd_build(a):
     build()
 
 
+def cmd_check_quotes(a):
+    from .quotes import run
+    sys.exit(run(None if a.all else a.base, a.summary, a.include_importer))
+
+
 def cmd_serve(a):
     cmd_build(argparse.Namespace(force=False))
     import functools
@@ -257,6 +262,14 @@ def main(argv=None):
     s = sub.add_parser("build")
     s.add_argument("--force", action="store_true")
     s.set_defaults(fn=cmd_build)
+    s = sub.add_parser("check-quotes", help="check that each claim's raw text appears in its cited source")
+    g = s.add_mutually_exclusive_group(required=True)
+    g.add_argument("--base", metavar="REF", help="only check claims added since this git ref (e.g. origin/main)")
+    g.add_argument("--all", action="store_true", help="check every claim")
+    s.add_argument("--include-importer", action="store_true", help="also check importer claims (normally skipped)")
+    s.add_argument("--summary", metavar="FILE", help="append the markdown report to FILE (e.g. $GITHUB_STEP_SUMMARY)")
+    s.set_defaults(fn=cmd_check_quotes)
+
     s = sub.add_parser("serve")
     s.add_argument("--port", type=int, default=8000)
     s.set_defaults(fn=cmd_serve)

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import sqlite3
 from pathlib import Path
 from collections import defaultdict
@@ -148,6 +149,7 @@ def build(quiet: bool = False) -> dict:
         "units": reg.raw["units"]})
     write("models.json", models)
     write("meta.json", {"mock": MOCK})
+    shutil.copy(db_path, SITE_DATA / "carspecs.sqlite")   # downloadable from the site
     stats = {"rows": len(site_rows), "models": len(claims_by_model),
              "claims": sum(len(cs) for r in rows for cs in r.claims.values())}
     if not quiet:

@@ -56,6 +56,24 @@ carspecs build
 
 Ask Claude Code in a session on this repo, e.g. *"fill in gen 5 4Runner specs"*. It follows the rules in `CLAUDE.md`: manufacturer sources first, every value cited, every value marked `added_by: ai`. The website marks AI-added values, and **Official/government only** hides anything from press, web or user sources.
 
+## Checks and publishing
+
+Every pull request and every push to `main` runs **CI** (`.github/workflows/ci.yml`): tests, `carspecs validate` and `carspecs build`. On pull requests it also runs the **quote check**:
+
+```bash
+carspecs check-quotes --base origin/main
+```
+
+It fetches the source of each newly added claim and confirms the claim's `raw` text appears on that page (HTML or PDF). Results:
+
+- ❌ **not_found**: the quoted text isn't on the cited page. Fails the check.
+- ❌ **no_raw**: an AI claim with no quote. Fails the check.
+- ⚠️ **fetch_error / no_url**: the page couldn't be read (sites often block bots), or the source has no URL. Needs a human look.
+
+Importer claims are skipped. Use `--all` to check every claim.
+
+Every push to `main` also **deploys the site** to GitHub Pages (`.github/workflows/deploy.yml`), including the SQLite download and the mock demo at `/mock/`. `site/data/` is generated, so it isn't committed.
+
 ## See what's missing
 
 ```bash
