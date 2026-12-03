@@ -1,0 +1,628 @@
+make: Dodge
+model: Ram 1500 Pickup
+region: US
+generation: {number: 4, code: DS, years: [2009, 2012]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-26067
+    year: 2009
+    label: 3.7L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD; CMODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26067', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      displacement:
+        - {value: 3.7, raw: 3.7 L, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26067', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '26067', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '26067', added_by: importer}
+  - id: epa-26231
+    year: 2009
+    label: 4.7L 8-cyl · Automatic 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD; GAS 330; CMODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '26231', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26231', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (GAS 330), source: epa-fueleconomy, ref: '26231', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '26231', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '26231', added_by: importer}
+  - id: epa-26230
+    year: 2009
+    label: 4.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD; GAS 330; CMODE
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '26230', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26230', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (GAS 330), source: epa-fueleconomy, ref: '26230', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '26230', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '26230', added_by: importer}
+  - id: epa-26084
+    year: 2009
+    label: 5.7L 8-cyl · Automatic 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26084', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26084', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '26084', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '26084', added_by: importer}
+  - id: epa-26068
+    year: 2009
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26068', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26068', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '26068', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '26068', added_by: importer}
+  - id: epa-29597
+    year: 2010
+    label: 3.7L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29597', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      displacement:
+        - {value: 3.7, raw: 3.7 L, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29597', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '29597', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '29597', added_by: importer}
+  - id: epa-29653
+    year: 2010
+    label: 4.7L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '29653', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29653', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '29653', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29653', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '29653', added_by: importer}
+  - id: epa-29652
+    year: 2010
+    label: 4.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '29652', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29652', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '29652', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29652', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '29652', added_by: importer}
+  - id: epa-28716
+    year: 2010
+    label: 5.7L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28716', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28716', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '28716', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '28716', added_by: importer}
+  - id: epa-28708
+    year: 2010
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28708', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28708', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '28708', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '28708', added_by: importer}
+  - id: epa-30455
+    year: 2011
+    label: 3.7L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30455', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      displacement:
+        - {value: 3.7, raw: 3.7 L, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30455', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '30455', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '30455', added_by: importer}
+  - id: epa-30464
+    year: 2011
+    label: 4.7L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '30464', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30464', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '30464', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '30464', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '30464', added_by: importer}
+  - id: epa-30456
+    year: 2011
+    label: 4.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '30456', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30456', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '30456', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '30456', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '30456', added_by: importer}
+  - id: epa-30465
+    year: 2011
+    label: 5.7L 8-cyl · Automatic 5-spd · 4WD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '30465', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30465', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '30465', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '30465', added_by: importer}
+  - id: epa-30457
+    year: 2011
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '30457', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30457', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '30457', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '30457', added_by: importer}
+  - id: epa-31440
+    year: 2012
+    label: 3.7L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31440', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      displacement:
+        - {value: 3.7, raw: 3.7 L, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31440', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31440', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '31440', added_by: importer}
+  - id: epa-31863
+    year: 2012
+    label: 4.7L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31863', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31863', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31863', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31863', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '31863', added_by: importer}
+  - id: epa-31856
+    year: 2012
+    label: 4.7L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31856', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      displacement:
+        - {value: 4.7, raw: 4.7 L, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31856', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31856', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31856', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '31856', added_by: importer}
+  - id: epa-31451
+    year: 2012
+    label: 5.7L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Ram 1500 Pickup 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31451', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31451', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '31451', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '31451', added_by: importer}
+  - id: epa-31441
+    year: 2012
+    label: 5.7L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Ram 1500 Pickup 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31441', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31441', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31441', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '31441', added_by: importer}
