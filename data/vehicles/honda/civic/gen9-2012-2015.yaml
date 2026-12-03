@@ -1,0 +1,828 @@
+make: Honda
+model: Civic
+region: US
+generation: {number: 9, years: [2012, 2015]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-31190
+    year: 2012
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '31190', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31190', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '31190', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '31190', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '31190', added_by: importer}
+  - id: epa-31186
+    year: 2012
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31186', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31186', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '31186', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '31186', added_by: importer}
+  - id: epa-31189
+    year: 2012
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic HF
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31189', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31189', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      mpg_highway:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '31189', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '31189', added_by: importer}
+  - id: epa-32336
+    year: 2012
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic Natural Gas; RNG=190
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=CNG, fuelType=CNG', source: epa-fueleconomy, ref: '32336', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32336', added_by: importer}
+      fuel_type:
+        - {value: CNG, raw: CNG, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (RNG=190), source: epa-fueleconomy, ref: '32336', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '32336', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '32336', added_by: importer}
+  - id: epa-31187
+    year: 2012
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31187', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31187', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '31187', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '31187', added_by: importer}
+  - id: epa-31188
+    year: 2012
+    label: 2.4L 4-cyl · Manual 6-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '31188', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31188', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31188', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '31188', added_by: importer}
+  - id: epa-33507
+    year: 2013
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '33507', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33507', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '33507', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '33507', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '33507', added_by: importer}
+  - id: epa-33503
+    year: 2013
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic Natural Gas; RNG=193
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=CNG, fuelType=CNG', source: epa-fueleconomy, ref: '33503', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33503', added_by: importer}
+      fuel_type:
+        - {value: CNG, raw: CNG, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (RNG=193), source: epa-fueleconomy, ref: '33503', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '33503', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '33503', added_by: importer}
+  - id: epa-33504
+    year: 2013
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33504', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33504', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      mpg_highway:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '33504', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33504', added_by: importer}
+  - id: epa-33506
+    year: 2013
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic HF
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33506', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33506', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      mpg_combined:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '33506', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33506', added_by: importer}
+  - id: epa-33505
+    year: 2013
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33505', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33505', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '33505', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '33505', added_by: importer}
+  - id: epa-33471
+    year: 2013
+    label: 2.4L 4-cyl · Manual 6-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '33471', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33471', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '33471', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '33471', added_by: importer}
+  - id: epa-34719
+    year: 2014
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '34719', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34719', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '34719', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      mpg_highway:
+        - {value: 45, raw: 45 mpg, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34719', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '34719', added_by: importer}
+  - id: epa-34784
+    year: 2014
+    label: 1.8L 4-cyl · Automatic (AV-S7) · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34784', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34784', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S7), source: epa-fueleconomy, ref: '34784', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34784', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34784', added_by: importer}
+  - id: epa-34772
+    year: 2014
+    label: 1.8L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34772', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34772', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '34772', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      mpg_combined:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34772', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34772', added_by: importer}
+  - id: epa-34774
+    year: 2014
+    label: 1.8L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic HF
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34774', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34774', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '34774', added_by: importer}
+      mpg_city:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      mpg_highway:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      mpg_combined:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34774', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34774', added_by: importer}
+  - id: epa-34728
+    year: 2014
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic Natural Gas; RNG=192
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=CNG, fuelType=CNG', source: epa-fueleconomy, ref: '34728', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34728', added_by: importer}
+      fuel_type:
+        - {value: CNG, raw: CNG, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (RNG=192), source: epa-fueleconomy, ref: '34728', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34728', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34728', added_by: importer}
+  - id: epa-34785
+    year: 2014
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34785', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34785', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34785', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34785', added_by: importer}
+  - id: epa-34773
+    year: 2014
+    label: 2.4L 4-cyl · Manual 6-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '34773', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34773', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '34773', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34773', added_by: importer}
+  - id: epa-35667
+    year: 2015
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic Hybrid; HEV
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '35667', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35667', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (HEV), source: epa-fueleconomy, ref: '35667', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '35667', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      mpg_highway:
+        - {value: 45, raw: 45 mpg, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35667', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '35667', added_by: importer}
+  - id: epa-35669
+    year: 2015
+    label: 1.8L 4-cyl · Automatic (AV-S7) · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35669', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35669', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S7), source: epa-fueleconomy, ref: '35669', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35669', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35669', added_by: importer}
+  - id: epa-35668
+    year: 2015
+    label: 1.8L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35668', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35668', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '35668', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      mpg_combined:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35668', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35668', added_by: importer}
+  - id: epa-35671
+    year: 2015
+    label: 1.8L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Civic HF
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35671', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35671', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '35671', added_by: importer}
+      mpg_city:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      mpg_highway:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      mpg_combined:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35671', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35671', added_by: importer}
+  - id: epa-35886
+    year: 2015
+    label: 1.8L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Civic Natural Gas; RNG=193
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=CNG, fuelType=CNG', source: epa-fueleconomy, ref: '35886', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35886', added_by: importer}
+      fuel_type:
+        - {value: CNG, raw: CNG, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (RNG=193), source: epa-fueleconomy, ref: '35886', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35886', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35886', added_by: importer}
+  - id: epa-35670
+    year: 2015
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35670', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35670', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35670', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35670', added_by: importer}
+  - id: epa-35672
+    year: 2015
+    label: 2.4L 4-cyl · Manual 6-spd · FWD
+    epa_notes: Civic
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '35672', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35672', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '35672', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35672', added_by: importer}
