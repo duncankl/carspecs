@@ -1,0 +1,2543 @@
+make: Ford
+model: F-150
+region: US
+generation: {number: 9, years: [1992, 1996]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-9368
+    year: 1992
+    label: 4.9L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9368', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9368', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9368', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9368', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9271
+    year: 1992
+    label: 4.9L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9271', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9271', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9271', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9271', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9369
+    year: 1992
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9369', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9369', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9369', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9369', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9272
+    year: 1992
+    label: 4.9L 6-cyl · Manual 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9272', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9272', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9272', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9272', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9370
+    year: 1992
+    label: 4.9L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9370', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9370', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9370', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9370', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9273
+    year: 1992
+    label: 4.9L 6-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9273', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9273', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9273', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9273', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9371
+    year: 1992
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9371', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9371', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9371', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9371', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9372
+    year: 1992
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9372', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9372', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9372', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9372', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9274
+    year: 1992
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9274', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9274', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9274', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9274', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9275
+    year: 1992
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9275', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9275', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9275', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9275', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9373
+    year: 1992
+    label: 5.0L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9373', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9373', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9373', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      mpg_highway:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9373', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9276
+    year: 1992
+    label: 5.0L 8-cyl · Manual 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9276', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9276', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9276', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9276', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9374
+    year: 1992
+    label: 5.0L 8-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9374', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9374', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9374', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9374', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9277
+    year: 1992
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9277', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9277', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9277', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9277', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9375
+    year: 1992
+    label: 5.8L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9375', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9375', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9375', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9375', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-9278
+    year: 1992
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '9278', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9278', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '9278', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '9278', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3038', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1992, source: nhtsa-ncap, ref: '3038', added_by: importer}
+  - id: epa-10366
+    year: 1993
+    label: 4.9L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10366', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10366', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10366', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10366', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10275
+    year: 1993
+    label: 4.9L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10275', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10275', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10275', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10275', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10367
+    year: 1993
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10367', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10367', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10367', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10367', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10276
+    year: 1993
+    label: 4.9L 6-cyl · Manual 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10276', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10276', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10276', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10276', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10368
+    year: 1993
+    label: 4.9L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10368', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10368', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10368', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10368', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10277
+    year: 1993
+    label: 4.9L 6-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10277', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10277', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10277', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10277', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10369
+    year: 1993
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10369', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10369', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10369', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10369', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10370
+    year: 1993
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10370', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10370', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10370', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10370', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10278
+    year: 1993
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10278', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10278', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10278', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10278', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10279
+    year: 1993
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10279', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10279', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10279', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10279', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10371
+    year: 1993
+    label: 5.0L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10371', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10371', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10371', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10371', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10280
+    year: 1993
+    label: 5.0L 8-cyl · Manual 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10280', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10280', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10280', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10280', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10372
+    year: 1993
+    label: 5.0L 8-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10372', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10372', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10372', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10372', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10281
+    year: 1993
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10281', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10281', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10281', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10281', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10373
+    year: 1993
+    label: 5.8L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10373', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10373', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10373', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10373', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-10282
+    year: 1993
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10282', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10282', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10282', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '10282', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3132', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1993, source: nhtsa-ncap, ref: '3132', added_by: importer}
+  - id: epa-11320
+    year: 1994
+    label: 4.9L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11320', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11320', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11320', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11320', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11228
+    year: 1994
+    label: 4.9L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11228', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11228', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11228', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11228', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11321
+    year: 1994
+    label: 4.9L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11321', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11321', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11321', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11321', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11229
+    year: 1994
+    label: 4.9L 6-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11229', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11229', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11229', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11229', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11322
+    year: 1994
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11322', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11322', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11322', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11322', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11230
+    year: 1994
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11230', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11230', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11230', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11230', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11323
+    year: 1994
+    label: 5.0L 8-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11323', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11323', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11323', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11323', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11231
+    year: 1994
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11231', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11231', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11231', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11231', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11324
+    year: 1994
+    label: 5.8L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11324', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11324', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11324', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11324', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11232
+    year: 1994
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11232', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11232', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11232', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11232', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-11238
+    year: 1994
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Lightning F150 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11238', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11238', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11238', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '11238', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3307', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3307', added_by: importer}
+  - id: epa-12281
+    year: 1995
+    label: 4.9L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12281', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12281', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12281', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12281', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12191
+    year: 1995
+    label: 4.9L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12191', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12191', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12191', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12191', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12282
+    year: 1995
+    label: 4.9L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12282', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12282', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12282', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12282', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12192
+    year: 1995
+    label: 4.9L 6-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12192', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12192', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12192', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12192', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12283
+    year: 1995
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12283', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12283', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12283', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12283', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12284
+    year: 1995
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12284', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12284', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12284', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12284', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-29570
+    year: 1995
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29570', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29570', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '29570', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '29570', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12285
+    year: 1995
+    label: 5.0L 8-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12285', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12285', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12285', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12285', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12193
+    year: 1995
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12193', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12193', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12193', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12193', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12286
+    year: 1995
+    label: 5.8L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12286', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12286', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12286', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12286', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12194
+    year: 1995
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12194', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12194', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12194', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12194', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-12200
+    year: 1995
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Lightning F150 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12200', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12200', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12200', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12200', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3501', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3501', added_by: importer}
+  - id: epa-13053
+    year: 1996
+    label: 4.9L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13053', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13053', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13053', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '13053', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-12993
+    year: 1996
+    label: 4.9L 6-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12993', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12993', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12993', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12993', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-13054
+    year: 1996
+    label: 4.9L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13054', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13054', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13054', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '13054', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-12994
+    year: 1996
+    label: 4.9L 6-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12994', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12994', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12994', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12994', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-13055
+    year: 1996
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13055', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13055', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13055', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '13055', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-12995
+    year: 1996
+    label: 5.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12995', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12995', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12995', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12995', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-13056
+    year: 1996
+    label: 5.0L 8-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13056', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13056', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13056', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '13056', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-12996
+    year: 1996
+    label: 5.0L 8-cyl · Manual 5-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12996', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12996', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12996', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12996', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-13057
+    year: 1996
+    label: 5.8L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: F150 Pickup 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13057', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13057', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13057', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '13057', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
+  - id: epa-12997
+    year: 1996
+    label: 5.8L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: F150 Pickup 2WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12997', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12997', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12997', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks, raw: Standard Pickup Trucks, source: epa-fueleconomy, ref: '12997', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3614', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3614', added_by: importer}
