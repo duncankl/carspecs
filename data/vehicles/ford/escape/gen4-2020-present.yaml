@@ -1,0 +1,1732 @@
+make: Ford
+model: Escape
+region: US
+generation: {number: 4, years: [2020, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-42257
+    year: 2020
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42257', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '42257', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42257', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42257', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14928', added_by: importer}
+  - id: epa-42074
+    year: 2020
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42074', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '42074', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42074', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42074', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14890', added_by: importer}
+  - id: epa-42256
+    year: 2020
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42256', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '42256', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42256', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '42256', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '42256', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42256', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14928', added_by: importer}
+  - id: epa-42258
+    year: 2020
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '42258', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42258', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '42258', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '42258', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42258', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14928', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14928', added_by: importer}
+  - id: epa-42253
+    year: 2020
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '42253', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42253', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '42253', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '42253', added_by: importer}
+      mpg_city:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42253', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14890', added_by: importer}
+  - id: epa-42743
+    year: 2020
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD PHEV; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '42743', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42743', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (PHEV), source: epa-fueleconomy, ref: '42743', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '42743', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42743', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '14890', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14890', added_by: importer}
+  - id: epa-43650
+    year: 2021
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43650', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43650', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43650', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43650', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15420', added_by: importer}
+  - id: epa-43645
+    year: 2021
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43645', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43645', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43645', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43645', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15375', added_by: importer}
+  - id: epa-43651
+    year: 2021
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43651', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '43651', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43651', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43651', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15420', added_by: importer}
+  - id: epa-43649
+    year: 2021
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '43649', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43649', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '43649', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '43649', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43649', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15420', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15420', added_by: importer}
+  - id: epa-43644
+    year: 2021
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '43644', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43644', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '43644', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '43644', added_by: importer}
+      mpg_city:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43644', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15375', added_by: importer}
+  - id: epa-43912
+    year: 2021
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD PHEV; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '43912', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43912', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (PHEV), source: epa-fueleconomy, ref: '43912', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '43912', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43912', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15375', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15375', added_by: importer}
+  - id: epa-44814
+    year: 2022
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44814', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '44814', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44814', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44814', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16378', added_by: importer}
+  - id: epa-44810
+    year: 2022
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44810', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '44810', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44810', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44810', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16335', added_by: importer}
+  - id: epa-44815
+    year: 2022
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44815', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '44815', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44815', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44815', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16378', added_by: importer}
+  - id: epa-44813
+    year: 2022
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '44813', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44813', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '44813', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '44813', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44813', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16378', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16378', added_by: importer}
+  - id: epa-44811
+    year: 2022
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '44811', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44811', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '44811', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '44811', added_by: importer}
+      mpg_city:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44811', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16335', added_by: importer}
+  - id: epa-44931
+    year: 2022
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD PHEV; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '44931', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44931', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (PHEV), source: epa-fueleconomy, ref: '44931', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '44931', added_by: importer}
+      mpg_city:
+        - {value: 43, raw: 43 mpg, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      mpg_highway:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44931', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16335', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16335', added_by: importer}
+  - id: epa-46388
+    year: 2023
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46388', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46388', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46388', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46388', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17289', added_by: importer}
+  - id: epa-46324
+    year: 2023
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46324', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46324', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46324', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46324', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17288', added_by: importer}
+  - id: epa-46387
+    year: 2023
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46387', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46387', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46387', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17289', added_by: importer}
+  - id: epa-46389
+    year: 2023
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46389', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46389', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '46389', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46389', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46389', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17289', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17289', added_by: importer}
+  - id: epa-46325
+    year: 2023
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46325', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46325', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '46325', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46325', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46325', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17288', added_by: importer}
+  - id: epa-47220
+    year: 2023
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD PHEV; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '47220', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47220', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (PHEV), source: epa-fueleconomy, ref: '47220', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47220', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47220', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17288', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17288', added_by: importer}
+  - id: epa-47642
+    year: 2024
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47642', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47642', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47642', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47642', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19112', added_by: importer}
+  - id: epa-47627
+    year: 2024
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47627', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47627', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47627', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47627', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19111', added_by: importer}
+  - id: epa-47655
+    year: 2024
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47655', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47655', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47655', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47655', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19112', added_by: importer}
+  - id: epa-47643
+    year: 2024
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47643', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47643', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '47643', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47643', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47643', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19112', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19112', added_by: importer}
+  - id: epa-47628
+    year: 2024
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47628', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47628', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '47628', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47628', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47628', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '19111', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19111', added_by: importer}
+  - id: epa-48608
+    year: 2025
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48608', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48608', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48608', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48608', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48608', added_by: importer}
+  - id: epa-48602
+    year: 2025
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48602', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48602', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48602', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48602', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48602', added_by: importer}
+  - id: epa-48607
+    year: 2025
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48607', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48607', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48607', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48607', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48607', added_by: importer}
+  - id: epa-48609
+    year: 2025
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48609', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48609', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '48609', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48609', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48609', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48609', added_by: importer}
+  - id: epa-48601
+    year: 2025
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48601', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48601', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '48601', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48601', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48601', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48601', added_by: importer}
+  - id: epa-48663
+    year: 2025
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD PHEV; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '48663', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48663', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (PHEV), source: epa-fueleconomy, ref: '48663', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48663', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48663', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48663', added_by: importer}
+  - id: epa-49850
+    year: 2026
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49850', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49850', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '49850', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49850', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49850', added_by: importer}
+  - id: epa-49842
+    year: 2026
+    label: 1.5L 3-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Escape FWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49842', added_by: importer}
+      cylinders:
+        - {value: 3, raw: cylinders=3, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49842', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '49842', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49842', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49842', added_by: importer}
+  - id: epa-49849
+    year: 2026
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Escape AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49849', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49849', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '49849', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49849', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49849', added_by: importer}
+  - id: epa-49851
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Escape AWD HEV; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '49851', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49851', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '49851', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49851', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      mpg_combined:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49851', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49851', added_by: importer}
+  - id: epa-49763
+    year: 2026
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Escape FWD PHEV; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '49763', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49763', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (PHEV), source: epa-fueleconomy, ref: '49763', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49763', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      mpg_combined:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49763', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49763', added_by: importer}
