@@ -1,0 +1,2559 @@
+make: Ford
+model: Explorer
+region: US
+generation: {number: 5, code: U502, years: [2011, 2019]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-31061
+    year: 2011
+    label: 3.5L 6-cyl · Automatic (S6) · 4WD (type unspecified)
+    epa_notes: Explorer 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31061', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31061', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '31061', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '31061', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31061', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '500', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '500', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '500', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '500', added_by: importer}
+  - id: epa-31053
+    year: 2011
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31053', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31053', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '31053', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '31053', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31053', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '150', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '150', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '150', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '150', added_by: importer}
+  - id: epa-31060
+    year: 2011
+    label: 3.5L 6-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Explorer 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31060', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31060', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31060', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '500', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '500', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '500', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '500', added_by: importer}
+  - id: epa-31052
+    year: 2011
+    label: 3.5L 6-cyl · Automatic 6-spd · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31052', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31052', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31052', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '150', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '150', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '150', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '150', added_by: importer}
+  - id: epa-31906
+    year: 2012
+    label: 2.0L 4-cyl turbocharged · Automatic 6-spd · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31906', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '31906', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '31906', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31906', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6404', added_by: importer}
+  - id: epa-31956
+    year: 2012
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31956', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31956', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '31956', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '31956', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31956', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6708', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6708', added_by: importer}
+  - id: epa-31909
+    year: 2012
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31909', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31909', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '31909', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '31909', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31909', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6404', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6404', added_by: importer}
+  - id: epa-32222
+    year: 2013
+    label: 2.0L 4-cyl turbocharged · Automatic 6-spd · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32222', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '32222', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '32222', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32222', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7016', added_by: importer}
+  - id: epa-33252
+    year: 2013
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33252', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '33252', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33252', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33252', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33252', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33252', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7017', added_by: importer}
+  - id: epa-32242
+    year: 2013
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32242', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32242', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32242', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '32242', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '32242', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32242', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7017', added_by: importer}
+  - id: epa-35485
+    year: 2013
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35485', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35485', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35485', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35485', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35485', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '7017', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7017', added_by: importer}
+  - id: epa-32262
+    year: 2013
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32262', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32262', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32262', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '32262', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '32262', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32262', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7016', added_by: importer}
+  - id: epa-32263
+    year: 2013
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32263', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32263', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '32263', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '32263', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32263', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '7016', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7016', added_by: importer}
+  - id: epa-33719
+    year: 2014
+    label: 2.0L 4-cyl turbocharged · Automatic 6-spd · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33719', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '33719', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33719', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33719', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8248', added_by: importer}
+  - id: epa-33749
+    year: 2014
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33749', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '33749', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '33749', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33749', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33749', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33749', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8249', added_by: importer}
+  - id: epa-33747
+    year: 2014
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33747', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33747', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33747', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33747', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33747', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33747', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8249', added_by: importer}
+  - id: epa-33748
+    year: 2014
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33748', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33748', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33748', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33748', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33748', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '8249', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8249', added_by: importer}
+  - id: epa-33738
+    year: 2014
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33738', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33738', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33738', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33738', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33738', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33738', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8248', added_by: importer}
+  - id: epa-33739
+    year: 2014
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33739', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33739', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '33739', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '33739', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33739', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '8248', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8248', added_by: importer}
+  - id: epa-35060
+    year: 2015
+    label: 2.0L 4-cyl turbocharged · Automatic 6-spd · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35060', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '35060', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '35060', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35060', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9313', added_by: importer}
+  - id: epa-35070
+    year: 2015
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35070', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '35070', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '35070', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35070', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35070', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35070', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9314', added_by: importer}
+  - id: epa-35068
+    year: 2015
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '35068', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35068', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '35068', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35068', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35068', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35068', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9314', added_by: importer}
+  - id: epa-35069
+    year: 2015
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35069', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35069', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35069', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35069', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35069', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '9314', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9314', added_by: importer}
+  - id: epa-35061
+    year: 2015
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '35061', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35061', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '35061', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35061', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35061', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35061', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9313', added_by: importer}
+  - id: epa-35062
+    year: 2015
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35062', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35062', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '35062', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '35062', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35062', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '9313', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9313', added_by: importer}
+  - id: epa-36305
+    year: 2016
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36305', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '36305', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36305', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36305', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36305', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36305', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10326', added_by: importer}
+  - id: epa-36301
+    year: 2016
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36301', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '36301', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36301', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36301', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36301', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36301', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10325', added_by: importer}
+  - id: epa-36304
+    year: 2016
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36304', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '36304', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36304', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36304', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36304', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36304', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10326', added_by: importer}
+  - id: epa-36302
+    year: 2016
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '36302', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36302', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '36302', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36302', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36302', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36302', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10326', added_by: importer}
+  - id: epa-36303
+    year: 2016
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36303', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36303', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36303', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36303', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36303', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10326', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10326', added_by: importer}
+  - id: epa-36299
+    year: 2016
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '36299', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36299', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '36299', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36299', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36299', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36299', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10325', added_by: importer}
+  - id: epa-36300
+    year: 2016
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36300', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36300', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '36300', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '36300', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36300', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10325', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10325', added_by: importer}
+  - id: epa-37598
+    year: 2017
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37598', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37598', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '37598', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37598', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37598', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37598', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11214', added_by: importer}
+  - id: epa-37595
+    year: 2017
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37595', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37595', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '37595', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37595', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37595', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37595', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11213', added_by: importer}
+  - id: epa-37601
+    year: 2017
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37601', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '37601', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '37601', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37601', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37601', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37601', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11214', added_by: importer}
+  - id: epa-37599
+    year: 2017
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37599', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37599', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37599', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37599', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37599', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11214', added_by: importer}
+  - id: epa-37600
+    year: 2017
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '37600', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37600', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '37600', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37600', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37600', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37600', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11214', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11214', added_by: importer}
+  - id: epa-37596
+    year: 2017
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '37596', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37596', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37596', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37596', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37596', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11213', added_by: importer}
+  - id: epa-37597
+    year: 2017
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '37597', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37597', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '37597', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '37597', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '37597', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37597', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '11213', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11213', added_by: importer}
+  - id: epa-39697
+    year: 2018
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39697', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '39697', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '39697', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39697', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39697', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39697', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12118', added_by: importer}
+  - id: epa-39694
+    year: 2018
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39694', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '39694', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '39694', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39694', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39694', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39694', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12117', added_by: importer}
+  - id: epa-39699
+    year: 2018
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39699', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '39699', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '39699', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39699', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39699', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39699', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12118', added_by: importer}
+  - id: epa-39696
+    year: 2018
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '39696', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39696', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '39696', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39696', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39696', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39696', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12118', added_by: importer}
+  - id: epa-39698
+    year: 2018
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39698', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39698', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39698', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39698', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39698', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12118', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12118', added_by: importer}
+  - id: epa-39693
+    year: 2018
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '39693', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39693', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '39693', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39693', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39693', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39693', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12117', added_by: importer}
+  - id: epa-39695
+    year: 2018
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39695', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39695', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '39695', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '39695', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39695', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12117', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12117', added_by: importer}
+  - id: epa-40805
+    year: 2019
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40805', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40805', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40805', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40805', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40805', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40805', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13261', added_by: importer}
+  - id: epa-40802
+    year: 2019
+    label: 2.3L 4-cyl turbocharged · Automatic (S6) · FWD
+    epa_notes: Explorer FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40802', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      displacement:
+        - {value: 2.3, raw: 2.3 L, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40802', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40802', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40802', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40802', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40802', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13262', added_by: importer}
+  - id: epa-40807
+    year: 2019
+    label: 3.5L 6-cyl turbocharged · Automatic (S6) · AWD
+    epa_notes: Explorer AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40807', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '40807', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40807', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40807', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40807', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40807', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13261', added_by: importer}
+  - id: epa-40806
+    year: 2019
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '40806', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40806', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '40806', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40806', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40806', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40806', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13261', added_by: importer}
+  - id: epa-40828
+    year: 2019
+    label: 3.5L 6-cyl · Automatic (S6) · AWD
+    epa_notes: Explorer AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40828', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40828', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40828', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40828', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40828', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13261', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13261', added_by: importer}
+  - id: epa-40803
+    year: 2019
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40803', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40803', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40803', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40803', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40803', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13262', added_by: importer}
+  - id: epa-40804
+    year: 2019
+    label: 3.5L 6-cyl · Automatic (S6) · FWD
+    epa_notes: Explorer 2WD FFV; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '40804', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40804', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (FFV), source: epa-fueleconomy, ref: '40804', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '40804', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '40804', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40804', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13262', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13262', added_by: importer}
