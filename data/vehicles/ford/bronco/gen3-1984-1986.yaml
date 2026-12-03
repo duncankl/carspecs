@@ -1,0 +1,987 @@
+make: Ford
+model: Bronco
+region: US
+generation: {number: 3, years: [1984, 1986]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-27613
+    year: 1984
+    label: 4.9L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27613', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27613', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '27613', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      mpg_highway:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '27613', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27613', added_by: importer}
+  - id: epa-28472
+    year: 1984
+    label: 4.9L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28472', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28472', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '28472', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      mpg_highway:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '28472', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '28472', added_by: importer}
+  - id: epa-27614
+    year: 1984
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27614', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27614', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '27614', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '27614', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27614', added_by: importer}
+  - id: epa-27615
+    year: 1984
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27615', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27615', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '27615', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '27615', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27615', added_by: importer}
+  - id: epa-28473
+    year: 1984
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28473', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28473', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '28473', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '28473', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '28473', added_by: importer}
+  - id: epa-28474
+    year: 1984
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model; Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28474', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28474', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '28474', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '28474', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '28474', added_by: importer}
+  - id: epa-27616
+    year: 1984
+    label: 5.0L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27616', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27616', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      mpg_highway:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      mpg_combined:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27616', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27616', added_by: importer}
+  - id: epa-28475
+    year: 1984
+    label: 5.0L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28475', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28475', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '28475', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      mpg_highway:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      mpg_combined:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '28475', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '28475', added_by: importer}
+  - id: epa-27617
+    year: 1984
+    label: 5.0L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27617', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27617', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '27617', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27617', added_by: importer}
+  - id: epa-27618
+    year: 1984
+    label: 5.0L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27618', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27618', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      mpg_highway:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '27618', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27618', added_by: importer}
+  - id: epa-27619
+    year: 1984
+    label: 5.8L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27619', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27619', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '27619', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      mpg_highway:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      mpg_combined:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '27619', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27619', added_by: importer}
+  - id: epa-27622
+    year: 1984
+    label: 5.8L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27622', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27622', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      mpg_highway:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      mpg_combined:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27622', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27622', added_by: importer}
+  - id: epa-28476
+    year: 1984
+    label: 5.8L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28476', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28476', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '28476', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      mpg_highway:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      mpg_combined:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '28476', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '28476', added_by: importer}
+  - id: epa-27620
+    year: 1984
+    label: 5.8L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27620', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27620', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '27620', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      mpg_highway:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '27620', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27620', added_by: importer}
+  - id: epa-27621
+    year: 1984
+    label: 5.8L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27621', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27621', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '27621', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      mpg_highway:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      mpg_combined:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '27621', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '27621', added_by: importer}
+  - id: epa-1099
+    year: 1985
+    label: 4.9L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1099', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1099', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1099', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      mpg_highway:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1099', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '1099', added_by: importer}
+  - id: epa-1652
+    year: 1985
+    label: 4.9L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1652', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1652', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1652', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      mpg_highway:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '1652', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1652', added_by: importer}
+  - id: epa-1100
+    year: 1985
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1100', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1100', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1100', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '1100', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '1100', added_by: importer}
+  - id: epa-1101
+    year: 1985
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1101', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1101', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1101', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '1101', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '1101', added_by: importer}
+  - id: epa-1653
+    year: 1985
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1653', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1653', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1653', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '1653', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1653', added_by: importer}
+  - id: epa-1654
+    year: 1985
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model; Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1654', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1654', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1654', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      mpg_highway:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '1654', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1654', added_by: importer}
+  - id: epa-1102
+    year: 1985
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1102', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1102', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1102', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1102', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '1102', added_by: importer}
+  - id: epa-1655
+    year: 1985
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified) · California
+    epa_notes: Bronco 4WD; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1655', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1655', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1655', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      mpg_highway:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '1655', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1655', added_by: importer}
+  - id: epa-1103
+    year: 1985
+    label: 5.0L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1103', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1103', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '1103', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      mpg_highway:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      mpg_combined:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '1103', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '1103', added_by: importer}
+  - id: epa-1104
+    year: 1985
+    label: 5.8L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1104', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1104', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      mpg_highway:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      mpg_combined:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '1104', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicle 4WD, raw: Special Purpose Vehicle 4WD, source: epa-fueleconomy, ref: '1104', added_by: importer}
+  - id: epa-2814
+    year: 1986
+    label: 4.9L 6-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '2814', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2814', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2814', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      mpg_highway:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '2814', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '2814', added_by: importer}
+  - id: epa-2815
+    year: 1986
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '2815', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2815', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2815', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '2815', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '2815', added_by: importer}
+  - id: epa-2816
+    year: 1986
+    label: 4.9L 6-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '2816', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      displacement:
+        - {value: 4.9, raw: 4.9 L, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2816', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2816', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '2816', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '2816', added_by: importer}
+  - id: epa-2817
+    year: 1986
+    label: 5.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '2817', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2817', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2817', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      mpg_highway:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '2817', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '2817', added_by: importer}
+  - id: epa-2818
+    year: 1986
+    label: 5.0L 8-cyl · Manual 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS); Creeper
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '2818', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      displacement:
+        - {value: 5, raw: 5.0 L, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2818', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2818', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      gears:
+        - {value: 4, raw: Manual 4-spd, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      mpg_highway:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '2818', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '2818', added_by: importer}
+  - id: epa-2819
+    year: 1986
+    label: 5.8L 8-cyl · Automatic 3-spd · 4WD/AWD (type unspecified)
+    epa_notes: Bronco 4WD; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '2819', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      displacement:
+        - {value: 5.8, raw: 5.8 L, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '2819', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '2819', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      gears:
+        - {value: 3, raw: Automatic 3-spd, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      mpg_highway:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      mpg_combined:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '2819', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '2819', added_by: importer}
