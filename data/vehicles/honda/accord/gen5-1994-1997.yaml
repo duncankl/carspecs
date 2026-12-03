@@ -1,0 +1,1231 @@
+make: Honda
+model: Accord
+region: US
+generation: {number: 5, years: [1994, 1997]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-10903
+    year: 1994
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10903', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10903', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10903', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '10903', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-10904
+    year: 1994
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (VTEC)     (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10904', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10904', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '10904', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '10904', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-11106
+    year: 1994
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11106', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11106', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11106', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '11106', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-11107
+    year: 1994
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (VTEC)     (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11107', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11107', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '11107', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '11107', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-10905
+    year: 1994
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10905', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10905', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10905', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '10905', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-10906
+    year: 1994
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (VTEC)     (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10906', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10906', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '10906', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '10906', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-11108
+    year: 1994
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord Wagon; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11108', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11108', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11108', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '11108', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-11109
+    year: 1994
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord Wagon; (VTEC)     (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11109', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11109', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '11109', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '11109', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3278', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1994, source: nhtsa-ncap, ref: '3278', added_by: importer}
+  - id: epa-11851
+    year: 1995
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; VTEC       (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11851', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11851', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTEC       (FFS)), source: epa-fueleconomy, ref: '11851', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '11851', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-11852
+    year: 1995
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11852', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11852', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11852', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '11852', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-12081
+    year: 1995
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12081', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12081', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12081', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12081', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-12082
+    year: 1995
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; VTEC       (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12082', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12082', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTEC       (FFS)), source: epa-fueleconomy, ref: '12082', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12082', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-11853
+    year: 1995
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; VTEC       (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11853', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11853', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTEC       (FFS)), source: epa-fueleconomy, ref: '11853', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '11853', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-11854
+    year: 1995
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11854', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11854', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11854', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '11854', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-12083
+    year: 1995
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord Wagon; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12083', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12083', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12083', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12083', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-12084
+    year: 1995
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord Wagon; VTEC       (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12084', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12084', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTEC       (FFS)), source: epa-fueleconomy, ref: '12084', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12084', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-11855
+    year: 1995
+    label: 2.7L 6-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11855', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      displacement:
+        - {value: 2.7, raw: 2.7 L, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11855', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11855', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '11855', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3448', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3448', added_by: importer}
+  - id: epa-12721
+    year: 1996
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12721', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12721', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12721', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12721', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12722
+    year: 1996
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (VTEC)     (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12722', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12722', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '12722', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12722', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12904
+    year: 1996
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12904', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12904', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12904', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12904', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12905
+    year: 1996
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (VTEC)     (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12905', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12905', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '12905', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12905', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12723
+    year: 1996
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12723', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12723', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12723', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12723', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12724
+    year: 1996
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (VTEC)     (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12724', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12724', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '12724', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12724', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12906
+    year: 1996
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord Wagon; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12906', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12906', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12906', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '12906', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-12725
+    year: 1996
+    label: 2.7L 6-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12725', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      displacement:
+        - {value: 2.7, raw: 2.7 L, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12725', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12725', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '12725', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3643', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3643', added_by: importer}
+  - id: epa-13468
+    year: 1997
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13468', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13468', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13468', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '13468', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13468', added_by: importer}
+  - id: epa-13469
+    year: 1997
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (VTEC)     (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13469', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13469', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '13469', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13469', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13469', added_by: importer}
+  - id: epa-13658
+    year: 1997
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13658', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13658', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13658', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      mpg_combined:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13658', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '13658', added_by: importer}
+  - id: epa-13659
+    year: 1997
+    label: 2.2L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord Wagon; (VTEC)     (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13659', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13659', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '13659', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13659', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '13659', added_by: importer}
+  - id: epa-13470
+    year: 1997
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13470', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13470', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13470', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '13470', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13470', added_by: importer}
+  - id: epa-13471
+    year: 1997
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (VTEC)     (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13471', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13471', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((VTEC)     (FFS)), source: epa-fueleconomy, ref: '13471', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '13471', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13471', added_by: importer}
+  - id: epa-13660
+    year: 1997
+    label: 2.2L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord Wagon; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13660', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      displacement:
+        - {value: 2.2, raw: 2.2 L, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13660', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13660', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13660', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '13660', added_by: importer}
+  - id: epa-13472
+    year: 1997
+    label: 2.7L 6-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13472', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      displacement:
+        - {value: 2.7, raw: 2.7 L, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13472', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13472', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '13472', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '13472', added_by: importer}

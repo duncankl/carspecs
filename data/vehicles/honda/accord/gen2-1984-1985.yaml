@@ -1,0 +1,417 @@
+make: Honda
+model: Accord
+region: US
+generation: {number: 2, years: [1984, 1985]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-26682
+    year: 1984
+    label: 1.8L 4-cyl · Automatic 4-spd
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26682', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26682', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '26682', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '26682', added_by: importer}
+  - id: epa-27792
+    year: 1984
+    label: 1.8L 4-cyl · Automatic 4-spd · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27792', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27792', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '27792', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '27792', added_by: importer}
+  - id: epa-26683
+    year: 1984
+    label: 1.8L 4-cyl · Manual 5-spd
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26683', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26683', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '26683', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '26683', added_by: importer}
+  - id: epa-27793
+    year: 1984
+    label: 1.8L 4-cyl · Manual 5-spd · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '27793', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '27793', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '27793', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '27793', added_by: importer}
+  - id: epa-132
+    year: 1985
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '132', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '132', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '132', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '132', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '132', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '132', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '132', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '132', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '132', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '132', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '132', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '132', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '132', added_by: importer}
+  - id: epa-134
+    year: 1985
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '134', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '134', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '134', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '134', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '134', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '134', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '134', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '134', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '134', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '134', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '134', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '134', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '134', added_by: importer}
+  - id: epa-1227
+    year: 1985
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1227', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1227', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1227', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1227', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1227', added_by: importer}
+  - id: epa-1228
+    year: 1985
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1228', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1228', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1228', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1228', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1228', added_by: importer}
+  - id: epa-1231
+    year: 1985
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1231', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1231', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1231', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1231', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1231', added_by: importer}
+  - id: epa-133
+    year: 1985
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '133', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '133', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '133', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '133', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '133', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '133', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '133', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '133', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '133', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '133', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '133', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '133', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '133', added_by: importer}
+  - id: epa-135
+    year: 1985
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '135', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '135', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '135', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '135', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '135', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '135', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '135', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '135', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '135', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '135', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '135', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '135', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '135', added_by: importer}
+  - id: epa-1229
+    year: 1985
+    label: 1.8L 4-cyl · Manual 5-spd · FWD · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1229', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1229', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1229', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1229', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1229', added_by: importer}
+  - id: epa-1230
+    year: 1985
+    label: 1.8L 4-cyl · Manual 5-spd · FWD · California
+    epa_notes: Accord; (FFS) CA model
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '1230', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '1230', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS) CA model), source: epa-fueleconomy, ref: '1230', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '1230', added_by: importer}
+      emissions_cert:
+        - {value: California, raw: (FFS) CA model, source: epa-fueleconomy, ref: '1230', added_by: importer}

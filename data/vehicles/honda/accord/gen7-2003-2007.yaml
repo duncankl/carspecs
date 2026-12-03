@@ -1,0 +1,727 @@
+make: Honda
+model: Accord
+region: US
+generation: {number: 7, years: [2003, 2007]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-18655
+    year: 2003
+    label: 2.4L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; VTC/VTEC; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18655', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18655', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTC/VTEC), source: epa-fueleconomy, ref: '18655', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '18655', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '18655', added_by: importer}
+  - id: epa-18656
+    year: 2003
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord; VTC/VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18656', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18656', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTC/VTEC), source: epa-fueleconomy, ref: '18656', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '18656', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '18656', added_by: importer}
+  - id: epa-18657
+    year: 2003
+    label: 3.0L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18657', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18657', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '18657', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '18657', added_by: importer}
+  - id: epa-18658
+    year: 2003
+    label: 3.0L 6-cyl · Manual 6-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18658', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18658', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '18658', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '18658', added_by: importer}
+  - id: epa-19747
+    year: 2004
+    label: 2.4L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19747', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19747', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '19747', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '19747', added_by: importer}
+  - id: epa-19748
+    year: 2004
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19748', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19748', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '19748', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '19748', added_by: importer}
+  - id: epa-19749
+    year: 2004
+    label: 3.0L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; SOHC; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19749', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19749', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SOHC), source: epa-fueleconomy, ref: '19749', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '19749', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '19749', added_by: importer}
+  - id: epa-19750
+    year: 2004
+    label: 3.0L 6-cyl · Manual 6-spd · FWD
+    epa_notes: Accord; SOHC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19750', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19750', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SOHC), source: epa-fueleconomy, ref: '19750', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '19750', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '19750', added_by: importer}
+  - id: epa-20867
+    year: 2005
+    label: 2.4L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '20867', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20867', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '20867', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '20867', added_by: importer}
+  - id: epa-20868
+    year: 2005
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '20868', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20868', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '20868', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '20868', added_by: importer}
+  - id: epa-21539
+    year: 2005
+    label: 3.0L 6-cyl hybrid · Automatic 5-spd · FWD
+    epa_notes: Accord Hybrid; HEV; EMS CLKUP
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '21539', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21539', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (HEV), source: epa-fueleconomy, ref: '21539', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '21539', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '21539', added_by: importer}
+  - id: epa-20869
+    year: 2005
+    label: 3.0L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; SOHC 4; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '20869', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20869', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SOHC 4), source: epa-fueleconomy, ref: '20869', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '20869', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '20869', added_by: importer}
+  - id: epa-20870
+    year: 2005
+    label: 3.0L 6-cyl · Manual 6-spd · FWD
+    epa_notes: Accord; SOHC 4
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '20870', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20870', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SOHC 4), source: epa-fueleconomy, ref: '20870', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '20870', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '20870', added_by: importer}
+  - id: epa-21960
+    year: 2006
+    label: 2.4L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '21960', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21960', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '21960', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '21960', added_by: importer}
+  - id: epa-21961
+    year: 2006
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '21961', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21961', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '21961', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '21961', added_by: importer}
+  - id: epa-22676
+    year: 2006
+    label: 3.0L 6-cyl hybrid · Automatic 5-spd · FWD
+    epa_notes: Accord Hybrid; HEV; EMS CLKUP
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '22676', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '22676', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (HEV), source: epa-fueleconomy, ref: '22676', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '22676', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '22676', added_by: importer}
+  - id: epa-21962
+    year: 2006
+    label: 3.0L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '21962', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21962', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '21962', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '21962', added_by: importer}
+  - id: epa-21963
+    year: 2006
+    label: 3.0L 6-cyl · Manual 6-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '21963', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '21963', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '21963', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '21963', added_by: importer}
+  - id: epa-23567
+    year: 2007
+    label: 2.4L 4-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23567', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23567', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '23567', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '23567', added_by: importer}
+  - id: epa-23568
+    year: 2007
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23568', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23568', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '23568', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '23568', added_by: importer}
+  - id: epa-23571
+    year: 2007
+    label: 3.0L 6-cyl hybrid · Automatic 5-spd · FWD
+    epa_notes: Accord Hybrid; HEV; EMS CLKUP
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '23571', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23571', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (HEV), source: epa-fueleconomy, ref: '23571', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '23571', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '23571', added_by: importer}
+  - id: epa-23569
+    year: 2007
+    label: 3.0L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Accord; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23569', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23569', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '23569', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '23569', added_by: importer}
+  - id: epa-23570
+    year: 2007
+    label: 3.0L 6-cyl · Manual 6-spd · FWD
+    epa_notes: Accord
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23570', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23570', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '23570', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '23570', added_by: importer}

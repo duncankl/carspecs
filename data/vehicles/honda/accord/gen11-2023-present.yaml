@@ -1,0 +1,411 @@
+make: Honda
+model: Accord
+region: US
+generation: {number: 11, years: [2023, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-46363
+    year: 2023
+    label: 1.5L 4-cyl turbocharged · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46363', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46363', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46363', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46363', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '46363', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46363', added_by: importer}
+  - id: epa-46358
+    year: 2023
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid Sport/Touring; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46358', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46358', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '46358', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46358', added_by: importer}
+      mpg_city:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46358', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46358', added_by: importer}
+  - id: epa-46364
+    year: 2023
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46364', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46364', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '46364', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46364', added_by: importer}
+      mpg_city:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      mpg_combined:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '46364', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46364', added_by: importer}
+  - id: epa-47103
+    year: 2024
+    label: 1.5L 4-cyl turbocharged · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47103', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47103', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47103', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47103', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '47103', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47103', added_by: importer}
+  - id: epa-47073
+    year: 2024
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid Sport/Touring; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47073', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47073', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '47073', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47073', added_by: importer}
+      mpg_city:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '47073', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47073', added_by: importer}
+  - id: epa-47104
+    year: 2024
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47104', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47104', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '47104', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47104', added_by: importer}
+      mpg_city:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      mpg_combined:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '47104', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47104', added_by: importer}
+  - id: epa-48504
+    year: 2025
+    label: 1.5L 4-cyl turbocharged · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48504', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48504', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '48504', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48504', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '48504', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48504', added_by: importer}
+  - id: epa-48497
+    year: 2025
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid Sport/Touring; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48497', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48497', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '48497', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48497', added_by: importer}
+      mpg_city:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '48497', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48497', added_by: importer}
+  - id: epa-48505
+    year: 2025
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48505', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48505', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '48505', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48505', added_by: importer}
+      mpg_city:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      mpg_combined:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '48505', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48505', added_by: importer}
+  - id: epa-50055
+    year: 2026
+    label: 1.5L 4-cyl turbocharged · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord SE; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50055', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50055', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '50055', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50055', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      mpg_highway:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50055', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50055', added_by: importer}
+  - id: epa-50070
+    year: 2026
+    label: 1.5L 4-cyl turbocharged · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50070', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50070', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '50070', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50070', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      mpg_highway:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      mpg_combined:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '50070', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50070', added_by: importer}
+  - id: epa-50056
+    year: 2026
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid Sport/Touring; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50056', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50056', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '50056', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50056', added_by: importer}
+      mpg_city:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50056', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50056', added_by: importer}
+  - id: epa-50071
+    year: 2026
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Accord Hybrid; SIDI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50071', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50071', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI; Hybrid), source: epa-fueleconomy, ref: '50071', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50071', added_by: importer}
+      mpg_city:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      mpg_combined:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '50071', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50071', added_by: importer}
