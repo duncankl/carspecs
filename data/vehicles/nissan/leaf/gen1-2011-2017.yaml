@@ -1,0 +1,336 @@
+make: Nissan
+model: Leaf
+region: US
+generation: {number: 1, code: ZE0, years: [2011, 2017]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-30979
+    year: 2011
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '30979', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '30979', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '30979', added_by: importer}
+      mpg_city:
+        - {value: 106, raw: 106 MPGe, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      mpg_highway:
+        - {value: 92, raw: 92 MPGe, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      mpg_combined:
+        - {value: 99, raw: 99 MPGe, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      range:
+        - {value: 117.482112, raw: 73 mi, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '30979', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '367', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '367', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '367', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '367', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '367', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '367', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '367', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '367', added_by: importer}
+  - id: epa-32154
+    year: 2012
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '32154', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '32154', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '32154', added_by: importer}
+      mpg_city:
+        - {value: 106, raw: 106 MPGe, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      mpg_highway:
+        - {value: 92, raw: 92 MPGe, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      mpg_combined:
+        - {value: 99, raw: 99 MPGe, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      range:
+        - {value: 117.482112, raw: 73 mi, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32154', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6171', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6171', added_by: importer}
+  - id: epa-33558
+    year: 2013
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '33558', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '33558', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '33558', added_by: importer}
+      mpg_city:
+        - {value: 129, raw: 129 MPGe, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      mpg_highway:
+        - {value: 102, raw: 102 MPGe, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      mpg_combined:
+        - {value: 115, raw: 115 MPGe, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      range:
+        - {value: 120.70080000000002, raw: 75 mi, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33558', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7286', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7286', added_by: importer}
+  - id: epa-34699
+    year: 2014
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '34699', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '34699', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '34699', added_by: importer}
+      mpg_city:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      mpg_highway:
+        - {value: 101, raw: 101 MPGe, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      mpg_combined:
+        - {value: 114, raw: 114 MPGe, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      range:
+        - {value: 135.184896, raw: 84 mi, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34699', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8111', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8111', added_by: importer}
+  - id: epa-34918
+    year: 2015
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '34918', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '34918', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '34918', added_by: importer}
+      mpg_city:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      mpg_highway:
+        - {value: 101, raw: 101 MPGe, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      mpg_combined:
+        - {value: 114, raw: 114 MPGe, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      range:
+        - {value: 135.184896, raw: 84 mi, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34918', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9310', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9310', added_by: importer}
+  - id: epa-37066
+    year: 2016
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf (24 kW-hr battery pack)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '37066', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '37066', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '37066', added_by: importer}
+      mpg_city:
+        - {value: 126, raw: 126 MPGe, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      mpg_highway:
+        - {value: 101, raw: 101 MPGe, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      mpg_combined:
+        - {value: 114, raw: 114 MPGe, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      range:
+        - {value: 135.184896, raw: 84 mi, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37066', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10194', added_by: importer}
+  - id: epa-37067
+    year: 2016
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf (30 kW-hr battery pack)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '37067', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '37067', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '37067', added_by: importer}
+      mpg_city:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      mpg_highway:
+        - {value: 101, raw: 101 MPGe, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      mpg_combined:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      range:
+        - {value: 172.19980800000002, raw: 107 mi, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37067', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10194', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10194', added_by: importer}
+  - id: epa-38428
+    year: 2017
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Leaf
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '38428', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '38428', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '38428', added_by: importer}
+      mpg_city:
+        - {value: 124, raw: 124 MPGe, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      mpg_highway:
+        - {value: 101, raw: 101 MPGe, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      mpg_combined:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      range:
+        - {value: 172.19980800000002, raw: 107 mi, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '38428', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38428', added_by: importer}

@@ -1,0 +1,89 @@
+make: Nissan
+model: Leaf
+region: US
+generation: {number: 3, years: [2026, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-49974
+    year: 2026
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: LEAF 75kWh (18 inch alloy Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '49974', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '49974', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '49974', added_by: importer}
+      mpg_city:
+        - {value: 122, raw: 122 MPGe, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      mpg_highway:
+        - {value: 105, raw: 105 MPGe, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      mpg_combined:
+        - {value: 114, raw: 114 MPGe, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      range:
+        - {value: 463.49107200000003, raw: 288 mi, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '49974', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49974', added_by: importer}
+  - id: epa-49975
+    year: 2026
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: LEAF 75kWh (18 inch steel Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '49975', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '49975', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '49975', added_by: importer}
+      mpg_city:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      mpg_highway:
+        - {value: 111, raw: 111 MPGe, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      mpg_combined:
+        - {value: 121, raw: 121 MPGe, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      range:
+        - {value: 487.631232, raw: 303 mi, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '49975', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49975', added_by: importer}
+  - id: epa-49976
+    year: 2026
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: LEAF 75kWh (19 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '49976', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '49976', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '49976', added_by: importer}
+      mpg_city:
+        - {value: 110, raw: 110 MPGe, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      mpg_highway:
+        - {value: 96, raw: 96 MPGe, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      mpg_combined:
+        - {value: 103, raw: 103 MPGe, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      range:
+        - {value: 416.82009600000004, raw: 259 mi, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      epa_size_class:
+        - {value: Small Station Wagons, raw: Small Station Wagons, source: epa-fueleconomy, ref: '49976', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49976', added_by: importer}
