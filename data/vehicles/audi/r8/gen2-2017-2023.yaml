@@ -1,0 +1,708 @@
+make: Audi
+model: R8
+region: US
+generation: {number: 2, code: Type 4S, years: [2017, 2023]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-37299
+    year: 2017
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '37299', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '37299', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '37299', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '37299', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '37299', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '37299', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11373', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '11373', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11373', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11373', added_by: importer}
+  - id: epa-39528
+    year: 2018
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39528', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39528', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '39528', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39528', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39528', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '39528', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39528', added_by: importer}
+  - id: epa-39529
+    year: 2018
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Spyder AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39529', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39529', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '39529', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39529', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39529', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '39529', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39529', added_by: importer}
+  - id: epa-39530
+    year: 2018
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39530', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39530', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '39530', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39530', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39530', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '39530', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39530', added_by: importer}
+  - id: epa-39531
+    year: 2018
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 Spyder RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '39531', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39531', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '39531', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39531', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '39531', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '39531', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39531', added_by: importer}
+  - id: epa-41395
+    year: 2020
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41395', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41395', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '41395', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '41395', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '41395', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '41395', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41395', added_by: importer}
+  - id: epa-41595
+    year: 2020
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Spyder AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '41595', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41595', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '41595', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '41595', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '41595', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '41595', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '41595', added_by: importer}
+  - id: epa-42757
+    year: 2021
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '42757', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42757', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '42757', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '42757', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '42757', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42757', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15912', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '15912', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '15912', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15912', added_by: importer}
+  - id: epa-42758
+    year: 2021
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Spyder; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '42758', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42758', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '42758', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '42758', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '42758', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42758', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15912', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '15912', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '15912', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15912', added_by: importer}
+  - id: epa-43323
+    year: 2021
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 2WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43323', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43323', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '43323', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '43323', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '43323', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43323', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16004', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '16004', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '16004', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '16004', added_by: importer}
+  - id: epa-43324
+    year: 2021
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 Spyder 2WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43324', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43324', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '43324', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '43324', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '43324', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43324', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16004', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '16004', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '16004', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '16004', added_by: importer}
+  - id: epa-44093
+    year: 2022
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Coupe; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '44093', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44093', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '44093', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44093', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44093', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '44093', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '44093', added_by: importer}
+  - id: epa-44094
+    year: 2022
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Spyder; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '44094', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44094', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '44094', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44094', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44094', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '44094', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '44094', added_by: importer}
+  - id: epa-44095
+    year: 2022
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 Coupe RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '44095', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44095', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '44095', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44095', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44095', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '44095', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '44095', added_by: importer}
+  - id: epa-44096
+    year: 2022
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 Spyder RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '44096', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44096', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '44096', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44096', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '44096', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '44096', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '44096', added_by: importer}
+  - id: epa-45643
+    year: 2023
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Coupe quattro; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45643', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45643', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '45643', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45643', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45643', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '45643', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45643', added_by: importer}
+  - id: epa-45644
+    year: 2023
+    label: 5.2L 10-cyl · Automatic (AM-S7) · AWD
+    epa_notes: R8 Spyder quattro; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45644', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45644', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '45644', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45644', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45644', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '45644', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45644', added_by: importer}
+  - id: epa-45645
+    year: 2023
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 Coupe RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45645', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45645', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '45645', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45645', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45645', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '45645', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45645', added_by: importer}
+  - id: epa-45646
+    year: 2023
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 Spyder RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45646', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45646', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '45646', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45646', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '45646', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '45646', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45646', added_by: importer}
+  - id: epa-46038
+    year: 2023
+    label: 5.2L 10-cyl · Automatic (AM-S7) · RWD
+    epa_notes: R8 GT RWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46038', added_by: importer}
+      cylinders:
+        - {value: 10, raw: cylinders=10, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      displacement:
+        - {value: 5.2, raw: 5.2 L, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46038', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '46038', added_by: importer}
+      transmission_type:
+        - {value: Automated manual / DCT, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '46038', added_by: importer}
+      gears:
+        - {value: 7, raw: Automatic (AM-S7), source: epa-fueleconomy, ref: '46038', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      epa_size_class:
+        - {value: Two Seaters, raw: Two Seaters, source: epa-fueleconomy, ref: '46038', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46038', added_by: importer}
