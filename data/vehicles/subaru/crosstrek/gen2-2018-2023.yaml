@@ -1,0 +1,913 @@
+make: Subaru
+model: Crosstrek
+region: US
+generation: {number: 2, code: GT, years: [2018, 2023]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-38695
+    year: 2018
+    label: 2.0L 4-cyl · Automatic (AV-S7) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '38695', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38695', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '38695', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S7), source: epa-fueleconomy, ref: '38695', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38695', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12400', added_by: importer}
+  - id: epa-38694
+    year: 2018
+    label: 2.0L 4-cyl · Manual 6-spd · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '38694', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38694', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '38694', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38694', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '12400', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12400', added_by: importer}
+  - id: epa-41134
+    year: 2019
+    label: 2.0L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Crosstrek Hybrid AWD; SIDI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '41134', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '41134', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI; PHEV), source: epa-fueleconomy, ref: '41134', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '41134', added_by: importer}
+      mpg_city:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      mpg_combined:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '41134', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13402', added_by: importer}
+  - id: epa-40216
+    year: 2019
+    label: 2.0L 4-cyl · Automatic (AV-S7) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40216', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40216', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40216', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S7), source: epa-fueleconomy, ref: '40216', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40216', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13402', added_by: importer}
+  - id: epa-40151
+    year: 2019
+    label: 2.0L 4-cyl · Manual 6-spd · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40151', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40151', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '40151', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40151', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '13402', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13402', added_by: importer}
+  - id: epa-42292
+    year: 2020
+    label: 2.0L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Crosstrek Hybrid AWD; SIDI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '42292', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42292', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI; PHEV), source: epa-fueleconomy, ref: '42292', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '42292', added_by: importer}
+      mpg_city:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      mpg_combined:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42292', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14811', added_by: importer}
+  - id: epa-42050
+    year: 2020
+    label: 2.0L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42050', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42050', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42050', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '42050', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42050', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14811', added_by: importer}
+  - id: epa-42049
+    year: 2020
+    label: 2.0L 4-cyl · Manual 6-spd · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42049', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42049', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42049', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42049', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '14811', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14811', added_by: importer}
+  - id: epa-43687
+    year: 2021
+    label: 2.0L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Crosstrek Hybrid AWD; SIDI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '43687', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43687', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI; PHEV), source: epa-fueleconomy, ref: '43687', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '43687', added_by: importer}
+      mpg_city:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      mpg_combined:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43687', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15632', added_by: importer}
+  - id: epa-42606
+    year: 2021
+    label: 2.0L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42606', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42606', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42606', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '42606', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42606', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15632', added_by: importer}
+  - id: epa-42605
+    year: 2021
+    label: 2.0L 4-cyl · Manual 6-spd · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42605', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42605', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42605', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42605', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15632', added_by: importer}
+  - id: epa-42607
+    year: 2021
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42607', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42607', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '42607', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '42607', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '42607', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '15632', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15632', added_by: importer}
+  - id: epa-44591
+    year: 2022
+    label: 2.0L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44591', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44591', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44591', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '44591', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44591', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16677', added_by: importer}
+  - id: epa-44590
+    year: 2022
+    label: 2.0L 4-cyl · Manual 6-spd · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44590', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44590', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44590', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '44590', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16677', added_by: importer}
+  - id: epa-44592
+    year: 2022
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44592', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '44592', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44592', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '44592', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44592', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '16677', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16677', added_by: importer}
+  - id: epa-47227
+    year: 2023
+    label: 2.0L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Crosstrek Hybrid AWD; SIDI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '47227', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47227', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI; PHEV), source: epa-fueleconomy, ref: '47227', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47227', added_by: importer}
+      mpg_city:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      mpg_combined:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47227', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18430', added_by: importer}
+  - id: epa-45340
+    year: 2023
+    label: 2.0L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45340', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45340', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45340', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '45340', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      mpg_combined:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45340', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18430', added_by: importer}
+  - id: epa-45341
+    year: 2023
+    label: 2.0L 4-cyl · Manual 6-spd · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45341', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45341', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45341', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 6-spd, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      gears:
+        - {value: 6, raw: Manual 6-spd, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45341', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18430', added_by: importer}
+  - id: epa-45342
+    year: 2023
+    label: 2.5L 4-cyl · Automatic (AV-S8) · AWD
+    epa_notes: Crosstrek AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45342', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45342', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45342', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S8), source: epa-fueleconomy, ref: '45342', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      mpg_combined:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45342', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '18430', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '18430', added_by: importer}
