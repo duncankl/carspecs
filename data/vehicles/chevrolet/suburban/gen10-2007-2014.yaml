@@ -1,0 +1,779 @@
+make: Chevrolet
+model: Suburban
+region: US
+generation: {number: 10, code: GMT900, years: [2007, 2014]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-23047
+    year: 2007
+    label: 5.3L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Suburban 1500 4WD; 530; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '23047', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23047', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (530), source: epa-fueleconomy, ref: '23047', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '23047', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2000', added_by: importer}
+  - id: epa-22950
+    year: 2007
+    label: 5.3L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Suburban 1500 2WD; AFM; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '22950', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '22950', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (AFM), source: epa-fueleconomy, ref: '22950', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '22950', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2000', added_by: importer}
+  - id: epa-23040
+    year: 2007
+    label: 5.3L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '23040', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23040', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '23040', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2000', added_by: importer}
+  - id: epa-23780
+    year: 2007
+    label: 6.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Suburban 1500 4WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23780', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      displacement:
+        - {value: 6, raw: 6.0 L, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23780', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '23780', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2000', added_by: importer}
+  - id: epa-23707
+    year: 2007
+    label: 6.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23707', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      displacement:
+        - {value: 6, raw: 6.0 L, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23707', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      mpg_city:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      mpg_highway:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      mpg_combined:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '23707', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2000', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2000', added_by: importer}
+  - id: epa-24712
+    year: 2008
+    label: 5.3L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Suburban 1500 4WD; 390-540; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '24712', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24712', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive (390-540), source: epa-fueleconomy, ref: '24712', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '24712', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '24712', added_by: importer}
+  - id: epa-24569
+    year: 2008
+    label: 5.3L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '24569', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24569', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '24569', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '24569', added_by: importer}
+  - id: epa-24707
+    year: 2008
+    label: 5.3L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Suburban 1500 2WD; 390-540; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '24707', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24707', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (390-540), source: epa-fueleconomy, ref: '24707', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '24707', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '24707', added_by: importer}
+  - id: epa-24637
+    year: 2008
+    label: 6.0L 8-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Suburban 1500 4WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '24637', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      displacement:
+        - {value: 6, raw: 6.0 L, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24637', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '24637', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '24637', added_by: importer}
+  - id: epa-24570
+    year: 2008
+    label: 6.0L 8-cyl · Automatic 4-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '24570', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      displacement:
+        - {value: 6, raw: 6.0 L, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24570', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      mpg_highway:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '24570', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '24570', added_by: importer}
+  - id: epa-25604
+    year: 2009
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '25604', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25604', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '25604', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '25604', added_by: importer}
+  - id: epa-25740
+    year: 2009
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '25740', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25740', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      mpg_highway:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '25740', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '25740', added_by: importer}
+  - id: epa-25605
+    year: 2009
+    label: 6.0L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '25605', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      displacement:
+        - {value: 6, raw: 6.0 L, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25605', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '25605', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '25605', added_by: importer}
+  - id: epa-29785
+    year: 2010
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '29785', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29785', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '29785', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '29785', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '29785', added_by: importer}
+  - id: epa-29786
+    year: 2010
+    label: 6.2L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '29786', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      displacement:
+        - {value: 6.2, raw: 6.2 L, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29786', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '29786', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      mpg_city:
+        - {value: 12, raw: 12 mpg, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '29786', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '29786', added_by: importer}
+  - id: epa-30202
+    year: 2011
+    label: 5.3L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Suburban 1500 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '30202', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30202', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '30202', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '30202', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '30202', added_by: importer}
+  - id: epa-30179
+    year: 2011
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '30179', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30179', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '30179', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '30179', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30179', added_by: importer}
+  - id: epa-31502
+    year: 2012
+    label: 5.3L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Suburban 1500 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31502', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31502', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31502', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '31502', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31502', added_by: importer}
+  - id: epa-31472
+    year: 2012
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31472', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31472', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31472', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '31472', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31472', added_by: importer}
+  - id: epa-32480
+    year: 2013
+    label: 5.3L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Suburban 1500 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32480', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32480', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32480', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32480', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32480', added_by: importer}
+  - id: epa-32470
+    year: 2013
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban 1500 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32470', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32470', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32470', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32470', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32470', added_by: importer}
+  - id: epa-33895
+    year: 2014
+    label: 5.3L 8-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Suburban K10 4WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33895', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33895', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33895', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33895', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33895', added_by: importer}
+  - id: epa-33737
+    year: 2014
+    label: 5.3L 8-cyl · Automatic 6-spd · RWD
+    epa_notes: Suburban C10 2WD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33737', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      displacement:
+        - {value: 5.3, raw: 5.3 L, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33737', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33737', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      mpg_combined:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33737', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33737', added_by: importer}
