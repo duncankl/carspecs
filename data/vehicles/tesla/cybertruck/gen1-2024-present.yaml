@@ -1,0 +1,257 @@
+make: Tesla
+model: Cybertruck
+region: US
+generation: {number: 1, years: [2024, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-49123
+    year: 2025
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Cybertruck AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '49123', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '49123', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '49123', added_by: importer}
+      mpg_city:
+        - {value: 85, raw: 85 MPGe, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      mpg_highway:
+        - {value: 72, raw: 72 MPGe, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      mpg_combined:
+        - {value: 79, raw: 79 MPGe, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      range:
+        - {value: 523.0368000000001, raw: 325 mi, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '49123', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49123', added_by: importer}
+  - id: epa-49152
+    year: 2025
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Cybertruck Long Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '49152', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '49152', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '49152', added_by: importer}
+      mpg_city:
+        - {value: 93, raw: 93 MPGe, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      mpg_highway:
+        - {value: 72, raw: 72 MPGe, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      mpg_combined:
+        - {value: 82, raw: 82 MPGe, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      range:
+        - {value: 539.1302400000001, raw: 335 mi, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '49152', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49152', added_by: importer}
+  - id: epa-49153
+    year: 2025
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Cybertruck Long Range (20in Cyber wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '49153', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '49153', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '49153', added_by: importer}
+      mpg_city:
+        - {value: 89, raw: 89 MPGe, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      mpg_highway:
+        - {value: 67, raw: 67 MPGe, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      mpg_combined:
+        - {value: 78, raw: 78 MPGe, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      range:
+        - {value: 539.1302400000001, raw: 335 mi, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '49153', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49153', added_by: importer}
+  - id: epa-50039
+    year: 2026
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Cybertruck AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50039', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50039', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50039', added_by: importer}
+      mpg_city:
+        - {value: 85, raw: 85 MPGe, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      mpg_highway:
+        - {value: 72, raw: 72 MPGe, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      mpg_combined:
+        - {value: 79, raw: 79 MPGe, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      range:
+        - {value: 523.0368000000001, raw: 325 mi, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50039', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '22075', added_by: importer}
+  - id: epa-50460
+    year: 2026
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Cybertruck Dual Motor AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50460', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50460', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50460', added_by: importer}
+      mpg_city:
+        - {value: 87, raw: 87 MPGe, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      mpg_highway:
+        - {value: 70, raw: 70 MPGe, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      mpg_combined:
+        - {value: 78, raw: 78 MPGe, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      range:
+        - {value: 523.0368000000001, raw: 325 mi, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50460', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '22075', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '22075', added_by: importer}
+  - id: epa-50249
+    year: 2026
+    label: Electric · Automatic (A1) · RWD
+    epa_notes: Cybertruck Long Range (20in Cyber wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50249', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50249', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50249', added_by: importer}
+      mpg_city:
+        - {value: 89, raw: 89 MPGe, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      mpg_highway:
+        - {value: 67, raw: 67 MPGe, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      mpg_combined:
+        - {value: 78, raw: 78 MPGe, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      range:
+        - {value: 539.1302400000001, raw: 335 mi, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 2WD, raw: Standard Pickup Trucks 2WD, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50249', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '22076', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '22076', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '22076', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '22076', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '22076', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '22076', added_by: importer}
+  - id: epa-51207
+    year: 2027
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: Cybertruck Dual Motor AWD
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '51207', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '51207', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '51207', added_by: importer}
+      mpg_city:
+        - {value: 84, raw: 84 MPGe, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      mpg_highway:
+        - {value: 68, raw: 68 MPGe, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      mpg_combined:
+        - {value: 75, raw: 75 MPGe, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      range:
+        - {value: 523.0368000000001, raw: 325 mi, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      epa_size_class:
+        - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51207', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '23105', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2027, source: nhtsa-ncap, ref: '23105', added_by: importer}
