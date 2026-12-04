@@ -1,0 +1,2821 @@
+make: Chrysler
+model: '300'
+region: US
+generation: {number: 2, code: LD, years: [2011, 2023]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-31018
+    year: 2011
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31018', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31018', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31018', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31018', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '681', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '681', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '681', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '681', added_by: importer}
+  - id: epa-34751
+    year: 2011
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34751', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34751', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34751', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '681', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '681', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '681', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '681', added_by: importer}
+  - id: epa-31020
+    year: 2011
+    label: 5.7L 8-cyl · Automatic 5-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31020', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31020', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31020', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '679', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '679', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '679', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '679', added_by: importer}
+  - id: epa-31019
+    year: 2011
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31019', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31019', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31019', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '681', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '681', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '681', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '681', added_by: importer}
+  - id: epa-31771
+    year: 2012
+    label: 3.6L 6-cyl · Automatic 5-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31771', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31771', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31771', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6309', added_by: importer}
+  - id: epa-31775
+    year: 2012
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31775', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31775', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31775', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31775', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6584', added_by: importer}
+  - id: epa-31774
+    year: 2012
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '31774', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31774', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '31774', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31774', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6309', added_by: importer}
+  - id: epa-31773
+    year: 2012
+    label: 5.7L 8-cyl · Automatic 5-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31773', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31773', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31773', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6584', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6584', added_by: importer}
+  - id: epa-31772
+    year: 2012
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '31772', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31772', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '31772', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6309', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6309', added_by: importer}
+  - id: epa-32997
+    year: 2013
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32997', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32997', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32997', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7216', added_by: importer}
+  - id: epa-32999
+    year: 2013
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '32999', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32999', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '32999', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32999', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7216', added_by: importer}
+  - id: epa-32998
+    year: 2013
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32998', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32998', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32998', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7217', added_by: importer}
+  - id: epa-33000
+    year: 2013
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '33000', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33000', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '33000', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33000', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7217', added_by: importer}
+  - id: epa-32995
+    year: 2013
+    label: 5.7L 8-cyl · Automatic 5-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '32995', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32995', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32995', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7216', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7216', added_by: importer}
+  - id: epa-32996
+    year: 2013
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '32996', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32996', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32996', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7217', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7217', added_by: importer}
+  - id: epa-34207
+    year: 2014
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34207', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34207', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34207', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8188', added_by: importer}
+  - id: epa-34208
+    year: 2014
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '34208', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34208', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '34208', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34208', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8188', added_by: importer}
+  - id: epa-34294
+    year: 2014
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34294', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34294', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34294', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8189', added_by: importer}
+  - id: epa-34295
+    year: 2014
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '34295', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34295', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '34295', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34295', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8189', added_by: importer}
+  - id: epa-34209
+    year: 2014
+    label: 5.7L 8-cyl · Automatic 5-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '34209', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34209', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34209', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8188', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8188', added_by: importer}
+  - id: epa-34206
+    year: 2014
+    label: 5.7L 8-cyl · Automatic 5-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '34206', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34206', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34206', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8189', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8189', added_by: importer}
+  - id: epa-35872
+    year: 2015
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35872', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35872', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35872', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9353', added_by: importer}
+  - id: epa-35873
+    year: 2015
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '35873', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35873', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '35873', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35873', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9353', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9353', added_by: importer}
+  - id: epa-35367
+    year: 2015
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35367', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35367', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35367', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9354', added_by: importer}
+  - id: epa-35871
+    year: 2015
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '35871', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35871', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '35871', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35871', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9354', added_by: importer}
+  - id: epa-35368
+    year: 2015
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '35368', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35368', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35368', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9354', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9354', added_by: importer}
+  - id: epa-36967
+    year: 2016
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36967', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36967', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36967', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10139', added_by: importer}
+  - id: epa-36968
+    year: 2016
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '36968', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36968', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '36968', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36968', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10139', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10139', added_by: importer}
+  - id: epa-36964
+    year: 2016
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36964', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36964', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36964', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10138', added_by: importer}
+  - id: epa-36965
+    year: 2016
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '36965', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36965', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '36965', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36965', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10138', added_by: importer}
+  - id: epa-36966
+    year: 2016
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '36966', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36966', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36966', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '10138', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10138', added_by: importer}
+  - id: epa-38332
+    year: 2017
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '38332', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38332', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38332', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11318', added_by: importer}
+  - id: epa-38444
+    year: 2017
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '38444', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38444', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '38444', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38444', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11318', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11318', added_by: importer}
+  - id: epa-38331
+    year: 2017
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '38331', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38331', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38331', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11317', added_by: importer}
+  - id: epa-38493
+    year: 2017
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '38493', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38493', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '38493', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38493', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11317', added_by: importer}
+  - id: epa-38333
+    year: 2017
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '38333', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '38333', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '38333', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '11317', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2017, source: nhtsa-ncap, ref: '11317', added_by: importer}
+  - id: epa-39053
+    year: 2018
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39053', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39053', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39053', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12418', added_by: importer}
+  - id: epa-39054
+    year: 2018
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '39054', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39054', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '39054', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39054', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '12418', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12418', added_by: importer}
+  - id: epa-39050
+    year: 2018
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '39050', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39050', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39050', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12417', added_by: importer}
+  - id: epa-39051
+    year: 2018
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '39051', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39051', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '39051', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39051', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12417', added_by: importer}
+  - id: epa-39052
+    year: 2018
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '39052', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '39052', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '39052', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '12417', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2018, source: nhtsa-ncap, ref: '12417', added_by: importer}
+  - id: epa-40613
+    year: 2019
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40613', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40613', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40613', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13545', added_by: importer}
+  - id: epa-40614
+    year: 2019
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '40614', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40614', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (FFV), source: epa-fueleconomy, ref: '40614', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40614', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '13545', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13545', added_by: importer}
+  - id: epa-40610
+    year: 2019
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '40610', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40610', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40610', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13544', added_by: importer}
+  - id: epa-40611
+    year: 2019
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: 300; FFV
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=FFV, fuelType=Gasoline or E85', source: epa-fueleconomy, ref: '40611', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40611', added_by: importer}
+      fuel_type:
+        - {value: Flex-fuel (E85), raw: Gasoline or E85, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Gasoline or E85, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (FFV), source: epa-fueleconomy, ref: '40611', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40611', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13544', added_by: importer}
+  - id: epa-40612
+    year: 2019
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '40612', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '40612', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '40612', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '13544', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2019, source: nhtsa-ncap, ref: '13544', added_by: importer}
+  - id: epa-42330
+    year: 2020
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42330', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42330', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42330', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '14269', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14269', added_by: importer}
+  - id: epa-42329
+    year: 2020
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '42329', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42329', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42329', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14230', added_by: importer}
+  - id: epa-42390
+    year: 2020
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '42390', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '42390', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '42390', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '14230', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2020, source: nhtsa-ncap, ref: '14230', added_by: importer}
+  - id: epa-43450
+    year: 2021
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43450', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43450', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43450', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '15495', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15495', added_by: importer}
+  - id: epa-43448
+    year: 2021
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '43448', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43448', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43448', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15454', added_by: importer}
+  - id: epa-43449
+    year: 2021
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '43449', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43449', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '43449', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '15454', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2021, source: nhtsa-ncap, ref: '15454', added_by: importer}
+  - id: epa-45079
+    year: 2022
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45079', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45079', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45079', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '16456', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16456', added_by: importer}
+  - id: epa-45077
+    year: 2022
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '45077', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45077', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45077', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16407', added_by: importer}
+  - id: epa-45078
+    year: 2022
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '45078', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45078', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '45078', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '16407', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16407', added_by: importer}
+  - id: epa-46276
+    year: 2023
+    label: 3.6L 6-cyl · Automatic 8-spd · AWD
+    epa_notes: 300 AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46276', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46276', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      mpg_city:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46276', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19342', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19342', added_by: importer}
+  - id: epa-46277
+    year: 2023
+    label: 3.6L 6-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46277', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      displacement:
+        - {value: 3.6, raw: 3.6 L, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46277', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46277', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19341', added_by: importer}
+  - id: epa-46278
+    year: 2023
+    label: 5.7L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Midgrade', source: epa-fueleconomy, ref: '46278', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      displacement:
+        - {value: 5.7, raw: 5.7 L, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46278', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Midgrade, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      fuel_grade:
+        - {value: Midgrade, raw: Midgrade, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46278', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19341', added_by: importer}
+  - id: epa-46279
+    year: 2023
+    label: 6.4L 8-cyl · Automatic 8-spd · RWD
+    epa_notes: '300'
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46279', added_by: importer}
+      cylinders:
+        - {value: 8, raw: cylinders=8, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      displacement:
+        - {value: 6.4, raw: 6.4 L, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46279', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      epa_size_class:
+        - {value: Large Cars, raw: Large Cars, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46279', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      forward_collision_warning:
+        - {value: Optional, raw: NHTSAForwardCollisionWarning=Optional, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19341', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '19341', added_by: importer}
