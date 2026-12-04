@@ -1,0 +1,101 @@
+make: BMW
+model: M5
+region: US
+generation: {number: 2, code: E34, years: [1991, 1993]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-7749
+    year: 1991
+    label: 3.5L 6-cyl · Manual 5-spd · RWD
+    epa_notes: M5; (GUZZLER)  (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '7749', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '7749', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((GUZZLER)  (FFS)), source: epa-fueleconomy, ref: '7749', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      mpg_city:
+        - {value: 10, raw: 10 mpg, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      mpg_combined:
+        - {value: 13, raw: 13 mpg, source: epa-fueleconomy, ref: '7749', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '7749', added_by: importer}
+  - id: epa-8838
+    year: 1992
+    label: 3.5L 6-cyl · Manual 5-spd · RWD
+    epa_notes: M5; (GUZZLER)  (FFS)      (MPFI)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '8838', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '8838', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((GUZZLER)  (FFS)      (MPFI)), source: epa-fueleconomy, ref: '8838', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '8838', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '8838', added_by: importer}
+  - id: epa-9891
+    year: 1993
+    label: 3.5L 6-cyl · Manual 5-spd · RWD
+    epa_notes: M5; (GUZZLER)  (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '9891', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '9891', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive ((GUZZLER)  (FFS)), source: epa-fueleconomy, ref: '9891', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      mpg_city:
+        - {value: 11, raw: 11 mpg, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      mpg_combined:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '9891', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '9891', added_by: importer}
