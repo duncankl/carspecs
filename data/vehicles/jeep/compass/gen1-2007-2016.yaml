@@ -1,0 +1,2748 @@
+make: Jeep
+model: Compass
+region: US
+generation: {number: 1, code: MK49, years: [2007, 2016]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-23989
+    year: 2007
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD; VMODE CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23989', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23989', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '23989', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '23989', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2186', added_by: importer}
+  - id: epa-23802
+    year: 2007
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD/AWD (type unspecified)
+    epa_notes: Compass 4WD; CMODE VLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23802', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23802', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '23802', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '23802', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2186', added_by: importer}
+  - id: epa-23740
+    year: 2007
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD; CMODE VLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23740', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23740', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '23740', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '23740', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2186', added_by: importer}
+  - id: epa-23803
+    year: 2007
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '23803', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '23803', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '23803', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2186', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2007, source: nhtsa-ncap, ref: '2186', added_by: importer}
+  - id: epa-24990
+    year: 2008
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD; VMODE CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '24990', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24990', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '24990', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '24990', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2654', added_by: importer}
+  - id: epa-25031
+    year: 2008
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD/AWD (type unspecified)
+    epa_notes: Compass 4WD; CMODE VLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '25031', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25031', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '25031', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '25031', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2654', added_by: importer}
+  - id: epa-25148
+    year: 2008
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD; CMODE VLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '25148', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25148', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '25148', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '25148', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2654', added_by: importer}
+  - id: epa-25032
+    year: 2008
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '25032', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '25032', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '25032', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2654', added_by: importer}
+  - id: epa-24991
+    year: 2008
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '24991', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '24991', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '24991', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '2654', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2008, source: nhtsa-ncap, ref: '2654', added_by: importer}
+  - id: epa-26135
+    year: 2009
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD; VMODE CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26135', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26135', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '26135', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '26135', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2009, source: nhtsa-ncap, ref: '5167', added_by: importer}
+  - id: epa-29379
+    year: 2009
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29379', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29379', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '29379', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2009, source: nhtsa-ncap, ref: '5167', added_by: importer}
+  - id: epa-26180
+    year: 2009
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD/AWD (type unspecified)
+    epa_notes: Compass 4WD; CMODE VLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26180', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26180', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '26180', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '26180', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2009, source: nhtsa-ncap, ref: '5167', added_by: importer}
+  - id: epa-26136
+    year: 2009
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26136', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26136', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '26136', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '26136', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2009, source: nhtsa-ncap, ref: '5167', added_by: importer}
+  - id: epa-26179
+    year: 2009
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26179', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26179', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '26179', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2009, source: nhtsa-ncap, ref: '5167', added_by: importer}
+  - id: epa-26137
+    year: 2009
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '26137', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '26137', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '26137', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5167', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2009, source: nhtsa-ncap, ref: '5167', added_by: importer}
+  - id: epa-29669
+    year: 2010
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29669', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29669', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '29669', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '29669', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5646', added_by: importer}
+  - id: epa-28760
+    year: 2010
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '28760', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '28760', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '28760', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5646', added_by: importer}
+  - id: epa-29676
+    year: 2010
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29676', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29676', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '29676', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '29676', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5646', added_by: importer}
+  - id: epa-29671
+    year: 2010
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29671', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29671', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '29671', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '29671', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5646', added_by: importer}
+  - id: epa-29677
+    year: 2010
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29677', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29677', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '29677', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5646', added_by: importer}
+  - id: epa-29675
+    year: 2010
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '29675', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '29675', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '29675', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5646', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5646', added_by: importer}
+  - id: epa-30888
+    year: 2011
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30888', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30888', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '30888', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30888', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '694', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '694', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '694', added_by: importer}
+  - id: epa-30952
+    year: 2011
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30952', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30952', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30952', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '694', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '694', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '694', added_by: importer}
+  - id: epa-30958
+    year: 2011
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30958', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30958', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '30958', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '30958', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '693', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '693', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '693', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '693', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '693', added_by: importer}
+  - id: epa-31062
+    year: 2011
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD; Off Road Package
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31062', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31062', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (Off Road Package), source: epa-fueleconomy, ref: '31062', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '31062', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31062', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '693', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '693', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '693', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '693', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '693', added_by: importer}
+  - id: epa-30889
+    year: 2011
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30889', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30889', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '30889', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30889', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '694', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '694', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '694', added_by: importer}
+  - id: epa-30959
+    year: 2011
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30959', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30959', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '30959', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '693', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '693', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '693', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '693', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '693', added_by: importer}
+  - id: epa-30951
+    year: 2011
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '30951', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '30951', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '30951', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '694', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '694', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '694', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2011, source: nhtsa-ncap, ref: '694', added_by: importer}
+  - id: epa-31922
+    year: 2012
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31922', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31922', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '31922', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31922', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6318', added_by: importer}
+  - id: epa-31918
+    year: 2012
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31918', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31918', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31918', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6318', added_by: importer}
+  - id: epa-31967
+    year: 2012
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31967', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31967', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '31967', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31967', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6588', added_by: importer}
+  - id: epa-31969
+    year: 2012
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD; Off Road Package
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31969', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31969', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (Off Road Package), source: epa-fueleconomy, ref: '31969', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '31969', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31969', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6588', added_by: importer}
+  - id: epa-31920
+    year: 2012
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31920', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31920', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '31920', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31920', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6318', added_by: importer}
+  - id: epa-31965
+    year: 2012
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31965', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31965', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 4WD, raw: Sport Utility Vehicle - 4WD, source: epa-fueleconomy, ref: '31965', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6588', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6588', added_by: importer}
+  - id: epa-31924
+    year: 2012
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '31924', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '31924', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      epa_size_class:
+        - {value: Sport Utility Vehicle - 2WD, raw: Sport Utility Vehicle - 2WD, source: epa-fueleconomy, ref: '31924', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '6318', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2012, source: nhtsa-ncap, ref: '6318', added_by: importer}
+  - id: epa-32823
+    year: 2013
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32823', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32823', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '32823', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32823', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7229', added_by: importer}
+  - id: epa-32825
+    year: 2013
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32825', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32825', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32825', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7229', added_by: importer}
+  - id: epa-32840
+    year: 2013
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD; Off Road Package
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32840', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32840', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (Off Road Package), source: epa-fueleconomy, ref: '32840', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '32840', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32840', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7230', added_by: importer}
+  - id: epa-32841
+    year: 2013
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32841', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32841', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '32841', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32841', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7230', added_by: importer}
+  - id: epa-32822
+    year: 2013
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32822', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32822', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '32822', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32822', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7229', added_by: importer}
+  - id: epa-32838
+    year: 2013
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32838', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32838', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32838', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7230', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7230', added_by: importer}
+  - id: epa-32820
+    year: 2013
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass 2WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '32820', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '32820', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '32820', added_by: importer}
+      nhtsa_overall:
+        - {value: 3, raw: OverallRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_side:
+        - {value: 4, raw: OverallSideCrashRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '7229', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2013, source: nhtsa-ncap, ref: '7229', added_by: importer}
+  - id: epa-34509
+    year: 2014
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '34509', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '34509', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '34509', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '34509', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8178', added_by: importer}
+  - id: epa-33454
+    year: 2014
+    label: 2.0L 4-cyl · Automatic 6-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33454', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33454', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33454', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8178', added_by: importer}
+  - id: epa-33458
+    year: 2014
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33458', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33458', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33458', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8178', added_by: importer}
+  - id: epa-33494
+    year: 2014
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33494', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33494', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '33494', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33494', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8179', added_by: importer}
+  - id: epa-33459
+    year: 2014
+    label: 2.4L 4-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33459', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33459', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33459', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8179', added_by: importer}
+  - id: epa-33452
+    year: 2014
+    label: 2.4L 4-cyl · Automatic 6-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33452', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33452', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33452', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8178', added_by: importer}
+  - id: epa-33461
+    year: 2014
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33461', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33461', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33461', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8179', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8179', added_by: importer}
+  - id: epa-33457
+    year: 2014
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '33457', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '33457', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '33457', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '8178', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2014, source: nhtsa-ncap, ref: '8178', added_by: importer}
+  - id: epa-35466
+    year: 2015
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35466', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35466', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '35466', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35466', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9200', added_by: importer}
+  - id: epa-35468
+    year: 2015
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35468', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35468', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35468', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9200', added_by: importer}
+  - id: epa-35473
+    year: 2015
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35473', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35473', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '35473', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35473', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9201', added_by: importer}
+  - id: epa-35474
+    year: 2015
+    label: 2.4L 4-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35474', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35474', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35474', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9201', added_by: importer}
+  - id: epa-35467
+    year: 2015
+    label: 2.4L 4-cyl · Automatic 6-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35467', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35467', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35467', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9200', added_by: importer}
+  - id: epa-35475
+    year: 2015
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35475', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35475', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35475', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9201', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9201', added_by: importer}
+  - id: epa-35511
+    year: 2015
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '35511', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '35511', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '35511', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '9200', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2015, source: nhtsa-ncap, ref: '9200', added_by: importer}
+  - id: epa-36419
+    year: 2016
+    label: 2.0L 4-cyl · Automatic (variable gear ratios) · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36419', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36419', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '36419', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36419', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10162', added_by: importer}
+  - id: epa-36501
+    year: 2016
+    label: 2.0L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36501', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36501', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36501', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10162', added_by: importer}
+  - id: epa-36427
+    year: 2016
+    label: 2.4L 4-cyl · Automatic (variable gear ratios) · 4WD (type unspecified)
+    epa_notes: Compass 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36427', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36427', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36427', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '36427', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36427', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10163', added_by: importer}
+  - id: epa-36428
+    year: 2016
+    label: 2.4L 4-cyl · Automatic 6-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36428', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36428', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36428', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36428', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10163', added_by: importer}
+  - id: epa-36504
+    year: 2016
+    label: 2.4L 4-cyl · Automatic 6-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36504', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36504', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic 6-spd, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36504', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10162', added_by: importer}
+  - id: epa-36429
+    year: 2016
+    label: 2.4L 4-cyl · Manual 5-spd · 4WD (type unspecified)
+    epa_notes: Compass 4WD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36429', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36429', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '36429', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36429', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10163', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10163', added_by: importer}
+  - id: epa-36416
+    year: 2016
+    label: 2.4L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Compass FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '36416', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '36416', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36416', added_by: importer}
+      nhtsa_frontal:
+        - {value: 3, raw: OverallFrontCrashRating=3, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '10162', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2016, source: nhtsa-ncap, ref: '10162', added_by: importer}
