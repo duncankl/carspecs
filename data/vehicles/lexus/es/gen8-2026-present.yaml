@@ -1,0 +1,348 @@
+make: Lexus
+model: ES
+region: US
+generation: {number: 8, years: [2026, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-50446
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: ES 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '50446', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50446', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50446', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '50446', added_by: importer}
+      mpg_city:
+        - {value: 47, raw: 47 mpg, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      mpg_highway:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50446', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50446', added_by: importer}
+  - id: epa-50445
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · FWD
+    epa_notes: ES 350h; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '50445', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50445', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50445', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '50445', added_by: importer}
+      mpg_city:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      mpg_combined:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50445', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50445', added_by: importer}
+  - id: epa-50452
+    year: 2026
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: ES 500e AWD (19 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50452', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50452', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50452', added_by: importer}
+      mpg_city:
+        - {value: 119, raw: 119 MPGe, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      mpg_highway:
+        - {value: 108, raw: 108 MPGe, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      mpg_combined:
+        - {value: 114, raw: 114 MPGe, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      range:
+        - {value: 444.178944, raw: 276 mi, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50452', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50452', added_by: importer}
+  - id: epa-50453
+    year: 2026
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: ES 500e AWD (21 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50453', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50453', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50453', added_by: importer}
+      mpg_city:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      mpg_highway:
+        - {value: 105, raw: 105 MPGe, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      mpg_combined:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      range:
+        - {value: 437.74156800000003, raw: 272 mi, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50453', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50453', added_by: importer}
+  - id: epa-50450
+    year: 2026
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: ES 350e (19 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50450', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50450', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50450', added_by: importer}
+      mpg_city:
+        - {value: 135, raw: 135 MPGe, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      mpg_highway:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      mpg_combined:
+        - {value: 127, raw: 127 MPGe, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      range:
+        - {value: 494.06860800000004, raw: 307 mi, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50450', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50450', added_by: importer}
+  - id: epa-50451
+    year: 2026
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: ES 350e (21 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '50451', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '50451', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '50451', added_by: importer}
+      mpg_city:
+        - {value: 129, raw: 129 MPGe, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      mpg_combined:
+        - {value: 121, raw: 121 MPGe, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      range:
+        - {value: 469.928448, raw: 292 mi, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50451', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50451', added_by: importer}
+  - id: epa-50913
+    year: 2027
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: ES 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '50913', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50913', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50913', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '50913', added_by: importer}
+      mpg_city:
+        - {value: 47, raw: 47 mpg, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      mpg_highway:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      mpg_combined:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50913', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50913', added_by: importer}
+  - id: epa-50912
+    year: 2027
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · FWD
+    epa_notes: ES 350h; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '50912', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50912', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50912', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '50912', added_by: importer}
+      mpg_city:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      mpg_highway:
+        - {value: 44, raw: 44 mpg, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      mpg_combined:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50912', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50912', added_by: importer}
+  - id: epa-51039
+    year: 2027
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: ES 500e AWD (19 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '51039', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '51039', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '51039', added_by: importer}
+      mpg_city:
+        - {value: 119, raw: 119 MPGe, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      mpg_highway:
+        - {value: 108, raw: 108 MPGe, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      mpg_combined:
+        - {value: 114, raw: 114 MPGe, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      range:
+        - {value: 444.178944, raw: 276 mi, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '51039', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51039', added_by: importer}
+  - id: epa-51040
+    year: 2027
+    label: Electric · Automatic (A1) · AWD
+    epa_notes: ES 500e AWD (21 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '51040', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '51040', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '51040', added_by: importer}
+      mpg_city:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      mpg_highway:
+        - {value: 105, raw: 105 MPGe, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      mpg_combined:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      range:
+        - {value: 437.74156800000003, raw: 272 mi, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '51040', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51040', added_by: importer}
+  - id: epa-51037
+    year: 2027
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: ES 350e (19 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '51037', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '51037', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '51037', added_by: importer}
+      mpg_city:
+        - {value: 135, raw: 135 MPGe, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      mpg_highway:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      mpg_combined:
+        - {value: 127, raw: 127 MPGe, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      range:
+        - {value: 494.06860800000004, raw: 307 mi, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '51037', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51037', added_by: importer}
+  - id: epa-51038
+    year: 2027
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: ES 350e (21 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '51038', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '51038', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '51038', added_by: importer}
+      mpg_city:
+        - {value: 129, raw: 129 MPGe, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      mpg_highway:
+        - {value: 112, raw: 112 MPGe, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      mpg_combined:
+        - {value: 121, raw: 121 MPGe, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      range:
+        - {value: 469.928448, raw: 292 mi, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '51038', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '51038', added_by: importer}
