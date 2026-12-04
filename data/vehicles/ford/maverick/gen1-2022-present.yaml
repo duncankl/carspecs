@@ -1,0 +1,1215 @@
+make: Ford
+model: Maverick
+region: US
+generation: {number: 1, code: P758, years: [2022, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-44476
+    year: 2022
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Maverick AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44476', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '44476', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44476', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44476', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16396', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16396', added_by: importer}
+  - id: epa-44473
+    year: 2022
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Maverick FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '44473', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '44473', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '44473', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '44473', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16357', added_by: importer}
+  - id: epa-45110
+    year: 2022
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Maverick HEV FWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '45110', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45110', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '45110', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '45110', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45110', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '16357', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '16357', added_by: importer}
+  - id: epa-46367
+    year: 2023
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Maverick AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46367', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46367', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46367', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46367', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17324', added_by: importer}
+  - id: epa-46368
+    year: 2023
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Maverick Tremor AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46368', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46368', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46368', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46368', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '17324', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17324', added_by: importer}
+  - id: epa-46365
+    year: 2023
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Maverick FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46365', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46365', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46365', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46365', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17323', added_by: importer}
+  - id: epa-46366
+    year: 2023
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Maverick HEV FWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46366', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46366', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '46366', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46366', added_by: importer}
+      mpg_city:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46366', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '17323', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17323', added_by: importer}
+  - id: epa-47366
+    year: 2024
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Maverick AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47366', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47366', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47366', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47366', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19147', added_by: importer}
+  - id: epa-47367
+    year: 2024
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · AWD
+    epa_notes: Maverick Tremor AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47367', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47367', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47367', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47367', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19147', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19147', added_by: importer}
+  - id: epa-47363
+    year: 2024
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Maverick FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47363', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47363', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '47363', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47363', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19146', added_by: importer}
+  - id: epa-47364
+    year: 2024
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Maverick HEV FWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47364', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47364', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '47364', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47364', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47364', added_by: importer}
+      nhtsa_overall:
+        - {value: 4, raw: OverallRating=4, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      lane_departure_warning:
+        - {value: Optional, raw: NHTSALaneDepartureWarning=Optional, source: nhtsa-ncap, ref: '19146', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '19146', added_by: importer}
+  - id: epa-48875
+    year: 2025
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
+    epa_notes: Maverick Lobo AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48875', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48875', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48875', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '48875', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '48875', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '48875', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48875', added_by: importer}
+  - id: epa-48876
+    year: 2025
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
+    epa_notes: Maverick Tremor AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48876', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48876', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48876', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '48876', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '48876', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '48876', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48876', added_by: importer}
+  - id: epa-48874
+    year: 2025
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · 4WD (part-time)
+    epa_notes: Maverick AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48874', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48874', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48874', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '48874', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48874', added_by: importer}
+  - id: epa-48873
+    year: 2025
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Maverick HEV AWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48873', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48873', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '48873', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48873', added_by: importer}
+      mpg_city:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '48873', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48873', added_by: importer}
+  - id: epa-48869
+    year: 2025
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Maverick HEV FWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48869', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48869', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '48869', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48869', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      mpg_combined:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '48869', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48869', added_by: importer}
+  - id: epa-50084
+    year: 2026
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
+    epa_notes: Maverick Lobo AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50084', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50084', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50084', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '50084', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '50084', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50084', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21421', added_by: importer}
+  - id: epa-50085
+    year: 2026
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
+    epa_notes: Maverick Tremor AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50085', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50085', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50085', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '50085', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '50085', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      mpg_highway:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50085', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21421', added_by: importer}
+  - id: epa-50082
+    year: 2026
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · 4WD (part-time)
+    epa_notes: Maverick AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50082', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50082', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50082', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      mpg_highway:
+        - {value: 30, raw: 30 mpg, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50082', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21421', added_by: importer}
+  - id: epa-50077
+    year: 2026
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · FWD
+    epa_notes: Maverick FWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50077', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50077', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50077', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      mpg_city:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50077', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21420', added_by: importer}
+  - id: epa-50083
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Maverick HEV AWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50083', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50083', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '50083', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50083', added_by: importer}
+      mpg_city:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50083', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21421', added_by: importer}
+  - id: epa-50086
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Maverick Lariat HEV AWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50086', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50086', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '50086', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50086', added_by: importer}
+      mpg_city:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50086', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21421', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21421', added_by: importer}
+  - id: epa-50078
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Maverick HEV FWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50078', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50078', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '50078', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50078', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      mpg_combined:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50078', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21420', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21420', added_by: importer}
+  - id: epa-51133
+    year: 2027
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
+    epa_notes: Maverick Lobo AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '51133', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '51133', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '51133', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '51133', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '51133', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '51133', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51133', added_by: importer}
+  - id: epa-51134
+    year: 2027
+    label: 2.0L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
+    epa_notes: Maverick Tremor AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '51134', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '51134', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      drive:
+        - {value: 4WD (type unspecified), raw: 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '51134', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '51134', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '51134', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '51134', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51134', added_by: importer}
+  - id: epa-51131
+    year: 2027
+    label: 2.0L 4-cyl turbocharged · Automatic 8-spd · 4WD (part-time)
+    epa_notes: Maverick AWD FX4; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '51131', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '51131', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '51131', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic 8-spd, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      mpg_city:
+        - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '51131', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51131', added_by: importer}
+  - id: epa-51132
+    year: 2027
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Maverick HEV AWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '51132', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '51132', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '51132', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '51132', added_by: importer}
+      mpg_city:
+        - {value: 40, raw: 40 mpg, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      mpg_combined:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '51132', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51132', added_by: importer}
+  - id: epa-51135
+    year: 2027
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Maverick Lariat HEV AWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '51135', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '51135', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '51135', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '51135', added_by: importer}
+      mpg_city:
+        - {value: 39, raw: 39 mpg, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '51135', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51135', added_by: importer}
+  - id: epa-51127
+    year: 2027
+    label: 2.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Maverick HEV FWD; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '51127', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '51127', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Hybrid), source: epa-fueleconomy, ref: '51127', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '51127', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      mpg_combined:
+        - {value: 38, raw: 38 mpg, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      epa_size_class:
+        - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '51127', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51127', added_by: importer}
