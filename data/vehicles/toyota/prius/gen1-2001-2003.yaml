@@ -1,0 +1,101 @@
+make: Toyota
+model: Prius
+region: US
+generation: {number: 1, code: NHW11, years: [2001, 2003]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-16705
+    year: 2001
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '16705', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16705', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '16705', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '16705', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '16705', added_by: importer}
+  - id: epa-17634
+    year: 2002
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '17634', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17634', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '17634', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '17634', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '17634', added_by: importer}
+  - id: epa-18608
+    year: 2003
+    label: 1.5L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '18608', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      displacement:
+        - {value: 1.5, raw: 1.5 L, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18608', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '18608', added_by: importer}
+      mpg_city:
+        - {value: 42, raw: 42 mpg, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      mpg_highway:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      mpg_combined:
+        - {value: 41, raw: 41 mpg, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      epa_size_class:
+        - {value: Compact Cars, raw: Compact Cars, source: epa-fueleconomy, ref: '18608', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '18608', added_by: importer}

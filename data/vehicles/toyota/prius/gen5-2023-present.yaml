@@ -1,0 +1,690 @@
+make: Toyota
+model: Prius
+region: US
+generation: {number: 5, code: XW60, years: [2023, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-46360
+    year: 2023
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Prius AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46360', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46360', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '46360', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46360', added_by: importer}
+      mpg_city:
+        - {value: 53, raw: 53 mpg, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      mpg_highway:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      mpg_combined:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46360', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46360', added_by: importer}
+  - id: epa-46361
+    year: 2023
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Prius AWD XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46361', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46361', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '46361', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46361', added_by: importer}
+      mpg_city:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      mpg_highway:
+        - {value: 50, raw: 50 mpg, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      mpg_combined:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46361', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46361', added_by: importer}
+  - id: epa-46359
+    year: 2023
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46359', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46359', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '46359', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46359', added_by: importer}
+      mpg_city:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      mpg_highway:
+        - {value: 56, raw: 56 mpg, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      mpg_combined:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46359', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46359', added_by: importer}
+  - id: epa-46362
+    year: 2023
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '46362', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46362', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '46362', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '46362', added_by: importer}
+      mpg_city:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      mpg_highway:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      mpg_combined:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '46362', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46362', added_by: importer}
+  - id: epa-47244
+    year: 2024
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Prius AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47244', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47244', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '47244', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47244', added_by: importer}
+      mpg_city:
+        - {value: 53, raw: 53 mpg, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      mpg_highway:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      mpg_combined:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '47244', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47244', added_by: importer}
+  - id: epa-47245
+    year: 2024
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Prius AWD XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47245', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47245', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '47245', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47245', added_by: importer}
+      mpg_city:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      mpg_highway:
+        - {value: 50, raw: 50 mpg, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      mpg_combined:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '47245', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47245', added_by: importer}
+  - id: epa-47243
+    year: 2024
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47243', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47243', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '47243', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47243', added_by: importer}
+      mpg_city:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      mpg_highway:
+        - {value: 56, raw: 56 mpg, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      mpg_combined:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '47243', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47243', added_by: importer}
+  - id: epa-47246
+    year: 2024
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '47246', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47246', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '47246', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '47246', added_by: importer}
+      mpg_city:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      mpg_highway:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      mpg_combined:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '47246', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47246', added_by: importer}
+  - id: epa-48858
+    year: 2025
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Prius AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48858', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48858', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '48858', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48858', added_by: importer}
+      mpg_city:
+        - {value: 53, raw: 53 mpg, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      mpg_highway:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      mpg_combined:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '48858', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48858', added_by: importer}
+  - id: epa-48859
+    year: 2025
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · 4WD (part-time)
+    epa_notes: Prius AWD XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48859', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48859', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '48859', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48859', added_by: importer}
+      mpg_city:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      mpg_highway:
+        - {value: 50, raw: 50 mpg, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      mpg_combined:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '48859', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48859', added_by: importer}
+  - id: epa-48860
+    year: 2025
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48860', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48860', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '48860', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48860', added_by: importer}
+      mpg_city:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      mpg_highway:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      mpg_combined:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '48860', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48860', added_by: importer}
+  - id: epa-48861
+    year: 2025
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '48861', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48861', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '48861', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '48861', added_by: importer}
+      mpg_city:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      mpg_highway:
+        - {value: 56, raw: 56 mpg, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      mpg_combined:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '48861', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48861', added_by: importer}
+  - id: epa-49014
+    year: 2025
+    label: 2.0L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius PHEV; SIDI & PFI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '49014', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49014', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; PHEV), source: epa-fueleconomy, ref: '49014', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49014', added_by: importer}
+      mpg_city:
+        - {value: 50, raw: 50 mpg, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      mpg_highway:
+        - {value: 47, raw: 47 mpg, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      mpg_combined:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '49014', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49014', added_by: importer}
+  - id: epa-49015
+    year: 2025
+    label: 2.0L 4-cyl plug-in hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius PHEV SE; SIDI & PFI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Regular Gas and Electricity', source: epa-fueleconomy, ref: '49015', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49015', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular Gas and Electricity, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; PHEV), source: epa-fueleconomy, ref: '49015', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49015', added_by: importer}
+      mpg_city:
+        - {value: 53, raw: 53 mpg, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      mpg_highway:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      mpg_combined:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '49015', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49015', added_by: importer}
+  - id: epa-49298
+    year: 2026
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Prius AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '49298', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49298', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '49298', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49298', added_by: importer}
+      mpg_city:
+        - {value: 53, raw: 53 mpg, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      mpg_highway:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      mpg_combined:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '49298', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49298', added_by: importer}
+  - id: epa-49299
+    year: 2026
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Prius AWD XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '49299', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49299', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '49299', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49299', added_by: importer}
+      mpg_city:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      mpg_highway:
+        - {value: 50, raw: 50 mpg, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      mpg_combined:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '49299', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49299', added_by: importer}
+  - id: epa-49300
+    year: 2026
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '49300', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49300', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '49300', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49300', added_by: importer}
+      mpg_city:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      mpg_highway:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      mpg_combined:
+        - {value: 52, raw: 52 mpg, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '49300', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49300', added_by: importer}
+  - id: epa-49301
+    year: 2026
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '49301', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49301', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '49301', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '49301', added_by: importer}
+      mpg_city:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      mpg_highway:
+        - {value: 56, raw: 56 mpg, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      mpg_combined:
+        - {value: 57, raw: 57 mpg, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '49301', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49301', added_by: importer}
+  - id: epa-50498
+    year: 2027
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Prius AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50498', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50498', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50498', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50498', added_by: importer}
+      mpg_city:
+        - {value: 56, raw: 56 mpg, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      mpg_highway:
+        - {value: 49, raw: 49 mpg, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      mpg_combined:
+        - {value: 53, raw: 53 mpg, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50498', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50498', added_by: importer}
+  - id: epa-50499
+    year: 2027
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · AWD
+    epa_notes: Prius AWD XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50499', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50499', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50499', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50499', added_by: importer}
+      mpg_city:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      mpg_highway:
+        - {value: 45, raw: 45 mpg, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      mpg_combined:
+        - {value: 48, raw: 48 mpg, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50499', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50499', added_by: importer}
+  - id: epa-50500
+    year: 2027
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius XLE/LTD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50500', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50500', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50500', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50500', added_by: importer}
+      mpg_city:
+        - {value: 54, raw: 54 mpg, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      mpg_highway:
+        - {value: 46, raw: 46 mpg, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      mpg_combined:
+        - {value: 51, raw: 51 mpg, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50500', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50500', added_by: importer}
+  - id: epa-50501
+    year: 2027
+    label: 2.0L 4-cyl hybrid · Automatic (variable gear ratios) · FWD
+    epa_notes: Prius; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Regular', source: epa-fueleconomy, ref: '50501', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50501', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '50501', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (variable gear ratios), source: epa-fueleconomy, ref: '50501', added_by: importer}
+      mpg_city:
+        - {value: 59, raw: 59 mpg, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      mpg_highway:
+        - {value: 50, raw: 50 mpg, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      mpg_combined:
+        - {value: 55, raw: 55 mpg, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      epa_size_class:
+        - {value: Midsize Cars, raw: Midsize Cars, source: epa-fueleconomy, ref: '50501', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50501', added_by: importer}
