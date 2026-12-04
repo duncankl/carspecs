@@ -1,0 +1,800 @@
+make: Acura
+model: Integra
+region: US
+generation: {number: 3, code: DC, years: [1994, 2001]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-10677
+    year: 1994
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10677', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10677', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10677', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '10677', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10677', added_by: importer}
+  - id: epa-10676
+    year: 1994
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC-VTEC  (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '10676', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10676', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC-VTEC  (FFS)), source: epa-fueleconomy, ref: '10676', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '10676', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10676', added_by: importer}
+  - id: epa-10678
+    year: 1994
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '10678', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '10678', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '10678', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '10678', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '10678', added_by: importer}
+  - id: epa-11640
+    year: 1995
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11640', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11640', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11640', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11640', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3423', added_by: importer}
+  - id: epa-11639
+    year: 1995
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '11639', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11639', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11639', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11639', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3423', added_by: importer}
+  - id: epa-11641
+    year: 1995
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '11641', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '11641', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '11641', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '11641', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3423', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1995, source: nhtsa-ncap, ref: '3423', added_by: importer}
+  - id: epa-12558
+    year: 1996
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12558', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12558', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12558', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12558', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3620', added_by: importer}
+  - id: epa-12557
+    year: 1996
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC/VTEC  (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '12557', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12557', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC/VTEC  (FFS)), source: epa-fueleconomy, ref: '12557', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12557', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3620', added_by: importer}
+  - id: epa-12559
+    year: 1996
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '12559', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '12559', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '12559', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '12559', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3620', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3620', added_by: importer}
+  - id: epa-13307
+    year: 1997
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13307', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13307', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13307', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '13307', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13307', added_by: importer}
+  - id: epa-13306
+    year: 1997
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC/VTEC  (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '13306', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13306', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC/VTEC  (FFS)), source: epa-fueleconomy, ref: '13306', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '13306', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13306', added_by: importer}
+  - id: epa-13308
+    year: 1997
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; (FFS)
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '13308', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '13308', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '13308', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '13308', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '13308', added_by: importer}
+  - id: epa-14041
+    year: 1998
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra; DOHC; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14041', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14041', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC), source: epa-fueleconomy, ref: '14041', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14041', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14041', added_by: importer}
+  - id: epa-14042
+    year: 1998
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14042', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14042', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC), source: epa-fueleconomy, ref: '14042', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14042', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14042', added_by: importer}
+  - id: epa-14043
+    year: 1998
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC-VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '14043', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14043', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC-VTEC), source: epa-fueleconomy, ref: '14043', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14043', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14043', added_by: importer}
+  - id: epa-14837
+    year: 1999
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14837', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14837', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14837', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14837', added_by: importer}
+  - id: epa-14838
+    year: 1999
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '14838', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14838', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '14838', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14838', added_by: importer}
+  - id: epa-14839
+    year: 1999
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC-VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '14839', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '14839', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC-VTEC), source: epa-fueleconomy, ref: '14839', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '14839', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '14839', added_by: importer}
+  - id: epa-15640
+    year: 2000
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15640', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15640', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '15640', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15640', added_by: importer}
+  - id: epa-15641
+    year: 2000
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15641', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15641', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '15641', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15641', added_by: importer}
+  - id: epa-15642
+    year: 2000
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC-VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '15642', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15642', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC-VTEC), source: epa-fueleconomy, ref: '15642', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '15642', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '15642', added_by: importer}
+  - id: epa-16488
+    year: 2001
+    label: 1.8L 4-cyl · Automatic 4-spd · FWD
+    epa_notes: Integra
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16488', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16488', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      mpg_combined:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16488', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16488', added_by: importer}
+  - id: epa-16489
+    year: 2001
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16489', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16489', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '16489', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16489', added_by: importer}
+  - id: epa-16490
+    year: 2001
+    label: 1.8L 4-cyl · Manual 5-spd · FWD
+    epa_notes: Integra; DOHC-VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '16490', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      displacement:
+        - {value: 1.8, raw: 1.8 L, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16490', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (DOHC-VTEC), source: epa-fueleconomy, ref: '16490', added_by: importer}
+      transmission_type:
+        - {value: Manual, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      gears:
+        - {value: 5, raw: Manual 5-spd, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '16490', added_by: importer}
+      epa_size_class:
+        - {value: Subcompact Cars, raw: Subcompact Cars, source: epa-fueleconomy, ref: '16490', added_by: importer}
