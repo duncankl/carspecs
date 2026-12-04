@@ -1,0 +1,242 @@
+make: Honda
+model: Odyssey
+region: US
+generation: {number: 2, code: RL1, years: [1999, 2004]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-15427
+    year: 1999
+    label: 3.5L 6-cyl · Automatic 4-spd · FWD
+    epa_notes: Odyssey; VTEC; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '15427', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '15427', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTEC), source: epa-fueleconomy, ref: '15427', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      epa_size_class:
+        - {value: Minivan - 2WD, raw: Minivan - 2WD, source: epa-fueleconomy, ref: '15427', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '3955', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '3955', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3955', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 1999, source: nhtsa-ncap, ref: '3955', added_by: importer}
+  - id: epa-16227
+    year: 2000
+    label: 3.5L 6-cyl · Automatic 4-spd · FWD
+    epa_notes: Odyssey; SOHC-VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '16227', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '16227', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SOHC-VTEC), source: epa-fueleconomy, ref: '16227', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      epa_size_class:
+        - {value: Minivan - 2WD, raw: Minivan - 2WD, source: epa-fueleconomy, ref: '16227', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4044', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4044', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4044', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2000, source: nhtsa-ncap, ref: '4044', added_by: importer}
+  - id: epa-17096
+    year: 2001
+    label: 3.5L 6-cyl · Automatic 4-spd · FWD
+    epa_notes: Odyssey; SOHC-VTEC
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '17096', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '17096', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SOHC-VTEC), source: epa-fueleconomy, ref: '17096', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      epa_size_class:
+        - {value: Minivan - 2WD, raw: Minivan - 2WD, source: epa-fueleconomy, ref: '17096', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4258', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4258', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4258', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2001, source: nhtsa-ncap, ref: '4258', added_by: importer}
+  - id: epa-18028
+    year: 2002
+    label: 3.5L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Odyssey
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '18028', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '18028', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      epa_size_class:
+        - {value: Minivan - 2WD, raw: Minivan - 2WD, source: epa-fueleconomy, ref: '18028', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4598', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4598', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4598', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2002, source: nhtsa-ncap, ref: '4598', added_by: importer}
+  - id: epa-19006
+    year: 2003
+    label: 3.5L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Odyssey; VTEC; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '19006', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '19006', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (VTEC), source: epa-fueleconomy, ref: '19006', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      epa_size_class:
+        - {value: Minivan - 2WD, raw: Minivan - 2WD, source: epa-fueleconomy, ref: '19006', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '4936', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '4936', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4936', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4936', added_by: importer}
+  - id: epa-20131
+    year: 2004
+    label: 3.5L 6-cyl · Automatic 5-spd · FWD
+    epa_notes: Odyssey; CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '20131', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '20131', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      gears:
+        - {value: 5, raw: Automatic 5-spd, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      epa_size_class:
+        - {value: Minivan - 2WD, raw: Minivan - 2WD, source: epa-fueleconomy, ref: '20131', added_by: importer}
+      esc:
+        - {value: Not available, raw: NHTSAElectronicStabilityControl=No, source: nhtsa-ncap, ref: '1154', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '1154', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '1154', added_by: importer}
+      ncap_method:
+        - {value: 1979–2010, raw: model year 2004, source: nhtsa-ncap, ref: '1154', added_by: importer}
