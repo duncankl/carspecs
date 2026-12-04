@@ -1,0 +1,70 @@
+make: Jeep
+model: Wagoneer
+region: US
+generation: {number: 1, code: SJ, years: [1984, 1991]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-6319
+    year: 1989
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wagoneer Limited 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '6319', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '6319', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '6319', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      mpg_city:
+        - {value: 14, raw: 14 mpg, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '6319', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '6319', added_by: importer}
+  - id: epa-7382
+    year: 1990
+    label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
+    epa_notes: Wagoneer 4WD; (FFS); CLKUP
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '7382', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      displacement:
+        - {value: 4, raw: 4.0 L, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '7382', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      drive:
+        - {value: 4WD/AWD (type unspecified), raw: 4-Wheel or All-Wheel Drive ((FFS)), source: epa-fueleconomy, ref: '7382', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      gears:
+        - {value: 4, raw: Automatic 4-spd, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      mpg_highway:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      mpg_combined:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '7382', added_by: importer}
+      epa_size_class:
+        - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '7382', added_by: importer}
