@@ -1,0 +1,685 @@
+make: Lexus
+model: RX
+region: US
+generation: {number: 5, code: ALA10, years: [2023, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-46391
+    year: 2023
+    label: 2.4L 4-cyl turbocharged hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 500h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '46391', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46391', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '46391', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '46391', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46391', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46391', added_by: importer}
+  - id: epa-46233
+    year: 2023
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: RX 350 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46233', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46233', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '46233', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '46233', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '46233', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46233', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46233', added_by: importer}
+  - id: epa-46230
+    year: 2023
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: RX 350; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46230', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46230', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '46230', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '46230', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '46230', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46230', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46230', added_by: importer}
+  - id: epa-46392
+    year: 2023
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '46392', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46392', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '46392', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '46392', added_by: importer}
+      mpg_city:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46392', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46392', added_by: importer}
+  - id: epa-47151
+    year: 2024
+    label: 2.4L 4-cyl turbocharged hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 500h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '47151', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47151', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '47151', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '47151', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47151', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47151', added_by: importer}
+  - id: epa-47150
+    year: 2024
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: RX 350 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '47150', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47150', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '47150', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '47150', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '47150', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47150', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47150', added_by: importer}
+  - id: epa-47137
+    year: 2024
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: RX 350; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '47137', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '47137', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '47137', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '47137', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '47137', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47137', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47137', added_by: importer}
+  - id: epa-47149
+    year: 2024
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '47149', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47149', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '47149', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '47149', added_by: importer}
+      mpg_city:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47149', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47149', added_by: importer}
+  - id: epa-48922
+    year: 2025
+    label: 2.4L 4-cyl turbocharged hybrid · Automatic (S6) · AWD
+    epa_notes: RX 500h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '48922', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48922', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '48922', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '48922', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '48922', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48922', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48922', added_by: importer}
+  - id: epa-48921
+    year: 2025
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: RX 350 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '48921', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48921', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48921', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '48921', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '48921', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48921', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48921', added_by: importer}
+  - id: epa-48906
+    year: 2025
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: RX 350; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '48906', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48906', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48906', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '48906', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '48906', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48906', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48906', added_by: importer}
+  - id: epa-48920
+    year: 2025
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '48920', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48920', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '48920', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '48920', added_by: importer}
+      mpg_city:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48920', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48920', added_by: importer}
+  - id: epa-49159
+    year: 2025
+    label: 2.5L 4-cyl plug-in hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 450h Plus AWD; SIDI & PFI; PHEV
+    specs:
+      powertrain_type:
+        - {value: Plug-in hybrid, raw: 'atvType=Plug-in Hybrid, fuelType=Premium and Electricity', source: epa-fueleconomy, ref: '49159', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49159', added_by: importer}
+      fuel_type:
+        - {value: Gasoline + electricity, raw: Premium and Electricity, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium and Electricity, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; PHEV), source: epa-fueleconomy, ref: '49159', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '49159', added_by: importer}
+      mpg_city:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      mpg_highway:
+        - {value: 33, raw: 33 mpg, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      mpg_combined:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49159', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49159', added_by: importer}
+  - id: epa-49859
+    year: 2026
+    label: 2.4L 4-cyl turbocharged hybrid · Automatic (S6) · AWD
+    epa_notes: RX 500h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '49859', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49859', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '49859', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '49859', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '49859', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49859', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49859', added_by: importer}
+  - id: epa-49858
+    year: 2026
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: RX 350 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '49858', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49858', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '49858', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '49858', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '49858', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49858', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49858', added_by: importer}
+  - id: epa-49843
+    year: 2026
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: RX 350; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '49843', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49843', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '49843', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '49843', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '49843', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49843', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49843', added_by: importer}
+  - id: epa-49857
+    year: 2026
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '49857', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49857', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '49857', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '49857', added_by: importer}
+      mpg_city:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49857', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49857', added_by: importer}
+  - id: epa-51176
+    year: 2027
+    label: 2.4L 4-cyl turbocharged hybrid · Automatic (S6) · AWD
+    epa_notes: RX 500h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '51176', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '51176', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '51176', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S6), source: epa-fueleconomy, ref: '51176', added_by: importer}
+      gears:
+        - {value: 6, raw: Automatic (S6), source: epa-fueleconomy, ref: '51176', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '51176', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51176', added_by: importer}
+  - id: epa-50969
+    year: 2027
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: RX 350 AWD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '50969', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50969', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50969', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '50969', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '50969', added_by: importer}
+      mpg_city:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      mpg_combined:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '50969', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50969', added_by: importer}
+  - id: epa-50959
+    year: 2027
+    label: 2.4L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: RX 350; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '50959', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      displacement:
+        - {value: 2.4, raw: 2.4 L, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50959', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50959', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '50959', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '50959', added_by: importer}
+      mpg_city:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      mpg_combined:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '50959', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50959', added_by: importer}
+  - id: epa-51175
+    year: 2027
+    label: 2.5L 4-cyl hybrid · Automatic (AV-S6) · AWD
+    epa_notes: RX 350h AWD; SIDI & PFI; Hybrid
+    specs:
+      powertrain_type:
+        - {value: Hybrid, raw: 'atvType=Hybrid, fuelType=Premium', source: epa-fueleconomy, ref: '51175', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      displacement:
+        - {value: 2.5, raw: 2.5 L, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '51175', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI & PFI; Hybrid), source: epa-fueleconomy, ref: '51175', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S6), source: epa-fueleconomy, ref: '51175', added_by: importer}
+      mpg_city:
+        - {value: 37, raw: 37 mpg, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      mpg_combined:
+        - {value: 36, raw: 36 mpg, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '51175', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '51175', added_by: importer}
