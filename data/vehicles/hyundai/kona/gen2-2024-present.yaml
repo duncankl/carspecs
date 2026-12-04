@@ -1,0 +1,841 @@
+make: Hyundai
+model: Kona
+region: US
+generation: {number: 2, code: SX2, years: [2024, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-46718
+    year: 2024
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: Kona AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46718', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46718', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46718', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '46718', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '46718', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46718', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46718', added_by: importer}
+  - id: epa-46696
+    year: 2024
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: Kona FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46696', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46696', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46696', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '46696', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '46696', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46696', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46696', added_by: importer}
+  - id: epa-46883
+    year: 2024
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46883', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46883', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '46883', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46883', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46883', added_by: importer}
+  - id: epa-46884
+    year: 2024
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD; Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46884', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46884', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (Stop-Start), source: epa-fueleconomy, ref: '46884', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '46884', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46884', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46884', added_by: importer}
+  - id: epa-46863
+    year: 2024
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46863', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46863', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '46863', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46863', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '46863', added_by: importer}
+  - id: epa-46865
+    year: 2024
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD; Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '46865', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46865', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (Stop-Start), source: epa-fueleconomy, ref: '46865', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '46865', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46865', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46865', added_by: importer}
+  - id: epa-47449
+    year: 2024
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Kona Electric Long Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '47449', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '47449', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '47449', added_by: importer}
+      mpg_city:
+        - {value: 129, raw: 129 MPGe, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      mpg_highway:
+        - {value: 103, raw: 103 MPGe, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      range:
+        - {value: 420.038784, raw: 261 mi, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47449', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '47449', added_by: importer}
+  - id: epa-47831
+    year: 2024
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Kona Electric Standard Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '47831', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '47831', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '47831', added_by: importer}
+      mpg_city:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      mpg_highway:
+        - {value: 105, raw: 105 MPGe, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      mpg_combined:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      range:
+        - {value: 321.8688, raw: 200 mi, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47831', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '47831', added_by: importer}
+  - id: epa-48093
+    year: 2025
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: Kona AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48093', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48093', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '48093', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '48093', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '48093', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48093', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48093', added_by: importer}
+  - id: epa-48064
+    year: 2025
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: Kona FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48064', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48064', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '48064', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '48064', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '48064', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48064', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48064', added_by: importer}
+  - id: epa-47959
+    year: 2025
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47959', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47959', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '47959', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47959', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '47959', added_by: importer}
+  - id: epa-47960
+    year: 2025
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD; with Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47960', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47960', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (with Stop-Start), source: epa-fueleconomy, ref: '47960', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '47960', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '47960', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47960', added_by: importer}
+  - id: epa-47952
+    year: 2025
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47952', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47952', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '47952', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47952', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '47952', added_by: importer}
+  - id: epa-47953
+    year: 2025
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD; with Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '47953', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '47953', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (with Stop-Start), source: epa-fueleconomy, ref: '47953', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '47953', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '47953', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '47953', added_by: importer}
+  - id: epa-48357
+    year: 2025
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Kona Electric (17 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '48357', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '48357', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '48357', added_by: importer}
+      mpg_city:
+        - {value: 129, raw: 129 MPGe, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      mpg_highway:
+        - {value: 103, raw: 103 MPGe, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      mpg_combined:
+        - {value: 116, raw: 116 MPGe, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      range:
+        - {value: 420.038784, raw: 261 mi, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48357', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48357', added_by: importer}
+  - id: epa-48358
+    year: 2025
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Kona Electric (19 inch Wheels)
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '48358', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '48358', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '48358', added_by: importer}
+      mpg_city:
+        - {value: 113, raw: 113 MPGe, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      mpg_highway:
+        - {value: 93, raw: 93 MPGe, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      mpg_combined:
+        - {value: 103, raw: 103 MPGe, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      range:
+        - {value: 370.14912000000004, raw: 230 mi, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48358', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48358', added_by: importer}
+  - id: epa-48359
+    year: 2025
+    label: Electric · Automatic (A1) · FWD
+    epa_notes: Kona Electric Standard Range
+    specs:
+      powertrain_type:
+        - {value: Electric, raw: 'atvType=EV, fuelType=Electricity', source: epa-fueleconomy, ref: '48359', added_by: importer}
+      fuel_type:
+        - {value: Electricity, raw: Electricity, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      transmission_type:
+        - {value: Single-speed, raw: Automatic (A1), source: epa-fueleconomy, ref: '48359', added_by: importer}
+      gears:
+        - {value: 1, raw: Automatic (A1), source: epa-fueleconomy, ref: '48359', added_by: importer}
+      mpg_city:
+        - {value: 131, raw: 131 MPGe, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      mpg_highway:
+        - {value: 105, raw: 105 MPGe, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      mpg_combined:
+        - {value: 118, raw: 118 MPGe, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      range:
+        - {value: 321.8688, raw: 200 mi, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48359', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48359', added_by: importer}
+  - id: epa-49491
+    year: 2026
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: Kona AWD SX2 1.6T 8AT AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49491', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49491', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '49491', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '49491', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '49491', added_by: importer}
+      mpg_city:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      mpg_highway:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49491', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49491', added_by: importer}
+  - id: epa-49448
+    year: 2026
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: Kona FWD SX2 1.6T 8AT FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49448', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49448', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '49448', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '49448', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '49448', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      mpg_highway:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49448', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49448', added_by: importer}
+  - id: epa-49492
+    year: 2026
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49492', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49492', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '49492', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49492', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49492', added_by: importer}
+  - id: epa-49501
+    year: 2026
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD w/Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49501', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49501', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '49501', added_by: importer}
+      mpg_city:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49501', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49501', added_by: importer}
+  - id: epa-49449
+    year: 2026
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49449', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49449', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '49449', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49449', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '49449', added_by: importer}
+  - id: epa-49454
+    year: 2026
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD w/Stop-Start
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '49454', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49454', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '49454', added_by: importer}
+      mpg_city:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      mpg_highway:
+        - {value: 34, raw: 34 mpg, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49454', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49454', added_by: importer}
+  - id: epa-50414
+    year: 2027
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · AWD
+    epa_notes: Kona AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50414', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50414', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '50414', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '50414', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '50414', added_by: importer}
+      mpg_city:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      mpg_combined:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '50414', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50414', added_by: importer}
+  - id: epa-50406
+    year: 2027
+    label: 1.6L 4-cyl turbocharged · Automatic (S8) · FWD
+    epa_notes: Kona FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50406', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      displacement:
+        - {value: 1.6, raw: 1.6 L, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50406', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '50406', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S8), source: epa-fueleconomy, ref: '50406', added_by: importer}
+      gears:
+        - {value: 8, raw: Automatic (S8), source: epa-fueleconomy, ref: '50406', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      mpg_highway:
+        - {value: 32, raw: 32 mpg, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      mpg_combined:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '50406', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50406', added_by: importer}
+  - id: epa-50415
+    year: 2027
+    label: 2.0L 4-cyl · Automatic (AV-S1) · AWD
+    epa_notes: Kona AWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50415', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50415', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '50415', added_by: importer}
+      mpg_city:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      mpg_highway:
+        - {value: 29, raw: 29 mpg, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      mpg_combined:
+        - {value: 27, raw: 27 mpg, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '50415', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50415', added_by: importer}
+  - id: epa-50407
+    year: 2027
+    label: 2.0L 4-cyl · Automatic (AV-S1) · FWD
+    epa_notes: Kona FWD
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50407', added_by: importer}
+      cylinders:
+        - {value: 4, raw: cylinders=4, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      displacement:
+        - {value: 2, raw: 2.0 L, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '50407', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      transmission_type:
+        - {value: CVT, raw: Automatic (AV-S1), source: epa-fueleconomy, ref: '50407', added_by: importer}
+      mpg_city:
+        - {value: 28, raw: 28 mpg, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      mpg_highway:
+        - {value: 35, raw: 35 mpg, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      mpg_combined:
+        - {value: 31, raw: 31 mpg, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '50407', added_by: importer}
+      start_stop:
+        - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '50407', added_by: importer}
