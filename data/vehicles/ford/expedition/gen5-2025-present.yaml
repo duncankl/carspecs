@@ -1,0 +1,302 @@
+make: Ford
+model: Expedition
+region: US
+generation: {number: 5, years: [2025, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-48956
+    year: 2025
+    label: 3.5L 6-cyl turbocharged · Automatic (S10) · 4WD (part-time)
+    epa_notes: Expedition 4WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48956', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48956', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48956', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48956', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48956', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48956', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20306', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20306', added_by: importer}
+  - id: epa-48943
+    year: 2025
+    label: 3.5L 6-cyl turbocharged · Automatic (S10) · RWD
+    epa_notes: Expedition 2WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '48943', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48943', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '48943', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48943', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48943', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48943', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20305', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20305', added_by: importer}
+  - id: epa-50151
+    year: 2026
+    label: 3.5L 6-cyl turbocharged · Automatic (S10) · 4WD (part-time)
+    epa_notes: Expedition 4WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50151', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50151', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50151', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '50151', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '50151', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50151', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21401', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21401', added_by: importer}
+  - id: epa-50139
+    year: 2026
+    label: 3.5L 6-cyl turbocharged · Automatic (S10) · RWD
+    epa_notes: Expedition 2WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50139', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50139', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50139', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '50139', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '50139', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      mpg_highway:
+        - {value: 24, raw: 24 mpg, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50139', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '21400', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '21400', added_by: importer}
+  - id: epa-50429
+    year: 2027
+    label: 3.5L 6-cyl turbocharged · Automatic (S10) · 4WD (part-time)
+    epa_notes: Expedition 4WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50429', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50429', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      drive:
+        - {value: 4WD (part-time), raw: Part-time 4-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50429', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '50429', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '50429', added_by: importer}
+      mpg_city:
+        - {value: 15, raw: 15 mpg, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      mpg_highway:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50429', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '23138', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2027, source: nhtsa-ncap, ref: '23138', added_by: importer}
+  - id: epa-50417
+    year: 2027
+    label: 3.5L 6-cyl turbocharged · Automatic (S10) · RWD
+    epa_notes: Expedition 2WD; SIDI & PFI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Regular', source: epa-fueleconomy, ref: '50417', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '50417', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Regular, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      fuel_grade:
+        - {value: Regular, raw: Regular, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      drive:
+        - {value: RWD, raw: Rear-Wheel Drive (SIDI & PFI), source: epa-fueleconomy, ref: '50417', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '50417', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '50417', added_by: importer}
+      mpg_city:
+        - {value: 16, raw: 16 mpg, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      mpg_highway:
+        - {value: 23, raw: 23 mpg, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      mpg_combined:
+        - {value: 18, raw: 18 mpg, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 2WD, raw: Standard Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '50417', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      nhtsa_frontal:
+        - {value: 5, raw: OverallFrontCrashRating=5, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      nhtsa_rollover:
+        - {value: 3, raw: RolloverRating=3, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      forward_collision_warning:
+        - {value: Not available, raw: NHTSAForwardCollisionWarning=No, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      lane_departure_warning:
+        - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '23139', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2027, source: nhtsa-ncap, ref: '23139', added_by: importer}
