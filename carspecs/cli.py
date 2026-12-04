@@ -3,6 +3,7 @@
   carspecs add Toyota 4Runner          import every EPA/NHTSA record (no AI)
   carspecs set ROW SPEC VALUE ...      add one claim by hand
   carspecs source ID --title ... ...   add or update a source
+  carspecs fetch URL [--grep RE]      page text as the quote check sees it
   carspecs fill next|done|status      nightly AI research bookkeeping
   carspecs gaps [MAKE [MODEL]]         coverage per spec (what's missing)
   carspecs validate                    check all data files
@@ -205,6 +206,23 @@ def cmd_check_quotes(a):
     sys.exit(run(None if a.all else a.base, a.summary, a.include_importer))
 
 
+def cmd_fetch(a):
+    """Print a page's text the same way the quote check sees it, so quotes copied from it will match."""
+    import re
+    from .quotes import fetch_text
+    text = re.sub(r"[ \t\r\f\v]+", " ", fetch_text(a.url))
+    text = re.sub(r"\s*\n\s*", "\n", text).strip()
+    if a.grep:
+        pat = re.compile(a.grep, re.I)
+        lines = text.splitlines()
+        keep = sorted({j for i, l in enumerate(lines) if pat.search(l)
+                       for j in range(max(0, i - a.context), min(len(lines), i + a.context + 1))})
+        text = "\n".join(lines[j] for j in keep)
+    print(text[: a.max_chars])
+    if len(text) > a.max_chars:
+        print(f"\n[... {len(text) - a.max_chars} more characters; narrow with --grep]")
+
+
 def cmd_request(a):
     from pathlib import Path
     from .request import run
@@ -305,6 +323,13 @@ def main(argv=None):
     s.add_argument("--include-importer", action="store_true", help="also check importer claims (normally skipped)")
     s.add_argument("--summary", metavar="FILE", help="append the markdown report to FILE (e.g. $GITHUB_STEP_SUMMARY)")
     s.set_defaults(fn=cmd_check_quotes)
+
+    s = sub.add_parser("fetch", help="print a web page or PDF as plain text (what the quote check sees)")
+    s.add_argument("url")
+    s.add_argument("--grep", help="only lines matching this regex (case-insensitive), with context")
+    s.add_argument("--context", type=int, default=1, help="lines of context around --grep matches")
+    s.add_argument("--max-chars", type=int, default=20000, dest="max_chars")
+    s.set_defaults(fn=cmd_fetch)
 
     s = sub.add_parser("request", help="handle a vehicle request (from a GitHub issue event, or by hand)")
     s.add_argument("--event", metavar="FILE", help="GitHub event JSON for an issue using the request form")

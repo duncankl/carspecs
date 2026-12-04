@@ -9,13 +9,20 @@ value, quote `raw` text verbatim from the page you cite, and mark every claim `a
 
 ## 0. Setup
 
-1. If there is no checkout of `duncankl/carspecs`, attach it with `add_repo` (push access) and clone it.
-2. `git checkout main && git pull`, then `pip install -e '.[dev]'` (quietly).
+1. The repo is already checked out in this session. `git checkout main && git pull`, then
+   `pip install -q -e '.[dev]'`.
+2. **GitHub:** `gh pr ...` commands don't work here (GraphQL is blocked). Use the REST API through
+   `gh api` for everything, as shown below. Deleting branches is also blocked; leave merged branches.
+3. **Fetching pages:** use `carspecs fetch <url> --grep '<regex>'`, not the built-in web fetch (that one
+   refuses some sites, Car and Driver included). It prints the page or PDF as plain text, exactly as the
+   quote check sees it, so phrases you copy from its output will pass the check. Use `--grep` (e.g.
+   `--grep 'wheelbase|curb weight|lb-ft'`) to keep output small. Web search is fine for finding URLs.
 
 ## 1. Usage gate (run before starting, and again before every new generation)
 
 Call `get_session` with no id to get this session's id, then `list_events` on it with
-`kinds: ["rate_limit_event"]` and `limit: 100`. Use the newest event's `rate_limit_info.unifiedWindows`:
+`kinds: ["rate_limit_event"]` and `limit: 100`. Use the newest event's `rate_limit_info.unifiedWindows`
+(if the page has none but `has_more` is true, page back with `before_id` up to 3 times):
 
 - `seven_day.utilization` >= 0.60: stop. Do no more work tonight.
 - `five_hour.utilization` >= 0.80: stop. Do no more work tonight.
@@ -29,15 +36,18 @@ When you stop for usage, still do step 4 (publish what's done).
 
 ## 2. Leftovers from a previous night
 
-Look for an open pull request from a branch starting with `ai-fill/` (`gh pr list --state open`).
+Look for an open pull request from a branch starting with `ai-fill/`:
+`gh api 'repos/duncankl/carspecs/pulls?state=open' --jq '.[] | select(.head.ref|startswith("ai-fill/")) | {number, sha: .head.sha}'`.
+Its checks: `gh api repos/duncankl/carspecs/commits/<sha>/check-runs --jq '.check_runs[] | {name, status, conclusion}'`.
 
-- If its checks passed, merge it (`gh pr merge --squash --delete-branch`) and `git pull`.
+- If its checks passed, merge it (`gh api -X PUT repos/duncankl/carspecs/pulls/<number>/merge -f merge_method=squash`)
+  and `git pull`.
 - If its checks failed or are still pending, stop: the owner needs to look at it. Don't start new work.
 
 Then create tonight's branch: `ai-fill/<YYYY-MM-DD>`.
 
-**Network check.** Fetch `https://www.caranddriver.com/` once. If the fetch is refused by the
-environment's network policy (not a normal site error), stop right away without running `carspecs fill
+**Network check.** Run `carspecs fetch https://www.caranddriver.com/ --max-chars 200` once. If it's
+refused by the environment's network policy (a proxy 403 / tunnel error, not a normal site error), stop right away without running `carspecs fill
 done` for anything: a blocked night would wrongly mark generations as "nothing found". End with a summary
 saying the environment's network needs to allow general web access.
 
@@ -64,7 +74,8 @@ Repeat until the usage gate says stop:
 The goal is the easy, well-documented values. Missing is fine. A value that took ten searches to find is
 not worth it.
 
-- At most **4 web searches** and **8 page fetches** per generation, in total.
+- At most **4 web searches** and **8 page fetches** (`carspecs fetch` calls) per generation, in total.
+  Re-running `carspecs fetch` on the same URL with a different `--grep` doesn't count again.
 - Order of sources:
   1. The manufacturer's press-release spec sheet for one model year of the generation (the launch year is
      usually best). This often covers most of the core specs at once.
@@ -90,12 +101,14 @@ for a value; most nights should add no trims.
 1. Run `carspecs check-quotes --base origin/main`. Pages this container can't reach show as warnings;
    that's fine, CI checks them again. Remove any claim reported as `not_found` or `no_raw` (just those
    claims), re-run `carspecs validate`, commit and push.
-2. Open a pull request from tonight's branch to `main` (if there are commits). Title:
+2. Open a pull request from tonight's branch to `main` (if there are commits):
+   `gh api repos/duncankl/carspecs/pulls -f title='...' -f head='ai-fill/<date>' -f base=main -f body="$(cat body.md)"`. Title:
    `AI fill <YYYY-MM-DD>: <N> generations`. In the description list, per generation: what was filled, the
    sources and their tiers, what wasn't found, and any conflict with an existing value. End with the output
    of `carspecs fill status`, and why tonight's run stopped (usage limit, finished, or diminishing returns).
-3. Wait for the checks: `gh pr checks <number> --watch`.
-   - If they pass, merge: `gh pr merge <number> --squash --delete-branch`.
+3. Wait for the checks on the branch's head commit with the check-runs call from step 2, in one shell loop
+   (`until` all are `completed`, sleeping 30 s between polls, up to 20 minutes).
+   - If they all pass, merge with the merge call from step 2.
    - If the quote check fails, remove the failing claims it lists, commit, push and wait once more. If it
      still fails, leave the pull request open with a comment saying what's wrong.
 4. End with a short summary: generations done, specs filled, why it stopped.
