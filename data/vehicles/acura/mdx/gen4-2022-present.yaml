@@ -1,0 +1,687 @@
+make: Acura
+model: MDX
+region: US
+generation: {number: 4, code: YD4, years: [2022, null]}
+specs: {}
+year_specs: {}
+trims: []
+variants:
+  - id: epa-45040
+    year: 2022
+    label: 3.0L 6-cyl turbocharged · Automatic (S10) · AWD
+    epa_notes: MDX AWD Type-S; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45040', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '45040', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45040', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '45040', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '45040', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45040', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '15925', added_by: importer}
+  - id: epa-43707
+    year: 2022
+    label: 3.5L 6-cyl · Automatic (S10) · AWD
+    epa_notes: MDX AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43707', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43707', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43707', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '43707', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '43707', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43707', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15925', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '15925', added_by: importer}
+  - id: epa-43703
+    year: 2022
+    label: 3.5L 6-cyl · Automatic (S10) · FWD
+    epa_notes: MDX FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '43703', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '43703', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '43703', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '43703', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '43703', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '43703', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '15924', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2022, source: nhtsa-ncap, ref: '15924', added_by: importer}
+  - id: epa-45456
+    year: 2023
+    label: 3.0L 6-cyl turbocharged · Automatic (S10) · AWD
+    epa_notes: MDX AWD Type-S; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45456', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '45456', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45456', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '45456', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '45456', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45456', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17042', added_by: importer}
+  - id: epa-45446
+    year: 2023
+    label: 3.5L 6-cyl · Automatic (S10) · AWD
+    epa_notes: MDX AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45446', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45446', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45446', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '45446', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '45446', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45446', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17042', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17042', added_by: importer}
+  - id: epa-45444
+    year: 2023
+    label: 3.5L 6-cyl · Automatic (S10) · FWD
+    epa_notes: MDX FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '45444', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '45444', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '45444', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '45444', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '45444', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '45444', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '17041', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2023, source: nhtsa-ncap, ref: '17041', added_by: importer}
+  - id: epa-46605
+    year: 2024
+    label: 3.0L 6-cyl turbocharged · Automatic (S10) · AWD
+    epa_notes: MDX AWD Type-S; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46605', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '46605', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46605', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '46605', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '46605', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46605', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '18964', added_by: importer}
+  - id: epa-46595
+    year: 2024
+    label: 3.5L 6-cyl · Automatic (S10) · AWD
+    epa_notes: MDX AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46595', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46595', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46595', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '46595', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '46595', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46595', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '18964', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '18964', added_by: importer}
+  - id: epa-46589
+    year: 2024
+    label: 3.5L 6-cyl · Automatic (S10) · FWD
+    epa_notes: MDX FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '46589', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '46589', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '46589', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '46589', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '46589', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '46589', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      forward_collision_warning:
+        - {value: Standard, raw: NHTSAForwardCollisionWarning=Standard, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      lane_departure_warning:
+        - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '18963', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2024, source: nhtsa-ncap, ref: '18963', added_by: importer}
+  - id: epa-48113
+    year: 2025
+    label: 3.0L 6-cyl turbocharged · Automatic (S10) · AWD
+    epa_notes: MDX AWD Type-S; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '48113', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '48113', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '48113', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48113', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48113', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48113', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '20069', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20069', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20069', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20069', added_by: importer}
+  - id: epa-48070
+    year: 2025
+    label: 3.5L 6-cyl · Automatic (S10) · AWD
+    epa_notes: MDX AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '48070', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48070', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '48070', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48070', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48070', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48070', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '20069', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20069', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20069', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20069', added_by: importer}
+  - id: epa-48055
+    year: 2025
+    label: 3.5L 6-cyl · Automatic (S10) · FWD
+    epa_notes: MDX FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '48055', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '48055', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '48055', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '48055', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '48055', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48055', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20068', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '20068', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20068', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20068', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20068', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20068', added_by: importer}
+  - id: epa-49560
+    year: 2026
+    label: 3.0L 6-cyl turbocharged · Automatic (S10) · AWD
+    epa_notes: MDX AWD Type-S; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '49560', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      displacement:
+        - {value: 3, raw: 3.0 L, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      aspiration:
+        - {value: Turbocharged, raw: 'tCharger=T, sCharger=-', source: epa-fueleconomy, ref: '49560', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '49560', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '49560', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '49560', added_by: importer}
+      mpg_city:
+        - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      mpg_highway:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      mpg_combined:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      epa_size_class:
+        - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49560', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '20892', added_by: importer}
+  - id: epa-49471
+    year: 2026
+    label: 3.5L 6-cyl · Automatic (S10) · AWD
+    epa_notes: MDX AWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '49471', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49471', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      drive:
+        - {value: AWD, raw: All-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '49471', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '49471', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '49471', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      mpg_highway:
+        - {value: 25, raw: 25 mpg, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      mpg_combined:
+        - {value: 21, raw: 21 mpg, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 4WD, raw: Small Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49471', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20892', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '20892', added_by: importer}
+  - id: epa-49439
+    year: 2026
+    label: 3.5L 6-cyl · Automatic (S10) · FWD
+    epa_notes: MDX FWD; SIDI
+    specs:
+      powertrain_type:
+        - {value: Gasoline/diesel, raw: 'atvType=(none), fuelType=Premium', source: epa-fueleconomy, ref: '49439', added_by: importer}
+      cylinders:
+        - {value: 6, raw: cylinders=6, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      displacement:
+        - {value: 3.5, raw: 3.5 L, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      aspiration:
+        - {value: Naturally aspirated, raw: 'tCharger=-, sCharger=-', source: epa-fueleconomy, ref: '49439', added_by: importer}
+      fuel_type:
+        - {value: Gasoline, raw: Premium, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      fuel_grade:
+        - {value: Premium, raw: Premium, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      drive:
+        - {value: FWD, raw: Front-Wheel Drive (SIDI), source: epa-fueleconomy, ref: '49439', added_by: importer}
+      transmission_type:
+        - {value: Automatic, raw: Automatic (S10), source: epa-fueleconomy, ref: '49439', added_by: importer}
+      gears:
+        - {value: 10, raw: Automatic (S10), source: epa-fueleconomy, ref: '49439', added_by: importer}
+      mpg_city:
+        - {value: 19, raw: 19 mpg, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      mpg_highway:
+        - {value: 26, raw: 26 mpg, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      mpg_combined:
+        - {value: 22, raw: 22 mpg, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      epa_size_class:
+        - {value: Small Sport Utility Vehicle 2WD, raw: Small Sport Utility Vehicle 2WD, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      start_stop:
+        - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49439', added_by: importer}
+      nhtsa_overall:
+        - {value: 5, raw: OverallRating=5, source: nhtsa-ncap, ref: '20891', added_by: importer}
+      nhtsa_frontal:
+        - {value: 4, raw: OverallFrontCrashRating=4, source: nhtsa-ncap, ref: '20891', added_by: importer}
+      nhtsa_side:
+        - {value: 5, raw: OverallSideCrashRating=5, source: nhtsa-ncap, ref: '20891', added_by: importer}
+      nhtsa_rollover:
+        - {value: 4, raw: RolloverRating=4, source: nhtsa-ncap, ref: '20891', added_by: importer}
+      esc:
+        - {value: Standard, raw: NHTSAElectronicStabilityControl=Standard, source: nhtsa-ncap, ref: '20891', added_by: importer}
+      ncap_method:
+        - {value: 2011+, raw: model year 2026, source: nhtsa-ncap, ref: '20891', added_by: importer}
