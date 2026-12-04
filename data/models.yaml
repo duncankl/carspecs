@@ -96,12 +96,96 @@ Toyota:
   GR Supra:
     generations:
       - {number: 5, code: A90, years: [2020, null]}
+  Tundra:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: XK30/XK40, years: [2000, 2006]}
+      - {number: 2, code: XK50, years: [2007, 2021]}
+      - {number: 3, code: XK70, years: [2022, null]}
+  Prius:
+    epa_exclude: ^Prius c$
+    generations:
+      - {number: 1, code: NHW11, years: [2001, 2003]}
+      - {number: 2, code: XW20, years: [2004, 2009]}
+      - {number: 3, code: XW30, years: [2010, 2015]}
+      - {number: 4, code: XW50, years: [2016, 2022]}
+      - {number: 5, code: XW60, years: [2023, null]}
+  Sienna:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: XL10, years: [1998, 2003]}
+      - {number: 2, code: XL20, years: [2004, 2010]}
+      - {number: 3, code: XL30, years: [2011, 2020]}
+      - {number: 4, code: XL40, years: [2021, null]}
+  Avalon:
+    generations:
+      - {number: 1, code: XX10, years: [1995, 1999]}
+      - {number: 2, code: XX20, years: [2000, 2004]}
+      - {number: 3, code: XX30, years: [2005, 2012]}
+      - {number: 4, code: XX40, years: [2013, 2018]}
+      - {number: 5, code: XX50, years: [2019, 2022]}
+  MR2:
+    generations:
+      - {number: 1, code: W10, years: [1985, 1989]}
+      - {number: 2, code: W20, years: [1990, 1995]}
+      - {number: 3, code: W30, years: [2000, 2005]}
+  Celica:
+    generations:
+      - {number: 3, code: A60, years: [1984, 1985]}
+      - {number: 4, code: T160, years: [1986, 1989]}
+      - {number: 5, code: T180, years: [1990, 1993]}
+      - {number: 6, code: T200, years: [1994, 1999]}
+      - {number: 7, code: T230, years: [2000, 2005]}
+  Corolla Cross:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: XG10, years: [2022, null]}
+  Venza:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: AV10, years: [2009, 2016]}
+      - {number: 2, code: XU80, years: [2021, 2024]}
 Lexus:
   GX:
     generations:
       - {number: 1, code: J120, years: [2003, 2009]}
       - {number: 2, code: J150, years: [2010, 2023]}
       - {number: 3, code: J250, years: [2024, null]}
+  RX:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: XU10, years: [1999, 2003]}
+      - {number: 2, code: XU30, years: [2004, 2009]}
+      - {number: 3, code: AL10, years: [2010, 2015]}
+      - {number: 4, code: AL20, years: [2016, 2022]}
+      - {number: 5, code: ALA10, years: [2023, null]}
+  ES:
+    generations:
+      - {number: 1, code: V20, years: [1990, 1991]}
+      - {number: 2, code: XV10, years: [1992, 1996]}
+      - {number: 3, code: XV20, years: [1997, 2001]}
+      - {number: 4, code: XV30, years: [2002, 2006]}
+      - {number: 5, code: XV40, years: [2007, 2012]}
+      - {number: 6, code: XV60, years: [2013, 2018]}
+      - {number: 7, code: XZ10, years: [2019, 2025]}
+      - {number: 8, years: [2026, null]}
+  IS:
+    generations:
+      - {number: 1, code: XE10, years: [2001, 2005]}
+      - {number: 2, code: XE20, years: [2006, 2013]}
+      - {number: 3, code: XE30, years: [2014, null]}
+  LX:
+    generations:
+      - {number: 1, code: J80, years: [1996, 1997]}
+      - {number: 2, code: J100, years: [1998, 2007]}
+      - {number: 3, code: J200, years: [2008, 2021]}
+      - {number: 4, code: J310, years: [2022, null]}
+  GS:
+    generations:
+      - {number: 1, code: S140, years: [1993, 1997]}
+      - {number: 2, code: S160, years: [1998, 2005]}
+      - {number: 3, code: S190, years: [2006, 2011]}
+      - {number: 4, code: L10, years: [2013, 2020]}
 Ford:
   F-150:
     epa_base_model: [F150]
@@ -153,6 +237,37 @@ Ford:
       - {number: 5, code: S197, years: [2005, 2014]}
       - {number: 6, code: S550, years: [2015, 2023]}
       - {number: 7, code: S650, years: [2024, null]}
+  Maverick:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: P758, years: [2022, null]}
+  Expedition:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: UN93, years: [1997, 2002]}
+      - {number: 2, code: U222, years: [2003, 2006]}
+      - {number: 3, code: U324, years: [2007, 2017]}
+      - {number: 4, code: U553, years: [2018, 2024]}
+      - {number: 5, years: [2025, null]}
+  Edge:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: U387, years: [2007, 2014]}
+      - {number: 2, code: CD539, years: [2015, 2024]}
+  Focus:
+    generations:
+      - {number: 1, years: [2000, 2007]}
+      - {number: 2, years: [2008, 2011]}
+      - {number: 3, years: [2012, 2018]}
+  Fiesta:
+    generations:
+      - {number: 6, years: [2011, 2019]}
+  Mustang Mach-E:
+    generations:
+      - {number: 1, years: [2021, null]}
+  Bronco Sport:
+    generations:
+      - {number: 1, code: CX430, years: [2021, null]}
 Chevrolet:
   Silverado:
     epa_exclude: 2500|\bEV\b
@@ -197,6 +312,37 @@ Chevrolet:
       - {number: 4, years: [1993, 2002]}
       - {number: 5, years: [2010, 2015]}
       - {number: 6, years: [2016, 2024]}
+  Malibu:
+    generations:
+      - {number: 5, years: [1997, 2003]}
+      - {number: 6, years: [2004, 2007]}
+      - {number: 7, years: [2008, 2012]}
+      - {number: 8, years: [2013, 2015]}
+      - {number: 9, years: [2016, 2025]}
+  Traverse:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, years: [2009, 2017]}
+      - {number: 2, years: [2018, 2023]}
+      - {number: 3, years: [2024, null]}
+  Suburban:
+    two_wheel_drive: RWD
+    epa_exclude: '2500'
+    generations:
+      - {number: 7, years: [1984, 1991]}
+      - {number: 8, code: GMT400, years: [1992, 1999]}
+      - {number: 9, code: GMT800, years: [2000, 2006]}
+      - {number: 10, code: GMT900, years: [2007, 2014]}
+      - {number: 11, code: K2XX, years: [2015, 2020]}
+      - {number: 12, code: T1XX, years: [2021, null]}
+  Bolt EV:
+    generations:
+      - {number: 1, years: [2017, 2023]}
+  Trax:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, years: [2015, 2022]}
+      - {number: 2, years: [2024, null]}
 GMC:
   Sierra:
     epa_exclude: 2500|\bEV\b
@@ -213,6 +359,27 @@ GMC:
       - {number: 1, code: GMT355, years: [2004, 2012]}
       - {number: 2, code: GMT31XX, years: [2015, 2022]}
       - {number: 3, code: 31XX-2, years: [2023, null]}
+  Yukon:
+    two_wheel_drive: RWD
+    epa_exclude: '2500'
+    generations:
+      - {number: 1, code: GMT400, years: [1992, 1999]}
+      - {number: 2, code: GMT800, years: [2000, 2006]}
+      - {number: 3, code: GMT900, years: [2007, 2014]}
+      - {number: 4, code: K2XX, years: [2015, 2020]}
+      - {number: 5, code: T1XX, years: [2021, null]}
+  Acadia:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, years: [2007, 2016]}
+      - {number: 2, years: [2017, 2023]}
+      - {number: 3, years: [2024, null]}
+  Terrain:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, years: [2010, 2017]}
+      - {number: 2, years: [2018, 2024]}
+      - {number: 3, years: [2025, null]}
 Ram:
   '1500':
     two_wheel_drive: RWD
@@ -236,6 +403,19 @@ Dodge:
       - {number: 2, code: LX, years: [2006, 2010]}
       - {number: 3, code: LD, years: [2011, 2023]}
       - {number: 4, code: LB, years: [2024, null]}
+  Durango:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: DN, years: [1998, 2003]}
+      - {number: 2, code: HB, years: [2004, 2009]}
+      - {number: 3, code: WD, years: [2011, null]}
+  Viper:
+    generations:
+      - {number: 1, code: SR I, years: [1992, 1995]}
+      - {number: 2, code: SR II, years: [1996, 2002]}
+      - {number: 3, code: ZB I, years: [2003, 2007]}
+      - {number: 4, code: ZB II, years: [2008, 2010]}
+      - {number: 5, code: VX, years: [2013, 2017]}
 Jeep:
   Wrangler:
     two_wheel_drive: RWD
@@ -261,6 +441,19 @@ Jeep:
   Gladiator:
     generations:
       - {number: 1, code: JT, years: [2020, null]}
+  Compass:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: MK49, years: [2007, 2016]}
+      - {number: 2, code: MP, years: [2017, null]}
+  Renegade:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: BU, years: [2015, 2023]}
+  Wagoneer:
+    generations:
+      - {number: 1, code: SJ, years: [1984, 1991]}
+      - {number: 2, code: WS, years: [2022, null]}
 Nissan:
   Pathfinder:
     two_wheel_drive: RWD
@@ -290,6 +483,47 @@ Nissan:
   Z:
     generations:
       - {number: 7, code: RZ34, years: [2023, null]}
+  Altima:
+    generations:
+      - {number: 2, code: L30, years: [1998, 2001]}
+      - {number: 3, code: L31, years: [2002, 2006]}
+      - {number: 4, code: L32, years: [2007, 2012]}
+      - {number: 5, code: L33, years: [2013, 2018]}
+      - {number: 6, code: L34, years: [2019, null]}
+  Sentra:
+    generations:
+      - {number: 1, code: B11, years: [1984, 1986]}
+      - {number: 2, code: B12, years: [1987, 1990]}
+      - {number: 3, code: B13, years: [1991, 1994]}
+      - {number: 4, code: B14, years: [1995, 1999]}
+      - {number: 5, code: B15, years: [2000, 2006]}
+      - {number: 6, code: B16, years: [2007, 2012]}
+      - {number: 7, code: B17, years: [2013, 2019]}
+      - {number: 8, code: B18, years: [2020, null]}
+  Titan:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: A60, years: [2004, 2015]}
+      - {number: 2, code: A61, years: [2016, 2024]}
+  Armada:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: TA60, years: [2005, 2015]}
+      - {number: 2, code: Y62, years: [2017, 2024]}
+      - {number: 3, code: Y63, years: [2025, null]}
+  Xterra:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: WD22, years: [2000, 2004]}
+      - {number: 2, code: N50, years: [2005, 2015]}
+  Leaf:
+    generations:
+      - {number: 1, code: ZE0, years: [2011, 2017]}
+      - {number: 2, code: ZE1, years: [2018, 2025]}
+      - {number: 3, years: [2026, null]}
+  GT-R:
+    generations:
+      - {number: 1, code: R35, years: [2009, 2024]}
 Honda:
   Civic:
     epa_exclude: Type R
@@ -342,6 +576,36 @@ Honda:
   S2000:
     generations:
       - {number: 1, code: AP1/AP2, years: [2000, 2009]}
+  Fit:
+    generations:
+      - {number: 1, code: GD, years: [2007, 2008]}
+      - {number: 2, code: GE, years: [2009, 2014]}
+      - {number: 3, code: GK, years: [2015, 2020]}
+  Odyssey:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: RA1, years: [1995, 1998]}
+      - {number: 2, code: RL1, years: [1999, 2004]}
+      - {number: 3, code: RL3, years: [2005, 2010]}
+      - {number: 4, code: RL5, years: [2011, 2017]}
+      - {number: 5, code: RL6, years: [2018, null]}
+  HR-V:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 2, code: RU, years: [2016, 2022]}
+      - {number: 3, code: RV, years: [2023, null]}
+  Prelude:
+    generations:
+      - {number: 2, code: AB, years: [1984, 1987]}
+      - {number: 3, code: BA, years: [1988, 1991]}
+      - {number: 4, code: BB1, years: [1992, 1996]}
+      - {number: 5, code: BB6, years: [1997, 2001]}
+      - {number: 6, years: [2026, null]}
+  Passport:
+    generations:
+      - {number: 1, years: [1994, 2002]}
+      - {number: 2, code: YF7, years: [2019, 2025]}
+      - {number: 3, years: [2026, null]}
 Hyundai:
   Tucson:
     generations:
@@ -358,10 +622,69 @@ Hyundai:
       - {number: 5, years: [2011, 2016]}
       - {number: 6, years: [2017, 2020]}
       - {number: 7, years: [2021, null]}
+  Santa Fe:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: SM, years: [2001, 2006]}
+      - {number: 2, code: CM, years: [2007, 2012]}
+      - {number: 3, code: DM, years: [2013, 2018]}
+      - {number: 4, code: TM, years: [2019, 2023]}
+      - {number: 5, code: MX5, years: [2024, null]}
+  Sonata:
+    generations:
+      - {number: 2, code: Y2, years: [1989, 1994]}
+      - {number: 3, code: Y3, years: [1995, 1998]}
+      - {number: 4, code: EF, years: [1999, 2005]}
+      - {number: 5, code: NF, years: [2006, 2010]}
+      - {number: 6, code: YF, years: [2011, 2014]}
+      - {number: 7, code: LF, years: [2015, 2019]}
+      - {number: 8, code: DN8, years: [2020, null]}
+  Palisade:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: LX2, years: [2020, 2025]}
+      - {number: 2, code: LX3, years: [2026, null]}
+  Ioniq 5:
+    generations:
+      - {number: 1, code: NE, years: [2022, null]}
+  Kona:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: OS, years: [2018, 2023]}
+      - {number: 2, code: SX2, years: [2024, null]}
 Kia:
   Telluride:
     generations:
       - {number: 1, years: [2020, null]}
+  Sorento:
+    generations:
+      - {number: 1, code: BL, years: [2003, 2009]}
+      - {number: 2, code: XM, years: [2010, 2015]}
+      - {number: 3, code: UM, years: [2016, 2020]}
+      - {number: 4, code: MQ4, years: [2021, null]}
+  Sportage:
+    generations:
+      - {number: 1, code: JA, years: [1995, 2002]}
+      - {number: 2, code: KM, years: [2005, 2010]}
+      - {number: 3, code: SL, years: [2011, 2016]}
+      - {number: 4, code: QL, years: [2017, 2022]}
+      - {number: 5, code: NQ5, years: [2023, null]}
+  Soul:
+    generations:
+      - {number: 1, code: AM, years: [2010, 2013]}
+      - {number: 2, code: PS, years: [2014, 2019]}
+      - {number: 3, code: SK3, years: [2020, 2025]}
+  Stinger:
+    generations:
+      - {number: 1, code: CK, years: [2018, 2023]}
+  EV6:
+    generations:
+      - {number: 1, code: CV, years: [2022, null]}
+  Forte:
+    generations:
+      - {number: 1, code: TD, years: [2010, 2013]}
+      - {number: 2, code: YD, years: [2014, 2018]}
+      - {number: 3, code: BD, years: [2019, 2024]}
 Subaru:
   Outback:
     epa_base_model: [Outback, Legacy/Outback]
@@ -390,6 +713,34 @@ Subaru:
     generations:
       - {number: 4, code: VA, years: [2015, 2021]}
       - {number: 5, code: VB, years: [2022, null]}
+  Crosstrek:
+    generations:
+      - {number: 1, code: GP, years: [2013, 2017]}
+      - {number: 2, code: GT, years: [2018, 2023]}
+      - {number: 3, code: GU, years: [2024, null]}
+  Impreza:
+    epa_base_model: [Impreza, Impreza/Outback Sport]
+    generations:
+      - {number: 1, code: GC, years: [1993, 2001]}
+      - {number: 2, code: GD, years: [2002, 2007]}
+      - {number: 3, code: GE/GH, years: [2008, 2011]}
+      - {number: 4, code: GJ/GP, years: [2012, 2016]}
+      - {number: 5, code: GT, years: [2017, 2023]}
+      - {number: 6, code: GU, years: [2024, null]}
+  Ascent:
+    generations:
+      - {number: 1, code: WM, years: [2019, null]}
+  Legacy:
+    epa_base_model: [Legacy, Legacy/Outback]
+    epa_exclude: ^Outback
+    generations:
+      - {number: 1, code: BC, years: [1990, 1994]}
+      - {number: 2, code: BD, years: [1995, 1999]}
+      - {number: 3, code: BE, years: [2000, 2004]}
+      - {number: 4, code: BL, years: [2005, 2009]}
+      - {number: 5, code: BM, years: [2010, 2014]}
+      - {number: 6, code: BN, years: [2015, 2019]}
+      - {number: 7, code: BW, years: [2020, 2025]}
 Tesla:
   Model 3:
     generations:
@@ -398,6 +749,15 @@ Tesla:
   Model Y:
     generations:
       - {number: 1, years: [2020, null]}
+  Model S:
+    generations:
+      - {number: 1, years: [2012, null]}
+  Model X:
+    generations:
+      - {number: 1, years: [2016, null]}
+  Cybertruck:
+    generations:
+      - {number: 1, years: [2024, null]}
 Mazda:
   MX-5 Miata:
     epa_base_model: [MX-5 Miata, MX-5]
@@ -418,6 +778,25 @@ Mazda:
     generations:
       - {number: 1, code: KE, years: [2013, 2016]}
       - {number: 2, code: KF, years: [2017, null]}
+  Mazda3:
+    epa_base_model: ['3']
+    generations:
+      - {number: 1, code: BK, years: [2004, 2009]}
+      - {number: 2, code: BL, years: [2010, 2013]}
+      - {number: 3, code: BM, years: [2014, 2018]}
+      - {number: 4, code: BP, years: [2019, null]}
+  CX-30:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: DM, years: [2020, null]}
+  CX-9:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: TB, years: [2007, 2015]}
+      - {number: 2, code: TC, years: [2016, 2023]}
+  CX-50:
+    generations:
+      - {number: 1, years: [2023, null]}
 Porsche:
   '911':
     generations:
@@ -428,10 +807,34 @@ Porsche:
       - {number: 5, code: '997', years: [2005, 2011]}
       - {number: 6, code: '991', years: [2012, 2019]}
       - {number: 7, code: '992', years: [2020, null]}
+  Cayenne:
+    generations:
+      - {number: 1, code: 9PA, years: [2003, 2010]}
+      - {number: 2, code: 92A, years: [2011, 2018]}
+      - {number: 3, code: 9YA, years: [2019, null]}
+  Macan:
+    generations:
+      - {number: 1, code: 95B, years: [2015, 2024]}
+      - {number: 2, years: [2025, null]}
+  Boxster:
+    epa_base_model: [Boxster, '718']
+    epa_match: Boxster|Spyder
+    generations:
+      - {number: 1, code: '986', years: [1997, 2004]}
+      - {number: 2, code: '987', years: [2005, 2012]}
+      - {number: 3, code: '981', years: [2013, 2016]}
+      - {number: 4, code: '982', years: [2017, null]}
+  Cayman:
+    epa_base_model: [Cayman, '718']
+    epa_match: Cayman|GT4
+    generations:
+      - {number: 1, code: '987', years: [2006, 2012]}
+      - {number: 2, code: '981', years: [2013, 2016]}
+      - {number: 3, code: '982', years: [2017, null]}
 BMW:
   M3:
     epa_base_model: [M]
-    epa_match: ^M3
+    epa_match: ^M3( |$)
     generations:
       - {number: 1, code: E30, years: [1988, 1991]}
       - {number: 2, code: E36, years: [1995, 1999]}
@@ -439,6 +842,31 @@ BMW:
       - {number: 4, code: E90/E92, years: [2008, 2013]}
       - {number: 5, code: F80, years: [2015, 2020]}
       - {number: 6, code: G80, years: [2021, null]}
+  3 Series:
+    generations:
+      - {number: 2, code: E30, years: [1984, 1991]}
+      - {number: 3, code: E36, years: [1992, 1998]}
+      - {number: 4, code: E46, years: [1999, 2005]}
+      - {number: 5, code: E90, years: [2006, 2011]}
+      - {number: 6, code: F30, years: [2012, 2018]}
+      - {number: 7, code: G20, years: [2019, null]}
+  X5:
+    generations:
+      - {number: 1, code: E53, years: [2000, 2006]}
+      - {number: 2, code: E70, years: [2007, 2013]}
+      - {number: 3, code: F15, years: [2014, 2018]}
+      - {number: 4, code: G05, years: [2019, null]}
+  M5:
+    epa_base_model: [M]
+    epa_match: ^M5( |$)
+    generations:
+      - {number: 1, code: E28, years: [1988, 1988]}
+      - {number: 2, code: E34, years: [1991, 1993]}
+      - {number: 3, code: E39, years: [2000, 2003]}
+      - {number: 4, code: E60, years: [2006, 2010]}
+      - {number: 5, code: F10, years: [2013, 2016]}
+      - {number: 6, code: F90, years: [2018, 2024]}
+      - {number: 7, code: G90, years: [2025, null]}
 Volkswagen:
   GTI:
     epa_base_model: [Golf/GTI]
@@ -451,6 +879,25 @@ Volkswagen:
       - {number: 6, code: Mk6, years: [2010, 2014]}
       - {number: 7, code: Mk7, years: [2015, 2021]}
       - {number: 8, code: Mk8, years: [2022, null]}
+  Jetta:
+    generations:
+      - {number: 1, code: Mk1, years: [1984, 1984]}
+      - {number: 2, code: Mk2, years: [1985, 1992]}
+      - {number: 3, code: Mk3, years: [1993, 1998]}
+      - {number: 4, code: Mk4, years: [1999, 2005]}
+      - {number: 5, code: Mk5, years: [2006, 2010]}
+      - {number: 6, code: Mk6, years: [2011, 2018]}
+      - {number: 7, code: Mk7, years: [2019, null]}
+  Tiguan:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: 5N, years: [2009, 2018]}
+      - {number: 2, code: AD, years: [2019, 2024]}
+      - {number: 3, years: [2025, null]}
+  Atlas:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: CA1, years: [2018, null]}
 Mitsubishi:
   Lancer Evolution:
     epa_base_model: [Lancer]
@@ -458,3 +905,120 @@ Mitsubishi:
     generations:
       - {number: 1, code: VIII/IX, years: [2003, 2006]}
       - {number: 2, code: X, years: [2008, 2015]}
+Acura:
+  MDX:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: YD1, years: [2001, 2006]}
+      - {number: 2, code: YD2, years: [2007, 2013]}
+      - {number: 3, code: YD3, years: [2014, 2021]}
+      - {number: 4, code: YD4, years: [2022, null]}
+  RDX:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: TB1, years: [2007, 2012]}
+      - {number: 2, code: TB3, years: [2013, 2018]}
+      - {number: 3, code: TC1, years: [2019, null]}
+  Integra:
+    generations:
+      - {number: 1, code: DA, years: [1986, 1989]}
+      - {number: 2, code: DA/DB, years: [1990, 1993]}
+      - {number: 3, code: DC, years: [1994, 2001]}
+      - {number: 5, code: DE, years: [2023, null]}
+  NSX:
+    generations:
+      - {number: 1, code: NA1/NA2, years: [1991, 2005]}
+      - {number: 2, code: NC1, years: [2017, 2022]}
+  TLX:
+    generations:
+      - {number: 1, code: UB1, years: [2015, 2020]}
+      - {number: 2, code: UB5, years: [2021, null]}
+Cadillac:
+  Escalade:
+    two_wheel_drive: RWD
+    generations:
+      - {number: 1, code: GMT400, years: [1999, 2000]}
+      - {number: 2, code: GMT800, years: [2002, 2006]}
+      - {number: 3, code: GMT900, years: [2007, 2014]}
+      - {number: 4, code: K2XX, years: [2015, 2020]}
+      - {number: 5, code: T1XX, years: [2021, null]}
+  CT5:
+    generations:
+      - {number: 1, years: [2020, null]}
+Chrysler:
+  Pacifica:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, code: CS, years: [2004, 2008]}
+      - {number: 2, code: RU, years: [2017, null]}
+  '300':
+    epa_exclude: 300 M
+    generations:
+      - {number: 1, code: LX, years: [2005, 2010]}
+      - {number: 2, code: LD, years: [2011, 2023]}
+Audi:
+  A4:
+    generations:
+      - {number: 1, code: B5, years: [1996, 2001]}
+      - {number: 2, code: B6, years: [2002, 2005]}
+      - {number: 3, code: B7, years: [2006, 2008]}
+      - {number: 4, code: B8, years: [2009, 2016]}
+      - {number: 5, code: B9, years: [2017, 2025]}
+  Q5:
+    generations:
+      - {number: 1, code: 8R, years: [2009, 2017]}
+      - {number: 2, code: FY, years: [2018, 2025]}
+      - {number: 3, years: [2026, null]}
+  R8:
+    generations:
+      - {number: 1, code: Type 42, years: [2008, 2015]}
+      - {number: 2, code: Type 4S, years: [2017, 2023]}
+  TT:
+    epa_base_model: [TT, TT Coupe, TT Roadster, TTS, TTS Coupe, TT RS]
+    generations:
+      - {number: 1, code: 8N, years: [2000, 2006]}
+      - {number: 2, code: 8J, years: [2008, 2015]}
+      - {number: 3, code: 8S, years: [2016, 2023]}
+Mercedes-Benz:
+  C-Class:
+    generations:
+      - {number: 1, code: W202, years: [1994, 2000]}
+      - {number: 2, code: W203, years: [2001, 2007]}
+      - {number: 3, code: W204, years: [2008, 2014]}
+      - {number: 4, code: W205, years: [2015, 2021]}
+      - {number: 5, code: W206, years: [2022, null]}
+  G-Class:
+    generations:
+      - {number: 1, code: W463, years: [2002, 2018]}
+      - {number: 2, code: W463A, years: [2019, null]}
+Rivian:
+  R1T:
+    generations:
+      - {number: 1, years: [2022, null]}
+  R1S:
+    generations:
+      - {number: 1, years: [2022, null]}
+Land Rover:
+  Defender:
+    generations:
+      - {number: 1, years: [1993, 1997]}
+      - {number: 2, code: L663, years: [2020, null]}
+  Range Rover:
+    epa_exclude: Sport|Evoque|Velar
+    generations:
+      - {number: 1, code: Classic, years: [1987, 1994]}
+      - {number: 2, code: P38A, years: [1995, 2002]}
+      - {number: 3, code: L322, years: [2003, 2012]}
+      - {number: 4, code: L405, years: [2013, 2021]}
+      - {number: 5, code: L460, years: [2022, null]}
+Volvo:
+  XC90:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, years: [2003, 2014]}
+      - {number: 2, code: SPA, years: [2016, null]}
+  XC60:
+    two_wheel_drive: FWD
+    generations:
+      - {number: 1, years: [2009, 2017]}
+      - {number: 2, code: SPA, years: [2018, null]}

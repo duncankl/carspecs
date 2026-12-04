@@ -114,6 +114,14 @@ def parse_transmission(t: str):
     return None, None
 
 
+def num(s) -> float | None:
+    """EPA numeric column -> float, or None for blanks and 'NA' (e.g. rotary engines have no cylinders)."""
+    try:
+        return float(s)
+    except (TypeError, ValueError):
+        return None
+
+
 def variant_from_row(r: dict, two_wd: str | None = None) -> dict:
     """One EPA record -> {id, year, label, epa_notes, claims: {spec: (value, raw)}}"""
     reg = load_registry()
@@ -127,11 +135,14 @@ def variant_from_row(r: dict, two_wd: str | None = None) -> dict:
     if r["fuelType"] == "Electricity":
         pt = "Electric"
     put("powertrain_type", pt, f"atvType={r['atvType'] or '(none)'}, fuelType={r['fuelType']}")
+    # Mazda's RX cars are all rotary, but EPA only tags some records "(ROTARY)".
+    rotary = ("ROTARY" in r["eng_dscr"].upper() or r["cylinders"] == "NA"
+              or (r["make"] == "Mazda" and r["baseModel"].startswith("RX-")))
     if pt != "Electric":
-        if r["cylinders"]:
-            put("cylinders", int(float(r["cylinders"])), f"cylinders={r['cylinders']}")
-        if r["displ"]:
-            put("displacement", float(r["displ"]), f"{r['displ']} L")
+        if num(r["cylinders"]) and not rotary:  # EPA gives rotors as "cylinders"
+            put("cylinders", int(num(r["cylinders"])), f"cylinders={r['cylinders']}")
+        if num(r["displ"]):
+            put("displacement", num(r["displ"]), f"{r['displ']} L")
         turbo = r["tCharger"] == "T" or "TRBO" in r["eng_dscr"].upper()
         sc = r["sCharger"] == "S"
         asp = ("Twincharged" if turbo and sc else "Turbocharged" if turbo
@@ -147,10 +158,10 @@ def variant_from_row(r: dict, two_wd: str | None = None) -> dict:
     put("transmission_type", tt, r["trany"])
     put("gears", gears, r["trany"])
     for key, col in (("mpg_city", "city08"), ("mpg_highway", "highway08"), ("mpg_combined", "comb08")):
-        if r[col] and float(r[col]) > 0:
-            put(key, int(float(r[col])), f"{r[col]} {'MPGe' if pt == 'Electric' else 'mpg'}")
-    if pt == "Electric" and r["range"] and float(r["range"]) > 0:
-        put("range", reg.convert(float(r["range"]), "mi", "km"), f"{r['range']} mi")
+        if (num(r[col]) or 0) > 0:
+            put(key, int(num(r[col])), f"{r[col]} {'MPGe' if pt == 'Electric' else 'mpg'}")
+    if pt == "Electric" and (num(r["range"]) or 0) > 0:
+        put("range", reg.convert(num(r["range"]), "mi", "km"), f"{r['range']} mi")
     put("epa_size_class", r["VClass"] or None, r["VClass"])
     if r["startStop"] in ("Y", "N"):
         put("start_stop", r["startStop"] == "Y", f"startStop={r['startStop']}")
@@ -163,9 +174,11 @@ def variant_from_row(r: dict, two_wd: str | None = None) -> dict:
     if pt == "Electric":
         parts.append("Electric")
     else:
-        eng = f"{float(r['displ']):.1f}L" if r["displ"] else ""
-        if r["cylinders"]:
-            eng += f" {int(float(r['cylinders']))}-cyl"
+        eng = f"{num(r['displ']):.1f}L" if num(r["displ"]) else ""
+        if rotary:
+            eng += " rotary"
+        elif num(r["cylinders"]):
+            eng += f" {int(num(r['cylinders']))}-cyl"
         if c.get("aspiration", ("",))[0] in ("Turbocharged", "Supercharged", "Twincharged"):
             eng += " " + c["aspiration"][0].lower()
         if pt in ("Hybrid", "Plug-in hybrid"):
