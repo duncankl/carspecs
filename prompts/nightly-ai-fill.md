@@ -21,7 +21,9 @@ Call `get_session` with no id to get this session's id, then `list_events` on it
 - `five_hour.utilization` >= 0.80: stop. Do no more work tonight.
 
 These numbers cover the whole account, including the owner's own use. If there are no rate-limit events
-yet, do one generation and check again; if there are still none, stop after that one.
+yet, do one generation and check again; if there are still none, stop after that one. If you don't have
+the `get_session` / `list_events` tools at all, do at most 2 generations tonight and say in the pull
+request that usage couldn't be checked.
 
 When you stop for usage, still do step 4 (publish what's done).
 
@@ -33,6 +35,11 @@ Look for an open pull request from a branch starting with `ai-fill/` (`gh pr lis
 - If its checks failed or are still pending, stop: the owner needs to look at it. Don't start new work.
 
 Then create tonight's branch: `ai-fill/<YYYY-MM-DD>`.
+
+**Network check.** Fetch `https://www.caranddriver.com/` once. If the fetch is refused by the
+environment's network policy (not a normal site error), stop right away without running `carspecs fill
+done` for anything: a blocked night would wrongly mark generations as "nothing found". End with a summary
+saying the environment's network needs to allow general web access.
 
 ## 3. Work loop
 
