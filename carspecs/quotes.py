@@ -17,7 +17,7 @@ from pathlib import Path
 
 from .model import _plain
 from .registry import ROOT
-from .store import load, load_sources, vehicle_files
+from .store import load, load_fast, load_sources, vehicle_files
 
 UA = "Mozilla/5.0 (compatible; carspecs-quote-check/0.1; +https://github.com/duncankl/carspecs)"
 
@@ -61,7 +61,7 @@ def _load_at(ref: str, rel: str):
 
 
 def collect(base_ref: str | None):
-    head = {str(p.relative_to(ROOT)): load(p) for p in vehicle_files()}
+    head = {str(p.relative_to(ROOT)): load_fast(p) for p in vehicle_files()}
     if base_ref is None:
         return [c for rel, doc in head.items() if doc for c in iter_claims(doc, rel)]
     base = {rel: _load_at(base_ref, rel) for rel in head}

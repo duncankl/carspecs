@@ -33,6 +33,14 @@ def load(path: Path):
         return _yaml.load(f)
 
 
+def load_fast(path: Path):
+    """Read-only load with libyaml (about 10x faster). Use `load` when the result will be written back."""
+    import yaml
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    with open(path, encoding="utf-8") as f:
+        return yaml.load(f, Loader=loader)
+
+
 def dump(data, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:

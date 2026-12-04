@@ -5,7 +5,7 @@ from pathlib import Path
 
 from .model import LEVELS, _plain, flatten
 from .registry import NUMERIC_TYPES, ROOT, Registry, UnitError, load_registry
-from .store import load, load_sources, vehicle_files
+from .store import load_fast, load_sources, vehicle_files
 
 
 def check_claim(reg: Registry, sources: dict, key: str, c, where: str) -> list[str]:
@@ -108,7 +108,7 @@ def validate(files: list[Path] | None = None) -> list[str]:
     seen_variants: dict[str, str] = {}
     for path in files or vehicle_files():
         rel = str(path.relative_to(ROOT))
-        doc = load(path)
+        doc = load_fast(path)
         if not doc:
             continue
         for req in ("make", "model"):

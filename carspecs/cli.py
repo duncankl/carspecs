@@ -3,6 +3,7 @@
   carspecs add Toyota 4Runner          import every EPA/NHTSA record (no AI)
   carspecs set ROW SPEC VALUE ...      add one claim by hand
   carspecs source ID --title ... ...   add or update a source
+  carspecs fill next|done|status      nightly AI research bookkeeping
   carspecs gaps [MAKE [MODEL]]         coverage per spec (what's missing)
   carspecs validate                    check all data files
   carspecs build                       write dist/carspecs.sqlite and site/data/
@@ -282,6 +283,15 @@ def main(argv=None):
     s.add_argument("--generation", type=int)
     s.add_argument("--rows", action="store_true", help="also list missing specs per row")
     s.set_defaults(fn=cmd_gaps)
+
+    s = sub.add_parser("fill", help="pick and log work for the nightly AI research job")
+    s.add_argument("action", choices=["next", "done", "status"])
+    s.add_argument("file", nargs="?", help="for `done`: the generation file that was worked on")
+    s.add_argument("--not-found", default="", help="for `done`: comma-separated core specs searched for but not found")
+    s.add_argument("--note", help="for `done`: one line on what happened")
+    s.add_argument("--base", default="origin/main", help="for `done`: git ref to measure progress against")
+    s.set_defaults(fn=lambda a: __import__("carspecs.fill", fromlist=["run"]).run(
+        a.action, a.file, a.not_found, a.note, a.base))
 
     s = sub.add_parser("validate")
     s.set_defaults(fn=cmd_validate)

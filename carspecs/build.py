@@ -11,7 +11,7 @@ from collections import defaultdict
 from .model import (Row, _plain, claim_tier, flatten, is_trusted, resolve,
                     sort_claims, superseded, values_disagree)
 from .registry import ROOT, Registry, load_registry
-from .store import load, load_models, load_sources, slug, vehicle_files
+from .store import load, load_fast, load_models, load_sources, slug, vehicle_files
 
 DIST = Path(os.environ.get("CARSPECS_DIST") or ROOT / "dist")
 SITE_DATA = Path(os.environ.get("CARSPECS_SITE_DATA") or ROOT / "site" / "data")
@@ -33,7 +33,7 @@ def load_rows() -> list[Row]:
     reg = load_registry()
     rows = []
     for path in vehicle_files():
-        doc = load(path)
+        doc = load_fast(path)
         if doc:
             for row in flatten(doc, str(path.relative_to(ROOT))):
                 canonicalize(row, reg)

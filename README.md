@@ -82,6 +82,17 @@ carspecs build
 
 Ask Claude Code in a session on this repo, e.g. *"fill in gen 5 4Runner specs"*. It follows the rules in `CLAUDE.md`: manufacturer sources first, every value cited, every value marked `added_by: ai`. The website marks AI-added values, and **Official/government only** hides anything from press, web or user sources.
 
+### Nightly job
+
+A scheduled Claude session follows [`prompts/nightly-ai-fill.md`](prompts/nightly-ai-fill.md). Each night it:
+
+1. Checks the account's usage and stops at 80% of the 5-hour limit or 60% of the weekly limit.
+2. Takes generations one at a time from `carspecs fill next`, newest and most-requested models first, with a small fixed search budget for each.
+3. Logs every attempt in `data/ai-fill.yaml`, so no generation is researched twice.
+4. Opens a pull request and merges it once the quote check passes.
+
+It turns itself off when every generation has had one pass, or when the last 10 generations averaged under 2 specs filled each (the cars left are poorly documented). `carspecs fill status` shows progress.
+
 ## Checks and publishing
 
 Every pull request and every push to `main` runs **CI** (`.github/workflows/ci.yml`): tests, `carspecs validate` and `carspecs build`. On pull requests it also runs the **quote check**:
