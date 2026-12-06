@@ -34,17 +34,22 @@ request that usage couldn't be checked.
 
 When you stop for usage, still do step 4 (publish what's done).
 
-## 2. Leftovers from a previous night
+## 2. The rolling branch
 
-Look for an open pull request from a branch starting with `ai-fill/`:
-`gh api 'repos/duncankl/carspecs/pulls?state=open' --jq '.[] | select(.head.ref|startswith("ai-fill/")) | {number, sha: .head.sha}'`.
-Its checks: `gh api repos/duncankl/carspecs/commits/<sha>/check-runs --jq '.check_runs[] | {name, status, conclusion}'`.
+All AI work goes on one branch, `ai-fill`, with one open pull request into `main`. Each night adds to it;
+the owner merges it whenever they like.
 
-- If its checks passed, merge it (`gh api -X PUT repos/duncankl/carspecs/pulls/<number>/merge -f merge_method=squash`)
-  and `git pull`.
-- If its checks failed or are still pending, stop: the owner needs to look at it. Don't start new work.
+- Open PR: `gh api 'repos/duncankl/carspecs/pulls?state=open' --jq '.[] | select(.head.ref=="ai-fill") | {number, sha: .head.sha}'`
+- Its checks: `gh api repos/duncankl/carspecs/commits/<sha>/check-runs --jq '.check_runs[] | {name, status, conclusion}'`
 
-Then create tonight's branch: `ai-fill/<YYYY-MM-DD>`.
+Start of the night:
+
+1. `git fetch origin`. If `origin/ai-fill` exists, `git checkout -B ai-fill origin/ai-fill` and
+   `git merge --no-edit origin/main` (if the merge conflicts in `data/ai-fill.yaml`, keep both sides'
+   entries; any other conflict: `git merge --abort`, stop, and comment on the PR). If it doesn't exist,
+   `git checkout -B ai-fill origin/main`.
+2. If the open PR's last quote check failed, fix that first: remove the claims it lists as failing (only
+   those), validate, commit "Remove claims that failed the quote check", push.
 
 **Network check.** Run `carspecs fetch https://www.caranddriver.com/ --max-chars 200` once. If it's
 refused by the environment's network policy (a proxy 403 / tunnel error, not a normal site error), stop right away without running `carspecs fill
@@ -100,15 +105,16 @@ for a value; most nights should add no trims.
 
 1. Run `carspecs check-quotes --base origin/main`. Pages this container can't reach show as warnings;
    that's fine, CI checks them again. Remove any claim reported as `not_found` or `no_raw` (just those
-   claims), re-run `carspecs validate`, commit and push.
-2. Open a pull request from tonight's branch to `main` (if there are commits):
-   `gh api repos/duncankl/carspecs/pulls -f title='...' -f head='ai-fill/<date>' -f base=main -f body="$(cat body.md)"`. Title:
-   `AI fill <YYYY-MM-DD>: <N> generations`. In the description list, per generation: what was filled, the
-   sources and their tiers, what wasn't found, and any conflict with an existing value. End with the output
-   of `carspecs fill status`, and why tonight's run stopped (usage limit, finished, or diminishing returns).
-3. Wait for the checks on the branch's head commit with the check-runs call from step 2, in one shell loop
-   (`until` all are `completed`, sleeping 30 s between polls, up to 20 minutes).
-   - If they all pass, merge with the merge call from step 2.
-   - If the quote check fails, remove the failing claims it lists, commit, push and wait once more. If it
-     still fails, leave the pull request open with a comment saying what's wrong.
-4. End with a short summary: generations done, specs filled, why it stopped.
+   claims), re-run `carspecs validate`, commit and push `ai-fill`.
+2. If there's no open PR from `ai-fill`, open one:
+   `gh api repos/duncankl/carspecs/pulls -f title='AI fill' -f head=ai-fill -f base=main -f body="$(cat body.md)"`.
+   The body explains that this PR collects the nightly AI research and can be merged any time.
+3. Add a comment for tonight (`gh api repos/duncankl/carspecs/issues/<number>/comments -f body="$(cat night.md)"`)
+   headed with the date. List per generation: what was filled, sources and their tiers, what wasn't
+   found, and any conflict with an existing value. End with `carspecs fill status` output and why the run
+   stopped (usage limit, finished, or diminishing returns).
+4. Wait for the checks on the new head commit (one shell loop, `until` every check run is `completed`,
+   sleeping 30 s between polls, up to 20 minutes). If the quote check failed, remove the failing claims it
+   lists, commit, push, and wait once more. If it still fails, say so in the comment and leave it.
+   Don't merge the PR yourself; the owner does that.
+5. End with a short summary: generations done, specs filled, why it stopped, and the PR link.
