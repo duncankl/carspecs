@@ -3,7 +3,14 @@ model: 4Runner
 region: US
 generation: {number: 6, code: N300, years: [2025, null]}
 specs: {}
-year_specs: {}
+year_specs:
+  2025:
+    platform_code:
+      - {value: TNGA-F, raw: TNGA-F global truck platform, source: toyota-2025-4runner-press-release, ref: Solid Foundation, added_by: ai}
+    suspension_front:
+      - {value: Double wishbone, raw: double wishbone front suspension, source: toyota-2025-4runner-press-release, ref: Solid Foundation, added_by: ai}
+    suspension_rear:
+      - {value: Multi-link coil, raw: multi-link coil rear, source: toyota-2025-4runner-press-release, ref: Solid Foundation, added_by: ai}
 trims: []
 variants:
   - id: epa-49062
@@ -39,6 +46,10 @@ variants:
         - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49062', added_by: importer}
       start_stop:
         - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49062', added_by: importer}
+      system_power:
+        - {value: 243.098158272, raw: 326 horsepower, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai, note: Published as "up to"; i-FORCE MAX total system output}
+      system_torque:
+        - {value: 630.4553459741012, raw: 465 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
   - id: epa-49063
     year: 2025
     label: 2.4L 4-cyl turbocharged hybrid · Automatic (S8) · 4WD (type unspecified)
@@ -72,6 +83,11 @@ variants:
         - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '49063', added_by: importer}
       start_stop:
         - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '49063', added_by: importer}
+      system_power:
+        - {value: 243.098158272, raw: 326 horsepower, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai, note: Published as "up to"; i-FORCE MAX total system output}
+      system_torque:
+        - {value: 630.4553459741012, raw: 465 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
+        - {value: 630.4553459741012, raw: 465 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
   - id: epa-48976
     year: 2025
     label: 2.4L 4-cyl turbocharged · Automatic (S8) · 4WD (part-time)
@@ -105,6 +121,10 @@ variants:
         - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48976', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '48976', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai, note: 'i-FORCE engine, as published'}
+      torque:
+        - {value: 429.7942896210539, raw: 317 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
   - id: epa-48982
     year: 2025
     label: 2.4L 4-cyl turbocharged · Automatic (S8) · 4WD (type unspecified)
@@ -138,6 +158,10 @@ variants:
         - {value: Standard Sport Utility Vehicle 4WD, raw: Standard Sport Utility Vehicle 4WD, source: epa-fueleconomy, ref: '48982', added_by: importer}
       start_stop:
         - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48982', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai, note: 'i-FORCE engine, as published'}
+      torque:
+        - {value: 429.7942896210539, raw: 317 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
   - id: epa-48951
     year: 2025
     label: 2.4L 4-cyl turbocharged · Automatic (S8) · RWD
@@ -187,6 +211,10 @@ variants:
         - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20830', added_by: importer}
       ncap_method:
         - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20830', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai, note: 'i-FORCE engine, as published'}
+      torque:
+        - {value: 429.7942896210539, raw: 317 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
   - id: epa-48952
     year: 2025
     label: 2.4L 4-cyl turbocharged · Automatic (S8) · RWD
@@ -236,6 +264,10 @@ variants:
         - {value: Standard, raw: NHTSALaneDepartureWarning=Standard, source: nhtsa-ncap, ref: '20830', added_by: importer}
       ncap_method:
         - {value: 2011+, raw: model year 2025, source: nhtsa-ncap, ref: '20830', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai, note: 'i-FORCE engine, as published'}
+      torque:
+        - {value: 429.7942896210539, raw: 317 lb.-ft. of torque, source: toyota-2025-4runner-press-release, ref: i-FORCE Power MAXed, added_by: ai}
   - id: epa-50178
     year: 2026
     label: 2.4L 4-cyl turbocharged hybrid · Automatic (S8) · 4WD (part-time)
