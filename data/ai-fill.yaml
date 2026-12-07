@@ -5,3 +5,9 @@ attempts:
     not_found: [body_style, cargo_volume, cargo_volume_max, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, power_rpm, seats, tire_size_front, torque_rpm, 
           towing, wheel_diameter, wheelbase, width]
     note: Press release gave only 2025 power/torque, platform, suspension; 2026 and dimensions not on page
+  - file: data/vehicles/toyota/4runner/gen5-2010-2024.yaml
+    date: '2026-12-07'
+    filled: 6
+    not_found: [body_style, cargo_volume, cargo_volume_max, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, seats, tire_size_front, wheel_diameter, 
+          wheelbase, width]
+    note: 2010 power/torque/towing/suspension from launch press release (2010 only); platform from Wikipedia; dimensions not on page
