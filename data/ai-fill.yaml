@@ -17,3 +17,9 @@ attempts:
     not_found: [body_style, cargo_volume, cargo_volume_max, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, seats, suspension_front, suspension_rear, 
           tire_size_front, towing, wheel_diameter, wheelbase, width]
     note: Official release not found; 2003 power/torque from forum repost (web); Edmunds blocked (403); platform from Wikipedia
+  - file: data/vehicles/toyota/4runner/gen3-1996-2002.yaml
+    date: '2026-12-09'
+    filled: 2
+    not_found: [2.7L torque, body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, platform_code, seats, suspension_front, 
+          suspension_rear, tire_size_front, towing, wheel_diameter, wheelbase, width]
+    note: 1996 power/torque only from enthusiast repost of Toyota text; Edmunds/KBB blocked (403)
