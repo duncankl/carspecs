@@ -3,7 +3,10 @@ model: Tacoma
 region: US
 generation: {number: 4, years: [2024, null]}
 specs: {}
-year_specs: {}
+year_specs:
+  2024:
+    platform_code:
+      - {value: TNGA-F, raw: TNGA-F global truck platform, source: toyota-2024-tacoma-press-release, ref: intro, added_by: ai}
 trims: []
 variants:
   - id: epa-48460
@@ -39,6 +42,12 @@ variants:
         - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '48460', added_by: importer}
       start_stop:
         - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48460', added_by: importer}
+      system_power:
+        - {value: 243.098158272, raw: 326 horsepower, source: toyota-2024-tacoma-iforce-max-press-release, ref: intro, added_by: ai, note: Published as "up to"; i-FORCE MAX total system output}
+      system_torque:
+        - {value: 630.4553459741012, raw: 465 lb.-ft. of torque, source: toyota-2024-tacoma-iforce-max-press-release, ref: intro, added_by: ai}
+      towing:
+        - {value: 2721.55422, raw: 'MAX Tacoma is rated at 6,000 lbs', source: toyota-2024-tacoma-iforce-max-press-release, ref: MAXimum Capability, added_by: ai, note: Maximum towing for i-FORCE MAX}
   - id: epa-48461
     year: 2024
     label: 2.4L 4-cyl turbocharged hybrid · Automatic (S8) · 4WD (part-time)
@@ -72,6 +81,12 @@ variants:
         - {value: Standard Pickup Trucks 4WD, raw: Standard Pickup Trucks 4WD, source: epa-fueleconomy, ref: '48461', added_by: importer}
       start_stop:
         - {value: true, raw: startStop=Y, source: epa-fueleconomy, ref: '48461', added_by: importer}
+      system_power:
+        - {value: 243.098158272, raw: 326 horsepower, source: toyota-2024-tacoma-iforce-max-press-release, ref: intro, added_by: ai, note: Published as "up to"; i-FORCE MAX total system output}
+      system_torque:
+        - {value: 630.4553459741012, raw: 465 lb.-ft. of torque, source: toyota-2024-tacoma-iforce-max-press-release, ref: intro, added_by: ai}
+      towing:
+        - {value: 2721.55422, raw: 'MAX Tacoma is rated at 6,000 lbs', source: toyota-2024-tacoma-iforce-max-press-release, ref: MAXimum Capability, added_by: ai, note: Maximum towing for i-FORCE MAX}
   - id: epa-47599
     year: 2024
     label: 2.4L 4-cyl turbocharged · Automatic (S8) · 4WD (part-time)

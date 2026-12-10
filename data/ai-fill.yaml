@@ -23,3 +23,9 @@ attempts:
     not_found: [2.7L torque, body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, platform_code, seats, suspension_front, 
           suspension_rear, tire_size_front, towing, wheel_diameter, wheelbase, width]
     note: 1996 power/torque only from enthusiast repost of Toyota text; Edmunds/KBB blocked (403)
+  - file: data/vehicles/toyota/tacoma/gen4-2024-present.yaml
+    date: '2026-12-10'
+    filled: 2
+    not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, power_rpm, seats, suspension_front, tire_size_front, torque_rpm, 
+          wheel_diameter, wheelbase, width]
+    note: Hybrid 2024 rows only; non-hybrid power/torque skipped (SR vs other grade 228 vs 278 hp not mappable to EPA rows); 2025-2027 not covered
