@@ -29,3 +29,9 @@ attempts:
     not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, power_rpm, seats, suspension_front, tire_size_front, torque_rpm, 
           wheel_diameter, wheelbase, width]
     note: Hybrid 2024 rows only; non-hybrid power/torque skipped (SR vs other grade 228 vs 278 hp not mappable to EPA rows); 2025-2027 not covered
+  - file: data/vehicles/toyota/tacoma/gen3-2016-2023.yaml
+    date: '2026-12-11'
+    filled: 5
+    not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, platform_code, power_rpm, seats, tire_size_front, towing, 
+          wheel_diameter, wheelbase, width]
+    note: 2016 rows only from launch press release; wheelbase/dimensions vary by cab and bed, not mappable to EPA rows
