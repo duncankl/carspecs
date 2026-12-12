@@ -58,7 +58,10 @@ saying the environment's network needs to allow general web access.
 
 ## 3. Work loop
 
-Repeat until the usage gate says stop:
+Keep going: one generation is not a night's work. Repeat until the usage gate says stop or you've
+finished **8 generations** tonight (the cap keeps this reused session's context manageable). Each night's
+PR comment must say which of those two (or "finished" / "diminishing returns") ended the run.
+
 
 1. Run `carspecs fill next`. It prints JSON.
    - If `"stop": true`, the research is finished for good. Find this scheduled task with `list_triggers`
@@ -79,20 +82,29 @@ Repeat until the usage gate says stop:
 The goal is the easy, well-documented values. Missing is fine. A value that took ten searches to find is
 not worth it.
 
-- At most **4 web searches** and **8 page fetches** (`carspecs fetch` calls) per generation, in total.
+- At most **5 web searches** and **12 page fetches** (`carspecs fetch` calls) per generation, in total.
   Re-running `carspecs fetch` on the same URL with a different `--grep` doesn't count again.
-- Order of sources:
-  1. The manufacturer's press-release spec sheet for one model year of the generation (the launch year is
-     usually best). This often covers most of the core specs at once.
-  2. One major-press page (Car and Driver, MotorTrend or Edmunds specs or a road test) for what's still
-     missing.
+- **Cover the generation's years, not just one.** A generation spans many model years, and a source only
+  supports the years it describes. Plan to read about three years: the launch year, the first year after
+  any mid-cycle refresh, and the latest year. Record each value on the years its source covers (CLAUDE.md
+  rule 5); if two sources a few years apart give the same value, still only record it for the years
+  each one covers. Never copy a value to a year no source mentions.
+- **Prose vs. spec tables.** Launch press releases give power, torque and features but rarely
+  dimensions. For dimensions, weights and capacities go to a spec table:
+  1. The manufacturer's specifications page or PDF for that year (e.g. search
+     `"<year> <make> <model>" specifications site:pressroom.toyota.com`, or the maker's media site).
+  2. Car and Driver's spec page, `https://www.caranddriver.com/<make>/<model>-<year>/specs` (lowercase,
+     e.g. `toyota/4runner-2015/specs`), tier `secondary`. Fetch it with `carspecs fetch`.
   3. Wikipedia only for `platform_code` and `engine_code`, tier `web`.
+- An official source beats a secondary one, but a secondary value beats a missing one.
 - If a page won't load (blocked, paywalled, 403), don't retry it and don't hunt for mirrors. Move on.
 - If a value differs by trim or configuration and the page doesn't make clear which EPA variants it
   applies to, skip that spec. Don't guess the mapping.
 - If a page you already have open happens to list specs outside the core list (gear ratios, brakes,
   approach angle, 0–60 and so on), record them too. Don't search for them.
 - Stop the generation early once the remaining missing specs aren't on the pages you've found.
+- If the file already has AI claims from an earlier pass, add to them; don't duplicate a claim that's
+  already there for the same years and source.
 
 ### Where values go
 
