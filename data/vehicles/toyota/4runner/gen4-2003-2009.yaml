@@ -2,7 +2,9 @@ make: Toyota
 model: 4Runner
 region: US
 generation: {number: 4, code: N210, years: [2003, 2009]}
-specs: {}
+specs:
+  platform_code:
+    - {value: Toyota F2, raw: Platform Toyota F2, source: wikipedia-toyota-4runner, ref: Fourth generation infobox, added_by: ai}
 year_specs: {}
 trims: []
 variants:
@@ -47,6 +49,18 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4810', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4810', added_by: importer}
+      power:
+        - {value: 182.69646864, raw: '245 hp at 5,200 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003 
+            model year only}
+      power_rpm:
+        - {value: 5200, raw: '245 hp at 5,200 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003 model 
+            year only}
+      torque:
+        - {value: 383.6964793777863, raw: '283 lb-ft torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota 
+            press text; 2003 model year only}
+      torque_rpm:
+        - {value: 3400, raw: '283 lb-ft torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003
+            model year only}
   - id: epa-19110
     year: 2003
     label: 4.0L 6-cyl · Automatic 4-spd · RWD
@@ -88,6 +102,18 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4810', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4810', added_by: importer}
+      power:
+        - {value: 182.69646864, raw: '245 hp at 5,200 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003 
+            model year only}
+      power_rpm:
+        - {value: 5200, raw: '245 hp at 5,200 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003 model 
+            year only}
+      torque:
+        - {value: 383.6964793777863, raw: '283 lb-ft torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota 
+            press text; 2003 model year only}
+      torque_rpm:
+        - {value: 3400, raw: '283 lb-ft torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003
+            model year only}
   - id: epa-19241
     year: 2003
     label: 4.7L 8-cyl · Automatic 5-spd · 4WD/AWD (type unspecified)
@@ -129,6 +155,18 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4810', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4810', added_by: importer}
+      power:
+        - {value: 175.23946992, raw: '235 horsepower at 4,800 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press 
+            text; 2003 model year only}
+      power_rpm:
+        - {value: 4800, raw: '235 horsepower at 4,800 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003 
+            model year only}
+      torque:
+        - {value: 433.8617434660481, raw: '320 lb-ft of torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota 
+            press text; 2003 model year only}
+      torque_rpm:
+        - {value: 3400, raw: '320 lb-ft of torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 
+            2003 model year only}
   - id: epa-19111
     year: 2003
     label: 4.7L 8-cyl · Automatic 5-spd · RWD
@@ -170,6 +208,18 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '4810', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2003, source: nhtsa-ncap, ref: '4810', added_by: importer}
+      power:
+        - {value: 175.23946992, raw: '235 horsepower at 4,800 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press 
+            text; 2003 model year only}
+      power_rpm:
+        - {value: 4800, raw: '235 horsepower at 4,800 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 2003 
+            model year only}
+      torque:
+        - {value: 433.8617434660481, raw: '320 lb-ft of torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota 
+            press text; 2003 model year only}
+      torque_rpm:
+        - {value: 3400, raw: '320 lb-ft of torque at 3,400 rpm', source: toyota-4runner-org-gen4-thread, ref: 'post #6 (2003 4Runner summary)', added_by: ai, note: Forum repost of Toyota press text; 
+            2003 model year only}
   - id: epa-20369
     year: 2004
     label: 4.0L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)

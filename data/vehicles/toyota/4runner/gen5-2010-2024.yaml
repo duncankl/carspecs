@@ -2,8 +2,15 @@ make: Toyota
 model: 4Runner
 region: US
 generation: {number: 5, code: N280, years: [2010, 2024]}
-specs: {}
-year_specs: {}
+specs:
+  platform_code:
+    - {value: Toyota F2, raw: Platform Toyota F2, source: wikipedia-toyota-4runner, ref: Fifth generation infobox, added_by: ai}
+year_specs:
+  2010:
+    suspension_front:
+      - {value: Double wishbone, raw: double-wishbone independent front suspension, source: toyota-2010-4runner-press-release, ref: On-Road Driving Dynamics, added_by: ai}
+    suspension_rear:
+      - {value: Four-link, raw: four-link rear suspension, source: toyota-2010-4runner-press-release, ref: On-Road Driving Dynamics, added_by: ai}
 trims: []
 variants:
   - id: epa-29942
@@ -47,6 +54,10 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5775', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5775', added_by: importer}
+      power:
+        - {value: 117.074879904, raw: 157 horsepower, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      torque:
+        - {value: 241.33559480298925, raw: 178 lb-ft of torque, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
   - id: epa-29752
     year: 2010
     label: 4.0L 6-cyl · Automatic (S5) · 4WD (full-time)
@@ -88,6 +99,12 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5775', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5775', added_by: importer}
+      power:
+        - {value: 201.33896544, raw: 270 horsepower, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      torque:
+        - {value: 376.9173896361293, raw: 278 lb-ft of torque, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      towing:
+        - {value: 2267.96185, raw: 'maximum towing capacity is 5,000 pounds', source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
   - id: epa-29753
     year: 2010
     label: 4.0L 6-cyl · Automatic (S5) · 4WD (part-time)
@@ -129,6 +146,12 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5775', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5775', added_by: importer}
+      power:
+        - {value: 201.33896544, raw: 270 horsepower, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      torque:
+        - {value: 376.9173896361293, raw: 278 lb-ft of torque, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      towing:
+        - {value: 2267.96185, raw: 'maximum towing capacity is 5,000 pounds', source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
   - id: epa-29745
     year: 2010
     label: 4.0L 6-cyl · Automatic (S5) · RWD
@@ -170,6 +193,12 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '5775', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 2010, source: nhtsa-ncap, ref: '5775', added_by: importer}
+      power:
+        - {value: 201.33896544, raw: 270 horsepower, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      torque:
+        - {value: 376.9173896361293, raw: 278 lb-ft of torque, source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
+      towing:
+        - {value: 2267.96185, raw: 'maximum towing capacity is 5,000 pounds', source: toyota-2010-4runner-press-release, ref: New Engine Choices, added_by: ai}
   - id: epa-30768
     year: 2011
     label: 2.7L 4-cyl · Automatic 4-spd · RWD
