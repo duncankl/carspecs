@@ -5,3 +5,8 @@ attempts:
     not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, power_rpm, seats, tire_size_front, torque_rpm, towing, 
           wheel_diameter, wheelbase, width]
     note: Added 2026 power/torque from Toyota release; C&D spec page showed 2027 SR5 only (not usable); no dimensions table found
+  - file: data/vehicles/toyota/4runner/gen5-2010-2024.yaml
+    date: '2026-12-13'
+    filled: 6
+    not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, seats, tire_size_front, wheel_diameter, wheelbase, width]
+    note: Added 2014 power/torque/towing from Toyota release; C&D spec URL 404 for old years; other years not covered
