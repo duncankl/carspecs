@@ -10,3 +10,9 @@ attempts:
     filled: 6
     not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, seats, tire_size_front, wheel_diameter, wheelbase, width]
     note: Added 2014 power/torque/towing from Toyota release; C&D spec URL 404 for old years; other years not covered
+  - file: data/vehicles/toyota/4runner/gen4-2003-2009.yaml
+    date: '2026-12-14'
+    filled: 5
+    not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, seats, suspension_front, suspension_rear, tire_size_front, towing,
+      wheel_diameter, wheelbase, width]
+    note: Added 2007 power/torque from Toyota Canada release (no US page found); 2004-2006, 2008-2009 not covered
