@@ -3,7 +3,34 @@ model: 4Runner
 region: US
 generation: {number: 3, code: N180, years: [1996, 2002]}
 specs: {}
-year_specs: {}
+year_specs:
+  2002:
+    power:
+      - {value: 136.463076576, raw: '183 hp @ 4,800 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    power_rpm:
+      - {value: 4800, raw: '183 hp @ 4,800 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    torque:
+      - {value: 294.2124947879139, raw: '217 lb.-ft. @ 3,600 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    torque_rpm:
+      - {value: 3600, raw: '217 lb.-ft. @ 3,600 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    length:
+      - {value: 4655.82, raw: Overall length 183.3, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    wheelbase:
+      - {value: 2674.62, raw: Wheelbase 105.3, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    towing:
+      - {value: 2267.96185, raw: 'Towing capacity8 (lbs.) 5,000', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    fuel_tank:
+      - {value: 70.030118004, raw: Fuel tank (gals.) 18.5, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    cargo_volume:
+      - {value: 1262.9313580032, raw: rear seatbacks up/down 44.6/79.8, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    cargo_volume_max:
+      - {value: 2259.6843580416, raw: rear seatbacks up/down 44.6/79.8, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    seats:
+      - {value: 5, raw: Seating capacity 5, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    suspension_front:
+      - {value: Double wishbone, raw: independent double-wishbone, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    suspension_rear:
+      - {value: 4-link coil, raw: 4-link coil-spring, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
 trims: []
 variants:
   - id: epa-13252
