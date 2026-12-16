@@ -3,7 +3,12 @@ model: Tacoma
 region: US
 generation: {number: 3, years: [2016, 2023]}
 specs: {}
-year_specs: {}
+year_specs:
+  2016:
+    suspension_front:
+      - {value: Double wishbone, raw: coil-spring double wishbone front suspension, source: toyota-2016-tacoma-press-release, ref: Traveling Off the Beaten Path, added_by: ai}
+    suspension_rear:
+      - {value: Leaf spring, raw: leaf spring rear suspension, source: toyota-2016-tacoma-press-release, ref: Traveling Off the Beaten Path, added_by: ai}
 trims: []
 variants:
   - id: epa-36922
@@ -39,6 +44,12 @@ variants:
         - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '36922', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36922', added_by: importer}
+      power:
+        - {value: 118.56627964799999, raw: 159 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 244.04723069965206, raw: 180 lb.-ft. of torque @ 4000 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4000, raw: 180 lb.-ft. of torque @ 4000 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-36918
     year: 2016
     label: 2.7L 4-cyl · Automatic (S6) · RWD
@@ -72,6 +83,12 @@ variants:
         - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '36918', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36918', added_by: importer}
+      power:
+        - {value: 118.56627964799999, raw: 159 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 244.04723069965206, raw: 180 lb.-ft. of torque @ 4000 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4000, raw: 180 lb.-ft. of torque @ 4000 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-36923
     year: 2016
     label: 2.7L 4-cyl · Manual 5-spd · 4WD (part-time)
@@ -105,6 +122,12 @@ variants:
         - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '36923', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36923', added_by: importer}
+      power:
+        - {value: 118.56627964799999, raw: 159 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 244.04723069965206, raw: 180 lb.-ft. of torque @ 4000 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4000, raw: 180 lb.-ft. of torque @ 4000 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-36924
     year: 2016
     label: 3.5L 6-cyl · Automatic (S6) · 4WD (part-time)
@@ -138,6 +161,12 @@ variants:
         - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '36924', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36924', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 359.2917563078211, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4600, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-36919
     year: 2016
     label: 3.5L 6-cyl · Automatic (S6) · RWD
@@ -171,6 +200,12 @@ variants:
         - {value: Small Pickup Trucks 2WD, raw: Small Pickup Trucks 2WD, source: epa-fueleconomy, ref: '36919', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36919', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 359.2917563078211, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4600, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-36925
     year: 2016
     label: 3.5L 6-cyl · Manual 6-spd · 4WD (part-time)
@@ -204,6 +239,12 @@ variants:
         - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '36925', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36925', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 359.2917563078211, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4600, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-36926
     year: 2016
     label: 3.5L 6-cyl · Manual 6-spd · 4WD (part-time)
@@ -237,6 +278,12 @@ variants:
         - {value: Small Pickup Trucks 4WD, raw: Small Pickup Trucks 4WD, source: epa-fueleconomy, ref: '36926', added_by: importer}
       start_stop:
         - {value: false, raw: startStop=N, source: epa-fueleconomy, ref: '36926', added_by: importer}
+      power:
+        - {value: 207.304564416, raw: 278 horsepower, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque:
+        - {value: 359.2917563078211, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
+      torque_rpm:
+        - {value: 4600, raw: 265 lb.-ft. of torque at 4600 rpm, source: toyota-2016-tacoma-press-release, ref: Get Your Motor Running, added_by: ai}
   - id: epa-37990
     year: 2017
     label: 2.7L 4-cyl · Automatic (S6) · 4WD (part-time)

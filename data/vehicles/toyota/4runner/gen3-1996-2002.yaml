@@ -3,7 +3,34 @@ model: 4Runner
 region: US
 generation: {number: 3, code: N180, years: [1996, 2002]}
 specs: {}
-year_specs: {}
+year_specs:
+  2002:
+    power:
+      - {value: 136.463076576, raw: '183 hp @ 4,800 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    power_rpm:
+      - {value: 4800, raw: '183 hp @ 4,800 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    torque:
+      - {value: 294.2124947879139, raw: '217 lb.-ft. @ 3,600 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    torque_rpm:
+      - {value: 3600, raw: '217 lb.-ft. @ 3,600 rpm', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    length:
+      - {value: 4655.82, raw: Overall length 183.3, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    wheelbase:
+      - {value: 2674.62, raw: Wheelbase 105.3, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    towing:
+      - {value: 2267.96185, raw: 'Towing capacity8 (lbs.) 5,000', source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    fuel_tank:
+      - {value: 70.030118004, raw: Fuel tank (gals.) 18.5, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    cargo_volume:
+      - {value: 1262.9313580032, raw: rear seatbacks up/down 44.6/79.8, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    cargo_volume_max:
+      - {value: 2259.6843580416, raw: rear seatbacks up/down 44.6/79.8, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    seats:
+      - {value: 5, raw: Seating capacity 5, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    suspension_front:
+      - {value: Double wishbone, raw: independent double-wishbone, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
+    suspension_rear:
+      - {value: 4-link coil, raw: 4-link coil-spring, source: toyota-2002-4runner-brochure, ref: Specifications, added_by: ai}
 trims: []
 variants:
   - id: epa-13252
@@ -45,6 +72,8 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3642', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3642', added_by: importer}
+      power:
+        - {value: 111.85498079999999, raw: develops 150 horsepower, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
   - id: epa-13187
     year: 1996
     label: 2.7L 4-cyl · Automatic 4-spd · RWD
@@ -76,6 +105,8 @@ variants:
         - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13187', added_by: importer}
       epa_size_class:
         - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13187', added_by: importer}
+      power:
+        - {value: 111.85498079999999, raw: develops 150 horsepower, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
   - id: epa-13253
     year: 1996
     label: 2.7L 4-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
@@ -115,6 +146,8 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3642', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3642', added_by: importer}
+      power:
+        - {value: 111.85498079999999, raw: develops 150 horsepower, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
   - id: epa-13188
     year: 1996
     label: 2.7L 4-cyl · Manual 5-spd · RWD
@@ -146,6 +179,8 @@ variants:
         - {value: 20, raw: 20 mpg, source: epa-fueleconomy, ref: '13188', added_by: importer}
       epa_size_class:
         - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13188', added_by: importer}
+      power:
+        - {value: 111.85498079999999, raw: develops 150 horsepower, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
   - id: epa-13254
     year: 1996
     label: 3.4L 6-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
@@ -185,6 +220,11 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3642', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3642', added_by: importer}
+      power:
+        - {value: 136.463076576, raw: horsepower from 150 to 183, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
+      torque:
+        - {value: 294.2124947879139, raw: torque from 180 to 217 lb.-ft., source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press 
+            text}
   - id: epa-13189
     year: 1996
     label: 3.4L 6-cyl · Automatic 4-spd · RWD
@@ -216,6 +256,11 @@ variants:
         - {value: 17, raw: 17 mpg, source: epa-fueleconomy, ref: '13189', added_by: importer}
       epa_size_class:
         - {value: Special Purpose Vehicles, raw: Special Purpose Vehicles, source: epa-fueleconomy, ref: '13189', added_by: importer}
+      power:
+        - {value: 136.463076576, raw: horsepower from 150 to 183, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
+      torque:
+        - {value: 294.2124947879139, raw: torque from 180 to 217 lb.-ft., source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press 
+            text}
   - id: epa-13255
     year: 1996
     label: 3.4L 6-cyl · Manual 5-spd · 4WD/AWD (type unspecified)
@@ -255,6 +300,11 @@ variants:
         - {value: Not available, raw: NHTSALaneDepartureWarning=No, source: nhtsa-ncap, ref: '3642', added_by: importer}
       ncap_method:
         - {value: 1979–2010, raw: model year 1996, source: nhtsa-ncap, ref: '3642', added_by: importer}
+      power:
+        - {value: 136.463076576, raw: horsepower from 150 to 183, source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press text}
+      torque:
+        - {value: 294.2124947879139, raw: torque from 180 to 217 lb.-ft., source: top4runners-1996-4runner-history, added_by: ai, note: 1996 model year only; enthusiast-site repost of Toyota press 
+            text}
   - id: epa-13980
     year: 1997
     label: 2.7L 4-cyl · Automatic 4-spd · 4WD/AWD (type unspecified)
