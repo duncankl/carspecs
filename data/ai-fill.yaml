@@ -21,3 +21,8 @@ attempts:
     filled: 13
     not_found: [body_style, curb_weight, doors, engine_code, ground_clearance, height, msrp, payload, platform_code, tire_size_front, wheel_diameter, width]
     note: Added 2002 from Toyota brochure (values identical across both brochure columns); weights/height/width/clearance skipped as trim-specific; 1997-2001 not covered
+  - file: data/vehicles/toyota/tacoma/gen4-2024-present.yaml
+    date: '2026-12-16'
+    filled: 2
+    not_found: [body_style, cargo_volume, curb_weight, doors, engine_code, fuel_tank, ground_clearance, height, length, msrp, payload, seats, tire_size_front, wheel_diameter, wheelbase, width]
+    note: Added 2026 hybrid system output; dimensions/weights vary by cab, bed and trim so not mappable to EPA rows; non-hybrid SR vs other grade output not mappable; 2025/2027 not covered
